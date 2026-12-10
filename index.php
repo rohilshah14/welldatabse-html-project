@@ -263,6 +263,124 @@ Building a Team</h3>
     </div>
     <!-- Latest From Section -->
 
+    <!-- What Expect Section -->
+     <div class="what-expect-section">
+        <img src="./assets/images/bg-element-topography.png" alt="expect-bg-img" width="1370" height="784" class="expect-bg-img"/>
+        <div class="container">
+            <div class="what-expect">
+                <div class="content">
+                    <h2 class="h2">What you can expect from us.</h2>
+                </div>
+                <div class="expect-list">
+                <ul>
+                    <li>
+                        <div class="expect-card">
+                            <div class="expect-icon">
+                                <div class="icon">
+                                <img src="./assets/images/icon-one.png" alt="icon-one" width="23" height="18" />
+                            </div>
+                            <h3 class="h4">Clear <br>
+Pricing</h3>
+                            </div>
+                            <p>Know what you’re<br>
+paying
+upfront</p>
+                        </div>
+                    </li>
+                     <li>
+                        <div class="expect-card">
+                            <div class="expect-icon">
+                                <div class="icon">
+                                <img src="./assets/images/Union.png" alt="Union" width="23" height="18" />
+                            </div>
+                            <h3 class="h4">No surprise<br>
+annual increases</h3>
+                            </div>
+                            <p>Know what to expect as
+you continue with us</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="expect-card">
+                            <div class="expect-icon">
+                                <div class="icon">
+                                <img src="./assets/images/Group.png" alt="Group" width="23" height="18" />
+                            </div>
+                            <h3 class="h4">Flexible subscription
+options</h3>
+                            </div>
+                            <p>Suitable packages for
+every user type and size</p>
+                        </div>
+                    </li>
+                         <li>
+                        <div class="expect-card">
+                            <div class="expect-icon">
+                                <div class="icon">
+                                <img src="./assets/images/Vector.png" alt="Vector" width="23" height="18" />
+                            </div>
+                            <h3 class="h4">No purge<br>
+clauses</h3>
+                            </div>
+                            <p>Export our data whenever
+you need it.</p>
+                        </div>
+                    </li>
+                     <li>
+                        <div class="expect-card">
+                            <div class="expect-icon">
+                                <div class="icon">
+                                <img src="./assets/images/Group.png" alt="Group" width="23" height="18" />
+                            </div>
+                            <h3 class="h4">Flexible subscription
+options</h3>
+                            </div>
+                            <p>Suitable packages for
+every user type and size</p>
+                        </div>
+                    </li>
+                     <li>
+                        <div class="expect-card">
+                            <div class="expect-icon">
+                                <div class="icon">
+                                <img src="./assets/images/icon-one.png" alt="icon-one" width="23" height="18" />
+                            </div>
+                            <h3 class="h4">Clear <br>
+Pricing</h3>
+                            </div>
+                            <p>Know what you’re<br>
+paying
+upfront</p>
+                        </div>
+                    </li>
+                </ul>
+                </div>
+                
+            </div>
+        </div>
+     </div>
+     <!-- What Expect Section -->
+
+    <!-- Put Better Section -->
+    <div class="put-better-section">
+        <div class="container">
+            <div class="put-better">
+                <div class="content">
+                    <h2 class="h2">Put better data
+                        behind every decision.</h2>
+                        <p>Trusted data, connected workflows, and analysis built for the way
+                        oil & gas teams actually work.</p>
+                        <div class="btn-grp">
+                            <a href="#" class="btn">Get Started</a>
+                            <a href="#" class="btn">Book a Demo</a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+         <!-- Put Better Section -->
+
+
     <?php include("include/footer.php"); ?>
 </body>
 
