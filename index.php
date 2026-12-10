@@ -101,27 +101,38 @@ state website</h3>
 </a>
                     </li>
                      <li>
-                        <div class="problem-card">
+                       <a href="#" class="problem-card">
                             <div class="img">
-                                <img src="./assets/images/problem-2.png" alt="problem-two-image" width="380" height="260" />
-                            </div>
+                                <img src="./assets/images/problem-2.png" alt="problem-two-image" width="380" height="260" class="main-image" />
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+
+</div>
                             <h3 class="h3">Two spreadsheets
 that won't agree</h3>
 <p>Different sources. Different records.
 No obvious answer for which one is right.</p>
-                        </div>
+</a>
                     </li>
                      <li>
-                        <div class="problem-card">
+                        <a href="#" class="problem-card">
                             <div class="img">
-                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" />
-                            </div>
+                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" class="main-image" />
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+
+</div>
                             <h3 class="h3">The chart you rebuilt.
 Again.</h3>
 <p>Downloading, cleaning, and rebuilding the
 same analysis every time the data changes.</p>
-                        </div>
-                    </li>
+</a>
                 </ul>
             </div>
         </div>

@@ -16,6 +16,9 @@
   .logos-wrap .logos {
     padding: 0 20px;
   }
+  .the-problem-wrap ul {
+    padding: 0 40px;
+  }
 }
 @media (max-width: 1280px) {
   .container.container-lg {

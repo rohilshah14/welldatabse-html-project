@@ -601,6 +601,7 @@ svg {
   bottom: 0;
   width: 86px;
   height: 105px;
+  z-index: 11;
 }
 .problem-card .clip-img {
   transition: var(--transition);
@@ -613,9 +614,8 @@ svg {
 }
 .problem-card .clip-img.clip-bottom {
   rotate: -90deg;
-  transform-origin: bottom left;
-  bottom: 0;
-  right: 100%;
+  transform-origin: top left;
+  width: 48px;
 }
 .problem-card .img:before {
   position: absolute;
@@ -642,4 +642,7 @@ svg {
 }
 .problem-card:hover .h3 {
   color: var(--orange-color);
+}
+.problem-card:hover .clip-img.clip-bottom {
+  width: 73px;
 }
