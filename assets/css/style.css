@@ -432,6 +432,8 @@ p {
   inset: 0;
   z-index: 1;
   background: linear-gradient(90deg, #f25f29 0%, #0654f2 100%);
+  border-radius: 18px 18px 0 0;
+  overflow: hidden;
 }
 .banner-img img {
   width: 100%;
@@ -447,9 +449,10 @@ p {
   z-index: 2;
   text-align: center;
 }
-.banner-content p {
-  max-width: 900px;
+.banner-content {
+  max-width: 930px;
   margin: 0 auto;
+  padding: 0 15px;
 }
 .banner-content .btn-grp {
   padding-top: 10px;
@@ -478,7 +481,6 @@ p {
   padding-top: 54px;
   z-index: 11;
   position: relative;
-  border-radius: 18px 18px 0 0;
 }
 .banner-video {
   text-align: center;
@@ -497,6 +499,7 @@ p {
 .clip-img.clip-left {
   left: 0;
   top: 0;
+  border-radius: 18px 0 0;
 }
 .clip-img.clip-right {
   right: 0;
