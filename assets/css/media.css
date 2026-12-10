@@ -17,7 +17,8 @@
     padding: 0 20px;
   }
   .the-problem-wrap ul,
-  .the-stakes-wrap ul {
+  .the-stakes-wrap ul,
+  .latest-from-wrap ul {
     padding: 0 40px;
   }
 }
@@ -33,17 +34,20 @@
     padding: 20px;
   }
   .the-problem-wrap ul,
-  .the-stakes-wrap ul {
+  .the-stakes-wrap ul,
+  .latest-from-wrap ul {
     padding: 0;
   }
   .content {
     padding-bottom: 30px;
   }
-  .the-problem-wrap {
+  .the-problem-wrap,
+  .latest-from-wrap {
     padding: 50px 0;
   }
   .the-problem-wrap ul li,
-  .the-stakes-wrap ul li {
+  .the-stakes-wrap ul li,
+  .latest-from-wrap ul li {
     width: 40%;
   }
   .container.container-lg {
@@ -62,11 +66,13 @@
     gap: 30px;
   }
   .the-problem-wrap ul,
-  .the-stakes-wrap ul {
+  .the-stakes-wrap ul,
+  .latest-from-wrap ul {
     flex-wrap: wrap;
   }
   .the-problem-wrap ul li,
-  .the-stakes-wrap ul li {
+  .the-stakes-wrap ul li,
+  .latest-from-wrap ul li {
     width: 48%;
   }
 }
@@ -252,13 +258,14 @@
     padding: 30px 0;
   }
   .the-problem-wrap ul li,
-  .the-stakes-wrap ul li {
+  .the-stakes-wrap ul li,
+  .latest-from-wrap ul li {
     width: 100%;
   }
   .problem-card h3 {
     max-width: 100%;
   }
-  .the-problem-wrap {
+  .the-problem-wrap, .latest-from-wrap {
     padding: 40px 0;
   }
   .content {
@@ -280,9 +287,10 @@
   .the-stakes-wrap .stake-card {
     min-height: 175px;
   }
-      .footer-top nav, .social-links {
-        gap: 20px;
-    }
+  .footer-top nav,
+  .social-links {
+    gap: 20px;
+  }
 }
 @media (max-width: 475px) {
   .header-right {
