@@ -18,24 +18,29 @@
   .header-menu {
     padding: 0;
   }
-
+  .header-left {
+    z-index: 99;
+    position: relative;
+  }
   .header-toggle {
     display: flex;
     align-items: center;
     justify-content: center;
     margin-left: auto;
+    position: relative;
+    z-index: 99;
   }
 
   .header-right {
     display: none;
     padding: 20px;
     background-color: var(--dark-blue-color);
-    top: 0;
+    top: 70px;
     left: 0;
-    padding-top: 100px;
     position: fixed;
     min-height: 100%;
     overflow-y: visible;
+    z-index: 49;
   }
 
   .header-right.menu-open {
