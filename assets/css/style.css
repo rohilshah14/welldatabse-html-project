@@ -312,6 +312,9 @@ svg path,
 svg {
   transition: var(--transition);
 }
+.no-scroll {
+  overflow: hidden;
+}
 /* header start */
 .header-wrap {
   position: sticky;
