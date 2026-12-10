@@ -73,6 +73,123 @@
     </div>
     <!-- Logos Section -->
 
+    <!-- Problem Section -->
+     <div class="the-problem-wrap bg-img-wrap">
+        <div class="container">
+            <div class="the-problem">
+                <div class="content">
+                    <h2 class="h2">The Problem</h2>
+                    <p>Oil & gas teams shouldn't have to spend their day finding, cleaning, reconciling,
+and rebuilding data before they can actually use it.</p>
+                </div>
+
+                <ul>
+                    <li>
+                        <a href="#" class="problem-card">
+                            <div class="img">
+                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" class="main-image" />
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+
+</div>
+                            <h3 class="h3">30 hours on a
+state website</h3>
+<p>Trying to find the right wells in a system that won't let you filter the way you need.</p>
+</a>
+                    </li>
+                     <li>
+                       <a href="#" class="problem-card">
+                            <div class="img">
+                                <img src="./assets/images/problem-2.png" alt="problem-two-image" width="380" height="260" class="main-image" />
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+
+</div>
+                            <h3 class="h3">Two spreadsheets
+that won't agree</h3>
+<p>Different sources. Different records.
+No obvious answer for which one is right.</p>
+</a>
+                    </li>
+                     <li>
+                        <a href="#" class="problem-card">
+                            <div class="img">
+                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" class="main-image" />
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+
+</div>
+                            <h3 class="h3">The chart you rebuilt.
+Again.</h3>
+<p>Downloading, cleaning, and rebuilding the
+same analysis every time the data changes.</p>
+</a>
+                </ul>
+            </div>
+        </div>
+     </div>
+    <!-- Problem Section -->
+
+    <!-- Stakes section -->
+     <div class="the-stakes-wrap bg-img-wrap">
+        <div class="container">
+            <div class="the-stakes">
+                <div class="content">
+                    <h2 class="h2">The Stakes</h2>
+                </div>
+                <div class="the-stakes-list">
+                    <img src="./assets/images/Generative_Object.png" alt="generative-object-icon" width="144" height="157" />
+<ul>
+                    <li>
+                        <div class="stake-card">
+                      <div class="clip-img clip-bottom">
+                                </div>
+                            <h3 class="h3">You can waste weeks chasing the wrong answer.</h3>
+                            <p>Your team can spend weeks
+investigating something that was
+a dead end from the start.</p>
+                        </div>
+                    </li>
+                        <li>
+                        <div class="stake-card">
+                      <div class="clip-img clip-bottom">
+                                </div>
+                            <h3 class="h3">Bad data can produce
+bad decisions.</h3>
+                            <p>Garbage in, garbage out! The quality of the underlying
+ data changes the quality of the
+ decision.</p>
+                        </div>
+                    </li>
+                        <li>
+                        <div class="stake-card">
+                      <div class="clip-img clip-bottom">
+                                </div>
+                            <h3 class="h3">Massive price hikes
+on
+ renewals</h3>
+                            <p>Renewal costs can skyrocket overnight
+with no warning before
+it happens!</p>
+                        </div>
+                    </li>
+                </ul>
+                </div>
+                
+            </div>
+        </div>
+     </div>
+    <!-- Stakes section -->
+
     <?php include("include/footer.php"); ?>
 </body>
 

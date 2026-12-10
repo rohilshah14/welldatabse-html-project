@@ -16,8 +16,36 @@
   .logos-wrap .logos {
     padding: 0 20px;
   }
+  .the-problem-wrap ul,
+  .the-stakes-wrap ul {
+    padding: 0 40px;
+  }
 }
 @media (max-width: 1280px) {
+  .footer-bottom {
+    padding: 20px 0 46px;
+  }
+  .footer-top nav,
+  .social-links {
+    gap: 38px;
+  }
+  .the-stakes-wrap .stake-card {
+    padding: 20px;
+  }
+  .the-problem-wrap ul,
+  .the-stakes-wrap ul {
+    padding: 0;
+  }
+  .content {
+    padding-bottom: 30px;
+  }
+  .the-problem-wrap {
+    padding: 50px 0;
+  }
+  .the-problem-wrap ul li,
+  .the-stakes-wrap ul li {
+    width: 40%;
+  }
   .container.container-lg {
     padding: 0 20px;
   }
@@ -28,7 +56,27 @@
     padding: 38px 0;
   }
 }
+@media (max-width: 1024px) {
+  .footer-top nav,
+  .social-links {
+    gap: 30px;
+  }
+  .the-problem-wrap ul,
+  .the-stakes-wrap ul {
+    flex-wrap: wrap;
+  }
+  .the-problem-wrap ul li,
+  .the-stakes-wrap ul li {
+    width: 48%;
+  }
+}
 @media (max-width: 991px) {
+  .the-stakes-wrap {
+    padding: 60px 0 80px;
+  }
+  .the-stakes-list img {
+    left: 100px;
+  }
   .h1,
   h1 {
     font-size: 32px;
@@ -166,8 +214,27 @@
     transform: rotate(225deg);
     margin-top: 4px;
   }
+  .footer-bottom {
+    padding: 15px 0 30px;
+  }
+  .footer-top {
+    padding: 24px 0 15px;
+  }
+  .footer-top nav,
+  .social-links {
+    gap: 24px;
+  }
+  .footer-bottom {
+    gap: 40px;
+  }
 }
 @media (max-width: 767px) {
+  .footer-bottom {
+    gap: 30px;
+  }
+  .the-stakes-list img {
+    left: 50px;
+  }
   .header-right {
     width: 65%;
   }
@@ -184,9 +251,48 @@
   .logos-wrap {
     padding: 30px 0;
   }
+  .the-problem-wrap ul li,
+  .the-stakes-wrap ul li {
+    width: 100%;
+  }
+  .problem-card h3 {
+    max-width: 100%;
+  }
+  .the-problem-wrap {
+    padding: 40px 0;
+  }
+  .content {
+    padding-bottom: 22px;
+  }
+  h2,
+  .h2 {
+    font-size: 18px;
+  }
+  .the-problem-wrap ul li .problem-card {
+    gap: 10px;
+  }
+  .problem-card h3 {
+    padding: 0;
+  }
+  .the-stakes-wrap {
+    padding: 50px 0 60px;
+  }
+  .the-stakes-wrap .stake-card {
+    min-height: 175px;
+  }
+      .footer-top nav, .social-links {
+        gap: 20px;
+    }
 }
 @media (max-width: 475px) {
   .header-right {
     width: 100%;
+  }
+  .the-stakes-list img {
+    display: none;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
   }
 }
