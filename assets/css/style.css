@@ -314,12 +314,15 @@ svg {
   transition: var(--transition);
 }
 /* header start */
-.header-wrap header {
-  /* position: fixed;
-  width: 100%; */
+.header-wrap {
+  position: sticky;
+  top: 0;
   z-index: 100;
 }
-.header-wrap {
+.header-wrap.header-sticky {
+  background-color: var(--dark-blue-color);
+}
+.header-wrap header {
   padding: 22px 0;
 }
 .header-content {
@@ -531,4 +534,17 @@ svg {
   transform: rotate(180deg);
   width: 77px;
   height: 363px;
+}
+.logos-wrap {
+  padding: 44px 0;
+}
+.logos-wrap .logos {
+  padding: 0 33px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.bg-img-wrap {
+  background: var(--white-color) url(../images/grid-pattern-light.svg);
 }
