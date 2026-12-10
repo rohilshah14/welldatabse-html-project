@@ -73,6 +73,61 @@
     </div>
     <!-- Logos Section -->
 
+    <!-- Problem Section -->
+     <div class="the-problem-wrap bg-img-wrap">
+        <div class="container">
+            <div class="the-problem">
+                <div class="content">
+                    <h2 class="h2">The Problem</h2>
+                    <p>Oil & gas teams shouldn't have to spend their day finding, cleaning, reconciling,
+and rebuilding data before they can actually use it.</p>
+                </div>
+
+                <ul>
+                    <li>
+                        <div class="problem-card">
+                            <a class="img">
+                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" class="main-image" />
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+
+</a>
+                            <h3 class="h3">30 hours on a
+state website</h3>
+<p>Trying to find the right wells in a system that won't let you filter the way you need.</p>
+                        </div>
+                    </li>
+                     <li>
+                        <div class="problem-card">
+                            <div class="img">
+                                <img src="./assets/images/problem-2.png" alt="problem-two-image" width="380" height="260" />
+                            </div>
+                            <h3 class="h3">Two spreadsheets
+that won't agree</h3>
+<p>Different sources. Different records.
+No obvious answer for which one is right.</p>
+                        </div>
+                    </li>
+                     <li>
+                        <div class="problem-card">
+                            <div class="img">
+                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" />
+                            </div>
+                            <h3 class="h3">The chart you rebuilt.
+Again.</h3>
+<p>Downloading, cleaning, and rebuilding the
+same analysis every time the data changes.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+     </div>
+    <!-- Problem Section -->
+
     <?php include("include/footer.php"); ?>
 </body>
 
