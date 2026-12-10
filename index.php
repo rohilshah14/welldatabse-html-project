@@ -85,8 +85,8 @@ and rebuilding data before they can actually use it.</p>
 
                 <ul>
                     <li>
-                        <div class="problem-card">
-                            <a class="img">
+                        <a href="#" class="problem-card">
+                            <div class="img">
                                 <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" class="main-image" />
                                 <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
                                 <div class="clip-img clip-top">
@@ -94,11 +94,11 @@ and rebuilding data before they can actually use it.</p>
                                 <div class="clip-img clip-bottom">
                                 </div>
 
-</a>
+</div>
                             <h3 class="h3">30 hours on a
 state website</h3>
 <p>Trying to find the right wells in a system that won't let you filter the way you need.</p>
-                        </div>
+</a>
                     </li>
                      <li>
                         <div class="problem-card">
