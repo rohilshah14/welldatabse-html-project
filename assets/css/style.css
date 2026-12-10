@@ -494,7 +494,7 @@ p {
   z-index: 10;
   background-image: url("../images/paper-rip-2.png");
   background-repeat: no-repeat;
-  background-origin: content;
+  background-size: contain;
 }
 .clip-img.clip-left {
   left: 0;
