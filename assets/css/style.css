@@ -279,23 +279,50 @@ p {
   font-weight: var(--font-family);
   font-weight: 500;
   transition: var(--transition);
+  display: flex;
+  gap: 10px;
+  align-items: center;
 }
 .btn:hover {
   background-color: var(--orange-color);
   color: var(--white-color);
 }
-
+.btn.btn-arrow {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+.btn.btn-arrow:hover {
+  color: var(--white-color);
+}
+.btn.btn-arrow:hover svg path {
+  fill: var(--white-color);
+}
+.btn.btn-border {
+  background: rgba(101, 150, 251, 0.5);
+  border: 1px solid var(--White, rgba(255, 255, 255, 1));
+  color: var(--white-color);
+}
+.btn.btn-border:hover {
+  background-color: var(--dark-blue-color);
+  border: 1px solid var(--dark-blue-color);
+}
 .no-scroll {
   overflow: hidden;
 }
-
+svg path,
+svg {
+  transition: var(--transition);
+}
 /* header start */
-.header-wrap header {
-  /* position: fixed;
-  width: 100%; */
+.header-wrap {
+  position: sticky;
+  top: 0;
   z-index: 100;
 }
-.header-wrap {
+.header-wrap.header-sticky {
+  background-color: var(--dark-blue-color);
+}
+.header-wrap header {
   padding: 22px 0;
 }
 .header-content {
@@ -432,6 +459,8 @@ p {
   inset: 0;
   z-index: 1;
   background: linear-gradient(90deg, #f25f29 0%, #0654f2 100%);
+  border-radius: 18px 18px 0 0;
+  overflow: hidden;
 }
 .banner-img img {
   width: 100%;
@@ -447,9 +476,10 @@ p {
   z-index: 2;
   text-align: center;
 }
-.banner-content p {
-  max-width: 900px;
+.banner-content {
+  max-width: 930px;
   margin: 0 auto;
+  padding: 0 15px;
 }
 .banner-content .btn-grp {
   padding-top: 10px;
@@ -478,7 +508,6 @@ p {
   padding-top: 54px;
   z-index: 11;
   position: relative;
-  border-radius: 18px 18px 0 0;
 }
 .banner-video {
   text-align: center;
@@ -492,11 +521,12 @@ p {
   z-index: 10;
   background-image: url("../images/paper-rip-2.png");
   background-repeat: no-repeat;
-  background-origin: content;
+  background-size: contain;
 }
 .clip-img.clip-left {
   left: 0;
   top: 0;
+  border-radius: 18px 0 0;
 }
 .clip-img.clip-right {
   right: 0;
@@ -504,4 +534,17 @@ p {
   transform: rotate(180deg);
   width: 77px;
   height: 363px;
+}
+.logos-wrap {
+  padding: 44px 0;
+}
+.logos-wrap .logos {
+  padding: 0 33px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.bg-img-wrap {
+  background: var(--white-color) url(../images/grid-pattern-light.svg);
 }
