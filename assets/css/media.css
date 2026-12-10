@@ -22,6 +22,13 @@
   }
 }
 @media (max-width: 1280px) {
+  .footer-bottom {
+    padding: 20px 0 46px;
+  }
+  .footer-top nav,
+  .social-links {
+    gap: 38px;
+  }
   .the-stakes-wrap .stake-card {
     padding: 20px;
   }
@@ -50,6 +57,10 @@
   }
 }
 @media (max-width: 1024px) {
+  .footer-top nav,
+  .social-links {
+    gap: 30px;
+  }
   .the-problem-wrap ul,
   .the-stakes-wrap ul {
     flex-wrap: wrap;
@@ -203,8 +214,24 @@
     transform: rotate(225deg);
     margin-top: 4px;
   }
+  .footer-bottom {
+    padding: 15px 0 30px;
+  }
+  .footer-top {
+    padding: 24px 0 15px;
+  }
+  .footer-top nav,
+  .social-links {
+    gap: 24px;
+  }
+  .footer-bottom {
+    gap: 40px;
+  }
 }
 @media (max-width: 767px) {
+  .footer-bottom {
+    gap: 30px;
+  }
   .the-stakes-list img {
     left: 50px;
   }
@@ -253,6 +280,9 @@
   .the-stakes-wrap .stake-card {
     min-height: 175px;
   }
+      .footer-top nav, .social-links {
+        gap: 20px;
+    }
 }
 @media (max-width: 475px) {
   .header-right {
@@ -260,5 +290,9 @@
   }
   .the-stakes-list img {
     display: none;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
   }
 }
