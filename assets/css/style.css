@@ -279,16 +279,40 @@ p {
   font-weight: var(--font-family);
   font-weight: 500;
   transition: var(--transition);
+  display: flex;
+  gap: 10px;
+  align-items: center;
 }
 .btn:hover {
   background-color: var(--orange-color);
   color: var(--white-color);
 }
-
+.btn.btn-arrow {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+.btn.btn-arrow:hover {
+  color: var(--white-color);
+}
+.btn.btn-arrow:hover svg path {
+  fill: var(--white-color);
+}
+.btn.btn-border {
+  background: rgba(101, 150, 251, 0.5);
+  border: 1px solid var(--White, rgba(255, 255, 255, 1));
+  color: var(--white-color);
+}
+.btn.btn-border:hover {
+  background-color: var(--dark-blue-color);
+  border: 1px solid var(--dark-blue-color);
+}
 .no-scroll {
   overflow: hidden;
 }
-
+svg path,
+svg {
+  transition: var(--transition);
+}
 /* header start */
 .header-wrap header {
   /* position: fixed;
