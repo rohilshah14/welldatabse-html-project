@@ -562,7 +562,8 @@ svg {
   text-align: center;
   padding-bottom: 44px;
 }
-.the-problem-wrap ul {
+.the-problem-wrap ul,
+.the-stakes-wrap ul {
   padding: 0 72px;
   display: flex;
   gap: 16px;
@@ -612,6 +613,7 @@ svg {
   top: -25px;
   left: 102%;
 }
+
 .problem-card .clip-img.clip-bottom {
   rotate: -90deg;
   transform-origin: top left;
@@ -645,4 +647,57 @@ svg {
 }
 .problem-card:hover .clip-img.clip-bottom {
   width: 73px;
+}
+.the-stakes-wrap {
+  padding: 50px 0 86px;
+}
+.the-stakes-wrap .stake-card {
+  min-height: 220px;
+  overflow: hidden;
+  position: relative;
+  padding: 40px 30px 50px 30px;
+  display: flex;
+  gap: 14px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 1;
+  transition: var(--transition);
+  border-radius: 10px;
+  background: var(--primary-color);
+}
+.the-stakes-wrap .stake-card h3,
+.the-stakes-wrap .stake-card p {
+  color: var(--white-color);
+  z-index: 1;
+}
+.the-stakes-wrap ul li {
+  width: 30.9%;
+}
+.stake-card .clip-img.clip-bottom {
+  rotate: -90deg;
+  transform-origin: bottom right;
+  right: 0;
+  bottom: 0;
+  background-image: url(../images/stack-clip.png);
+}
+.the-stakes-list img {
+  position: absolute;
+  left: 150px;
+  top: -124px;
+}
+.the-stakes-list {
+  position: relative;
+}
+.stake-card:hover::before {
+  opacity: 1;
+}
+.stake-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(351.92deg, #f25f29 9.45%, #0654f2 90.55%);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
 }

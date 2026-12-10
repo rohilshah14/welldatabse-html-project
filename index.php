@@ -139,6 +139,57 @@ same analysis every time the data changes.</p>
      </div>
     <!-- Problem Section -->
 
+    <!-- Stakes section -->
+     <div class="the-stakes-wrap bg-img-wrap">
+        <div class="container">
+            <div class="the-stakes">
+                <div class="content">
+                    <h2 class="h2">The Stakes</h2>
+                </div>
+                <div class="the-stakes-list">
+                    <img src="./assets/images/Generative_Object.png" alt="generative-object-icon" width="144" height="157" />
+<ul>
+                    <li>
+                        <div class="stake-card">
+                      <div class="clip-img clip-bottom">
+                                </div>
+                            <h3 class="h3">You can waste weeks chasing the wrong answer.</h3>
+                            <p>Your team can spend weeks
+investigating something that was
+a dead end from the start.</p>
+                        </div>
+                    </li>
+                        <li>
+                        <div class="stake-card">
+                      <div class="clip-img clip-bottom">
+                                </div>
+                            <h3 class="h3">Bad data can produce
+bad decisions.</h3>
+                            <p>Garbage in, garbage out! The quality of the underlying
+ data changes the quality of the
+ decision.</p>
+                        </div>
+                    </li>
+                        <li>
+                        <div class="stake-card">
+                      <div class="clip-img clip-bottom">
+                                </div>
+                            <h3 class="h3">Massive price hikes
+on
+ renewals</h3>
+                            <p>Renewal costs can skyrocket overnight
+with no warning before
+it happens!</p>
+                        </div>
+                    </li>
+                </ul>
+                </div>
+                
+            </div>
+        </div>
+     </div>
+    <!-- Stakes section -->
+
     <?php include("include/footer.php"); ?>
 </body>
 
