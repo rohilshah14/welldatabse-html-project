@@ -21,8 +21,30 @@
   .latest-from-wrap ul {
     padding: 0 40px;
   }
+  .what-expect-section .expect-list {
+    padding: 0;
+  }
 }
 @media (max-width: 1280px) {
+  .what-expect-section .expect-list ul {
+    padding: 0 20px;
+  }
+  .expect-card {
+    padding: 18px;
+  }
+  .put-better-section .btn-grp {
+    padding-top: 0;
+  }
+  .put-better-section .put-better .content .logo {
+    padding-top: 35px;
+  }
+  .what-expect,
+  .put-better-section {
+    padding: 48px 0;
+  }
+  .put-better {
+    margin: 0;
+  }
   .footer-bottom {
     padding: 20px 0 46px;
   }
@@ -233,6 +255,12 @@
   .footer-bottom {
     gap: 40px;
   }
+  .expect-list ul li {
+    width: 48.4%;
+  }
+  .put-better-section .put-better .content {
+    padding: 40px 15px;
+  }
 }
 @media (max-width: 767px) {
   .footer-bottom {
@@ -265,7 +293,8 @@
   .problem-card h3 {
     max-width: 100%;
   }
-  .the-problem-wrap, .latest-from-wrap {
+  .the-problem-wrap,
+  .latest-from-wrap {
     padding: 40px 0;
   }
   .content {
@@ -290,6 +319,21 @@
   .footer-top nav,
   .social-links {
     gap: 20px;
+  }
+  .expect-list ul li {
+    width: 100%;
+  }
+  .what-expect,
+  .put-better-section {
+    padding: 36px 0;
+  }
+  .put-better-section .btn-grp {
+    flex-wrap: wrap;
+  }
+  .expect-card {
+    padding: 14px;
+    gap: 20px;
+    min-height: 100%;
   }
 }
 @media (max-width: 475px) {
