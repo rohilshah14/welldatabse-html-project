@@ -75,3 +75,31 @@ $(document).ready(function () {
   toggleHeaderSticky();
   $(window).on("scroll", toggleHeaderSticky);
 });
+document.addEventListener("DOMContentLoaded", function () {
+  const items = document.querySelectorAll(".kf-item");
+  const previewImg = document.getElementById("kf-preview-img");
+
+  items.forEach(function (item) {
+    const header = item.querySelector(".kf-header");
+    header.addEventListener("click", function () {
+      if (item.classList.contains("active")) return;
+
+      items.forEach(function (el) {
+        el.classList.remove("active");
+        el.querySelector(".kf-header").setAttribute("aria-expanded", "false");
+      });
+
+      item.classList.add("active");
+      header.setAttribute("aria-expanded", "true");
+
+      const newSrc = item.getAttribute("data-image");
+      if (newSrc && previewImg.src !== newSrc) {
+        previewImg.classList.add("fading");
+        setTimeout(function () {
+          previewImg.src = newSrc;
+          previewImg.classList.remove("fading");
+        }, 180);
+      }
+    });
+  });
+});
