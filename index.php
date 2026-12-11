@@ -264,7 +264,7 @@ Building a Team</h3>
     <!-- Latest From Section -->
 
     <!-- key featurs section -->
-     <div class="key-feature-wrap">
+     <div class="key-feature-wrap bg-img-wrap">
         <div class="container">
             <div class="key-feature">
                 <div class="content">
@@ -274,7 +274,7 @@ Building a Team</h3>
 
                 <div class="kf-area">
                     <div class="kf-left">
-                        <div class="kf-item active" data-image="./assets/images/feature-find-analyze.png">
+                        <div class="kf-item active" data-image="./assets/images/banner-video.png">
                             <button class="kf-header" type="button" aria-expanded="true">
                                 <h3 class="h3">Find &amp; Analyze Data</h3>
                             </button>
@@ -301,7 +301,7 @@ Building a Team</h3>
                             </div>
                         </div>
 
-                           <div class="kf-item" data-image="./assets/images/feature-find-analyze.png">
+                           <div class="kf-item" data-image="./assets/images/screen.png">
                             <button class="kf-header" type="button" aria-expanded="true">
                                 <h3 class="h3">Connect & Export</h3>
                             </button>
@@ -328,7 +328,7 @@ Building a Team</h3>
                             </div>
                         </div>
 
-                          <div class="kf-item" data-image="./assets/images/feature-find-analyze.png">
+                          <div class="kf-item" data-image="./assets/images/banner-video.png">
                             <button class="kf-header" type="button" aria-expanded="true">
                                 <h3 class="h3">Enterprise Platform</h3>
                             </button>
@@ -359,8 +359,9 @@ Building a Team</h3>
                         <div class="kf-image-frame">
                             <img id="kf-preview-img" src="./assets/images/screen.png" width="670" height="460" alt="Feature Preview" />
                         </div>
-                        <div class="kf-image-frame">
-                            <img id="kf-preview-img" src="./assets/images/banner-video.png" width="670" height="460" alt="Feature Preview Two" />
+                        <div class="clip-images">
+                            <span class="clip-img clip-tr"></span>
+                            <span class="clip-img clip-bl"></span>
                         </div>
                     </div>
                 </div>
