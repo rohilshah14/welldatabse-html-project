@@ -1330,7 +1330,7 @@ footer a:hover {
 }
 
 /* Data You Can Trust Section */
-.data-trust-section {
+.data-trust-wrap {
   padding: 56px 0;
 }
 
@@ -1348,7 +1348,7 @@ footer a:hover {
   margin: 0;
 }
 
-.data-trust-grid {
+.data-trust ul {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
@@ -1356,7 +1356,7 @@ footer a:hover {
   margin: 0 auto;
 }
 
-.data-trust-card {
+.data-trust ul li {
   background:
     url("../images/stat-card-texture.png") no-repeat 0 0 / 100% 100%,
     linear-gradient(
@@ -1372,18 +1372,18 @@ footer a:hover {
   justify-content: flex-end;
   min-height: 160px;
 }
-.data-trust-section .content .h2 {
+.data-trust-wrap .content .h2 {
   color: var(--white-color);
 }
-.data-trust-section .content p {
+.data-trust-wrap .content p {
   color: var(--white-color);
   font-weight: 400;
 }
-.data-trust-section .content {
+.data-trust-wrap .content {
   gap: 24px;
   max-width: 640px;
 }
-.data-trust-number {
+.data-trust ul li .h3 {
   color: var(--white-color);
   font-size: 40px;
   font-weight: 400;
@@ -1392,7 +1392,7 @@ footer a:hover {
   margin-bottom: 6px;
 }
 
-.data-trust-label {
+.data-trust ul li p {
   color: var(--white-color);
   font-size: 16px;
   font-weight: 600;
