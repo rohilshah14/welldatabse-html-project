@@ -190,6 +190,66 @@ it happens!</p>
      </div>
     <!-- Stakes section -->
 
+      <!-- Who We Help Section -->
+    <div class="who-we-help-section">
+        <div class="container">
+            <div class="who-we-help-header">
+                <h2 class="h2">WHO WE HELP</h2>
+                <a href="#" class="btn btn-arrow">Ask us how<svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#0654F2"/>
+                </svg></a>
+            </div>
+            <div class="who-we-help-grid">
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Operators" width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Operators</h3>
+                        <p>Wells, production, forecasts, and operational data rarely live in one place, making it harder to see what's actually happening across your assets.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Financial Services"  width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Financial Services</h3>
+                        <p>Disconnected records and inconsistent datasets make it harder to evaluate opportunities, compare assets, and forecast performance with confidence.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Minerals & Royalties"  width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Minerals &amp; Royalties</h3>
+                        <p>Ownership, production history, well activity, and market context can be fragmented across sources, complicating asset evaluation.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Midstream" width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Midstream</h3>
+                        <p>Production, infrastructure, ownership, and regional activity can live across different sources, making the full picture difficult to see.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Oil Field Services"  width="200" height="120"/>
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Oil Field Services</h3>
+                        <p>Finding and reconciling the right well, production, and operational data can slow down the work before a project even gets moving.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Who We Help Section -->
+
     <!-- Latest From Section -->
     <div class="latest-from-wrap bg-img-wrap">
         <div class="container">

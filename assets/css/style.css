@@ -1134,6 +1134,7 @@ footer a:hover {
   backdrop-filter: blur(26.700000762939453px);
   background-color: var(--primary-color);
   border-radius: 18px;
+  margin: 0 72px;
 }
 .workflow-area {
   position: relative;
@@ -1262,4 +1263,69 @@ footer a:hover {
   justify-content: center;
   border-radius: 5px;
   color: var(--primary-color);
+}
+
+/* Who We Help Section */
+.who-we-help-section {
+
+  padding: 56px 0;
+}
+
+.who-we-help-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  margin-bottom: 44px;
+}
+
+.who-we-help-header .h2 {
+  color: var(--white-color);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.who-we-help-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 44px;
+  row-gap: 24px;
+}
+
+.who-we-help-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+.who-we-help-content {
+  padding-bottom: 22px;
+  border-bottom: 1px solid #848484;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+.who-we-help-img {
+  flex: 0 0 210px;
+  height: 120px;
+  overflow: hidden;
+}
+.who-we-help-content .h3 {
+  font-size: 20px;
+  color: var(--white-color);
+}
+.who-we-help-content p {
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 1.4;
+  color: var(--white-color);
+  font-weight: 400;
+}
+.who-we-help-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }

@@ -24,6 +24,9 @@
   .what-expect-section .expect-list {
     padding: 0;
   }
+  .workflow-power {
+    margin: 0;
+  }
 }
 @media (max-width: 1280px) {
   .workflow-power {
@@ -96,6 +99,12 @@
   }
   .kf-item .kf-header {
     padding: 24px;
+  }
+  .who-we-help-section {
+    padding: 44px 0;
+  }
+  .who-we-help-header {
+    margin-bottom: 36px;
   }
 }
 @media (max-width: 1024px) {
@@ -321,6 +330,15 @@
   .workflows-power-wrap {
     padding: 0 0 48px;
   }
+  .who-we-help-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .who-we-help-header {
+    margin-bottom: 26px;
+  }
+  .who-we-help-section {
+    padding: 36px 0;
+  }
 }
 @media (max-width: 767px) {
   .workflow-area {
@@ -428,5 +446,12 @@
   }
   .kf-list {
     grid-template-columns: repeat(1, 1fr);
+  }
+  .who-we-help-item {
+    flex-direction: column;
+  }
+  .who-we-help-img {
+    width: 100%;
+    height: 100%;
   }
 }
