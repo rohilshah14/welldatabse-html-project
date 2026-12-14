@@ -21,25 +21,37 @@
   .latest-from-wrap ul {
     padding: 0 40px;
   }
-  .what-expect-section .expect-list {
+  .what-expect-wrap .expect-list {
     padding: 0;
+  }
+  .workflow-power {
+    margin: 0;
   }
 }
 @media (max-width: 1280px) {
-  .what-expect-section .expect-list ul {
+  .workflow-power {
+    padding: 48px 35px;
+  }
+  .workflow-area {
+    gap: 32px;
+  }
+  .kf-area {
+    max-width: 100%;
+  }
+  .what-expect-wrap .expect-list ul {
     padding: 0 20px;
   }
   .expect-card {
     padding: 18px;
   }
-  .put-better-section .btn-grp {
+  .put-better-wrap .btn-grp {
     padding-top: 0;
   }
-  .put-better-section .put-better .content .logo {
+  .put-better-wrap .put-better .content .logo {
     padding-top: 35px;
   }
   .what-expect,
-  .put-better-section {
+  .put-better-wrap {
     padding: 48px 0;
   }
   .put-better {
@@ -81,6 +93,22 @@
   .logos-wrap {
     padding: 38px 0;
   }
+  .kf-body-inner {
+    padding: 0 24px 24px 24px;
+    gap: 20px;
+  }
+  .kf-item .kf-header {
+    padding: 24px;
+  }
+  .who-we-help-section {
+    padding: 44px 0;
+  }
+  .who-we-help-header {
+    margin-bottom: 36px;
+  }
+  .data-trust ul {
+    max-width: 1000px;
+  }
 }
 @media (max-width: 1024px) {
   .footer-top nav,
@@ -116,8 +144,8 @@
   .logos-wrap {
     padding: 34px 0;
   }
-  .clip-img,
-  .clip-img.clip-right {
+  .banner-wrap .clip-img,
+  .banner-wrap .clip-img.clip-right {
     height: 150px;
   }
   .logos-wrap .logos {
@@ -178,20 +206,17 @@
       opacity 0.35s ease,
       visibility 0.35s ease;
   }
-
   .header-right.menu-open {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
     transform: translateX(0);
   }
-
   .header-menu > ul {
     flex-direction: column;
     align-items: stretch;
     gap: 30px;
   }
-
   .header-menu ul li {
     width: 100%;
     flex-direction: column;
@@ -202,14 +227,12 @@
     justify-content: space-between;
     width: 100%;
   }
-
   .header-auth {
     flex-direction: column;
     align-items: stretch;
     gap: 30px;
     padding-top: 30px;
   }
-
   .header-auth .cta,
   .header-auth .btn-nav {
     width: 100%;
@@ -232,12 +255,10 @@
     margin: 0;
     background: transparent;
   }
-
   .has-submenu:hover > a .menu-arrow {
     transform: rotate(45deg);
     margin-top: -4px;
   }
-
   .has-submenu.open > a .menu-arrow {
     transform: rotate(225deg);
     margin-top: 4px;
@@ -258,11 +279,78 @@
   .expect-list ul li {
     width: 48.4%;
   }
-  .put-better-section .put-better .content {
+  .put-better-wrap .put-better .content {
     padding: 40px 15px;
+  }
+  .kf-area {
+    grid-template-columns: 100%;
+  }
+  .key-feature-wrap {
+    padding: 48px 0;
+  }
+  .workflow-power .content {
+    flex-direction: column;
+  }
+  .workflow-power .content .h2,
+  .workflow-power .content p,
+  .workflow-power ul p {
+    max-width: 100%;
+  }
+  .workflow-power ul {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .workflow-power ul li {
+    width: 100%;
+  }
+  .workflow-power ul li:first-child::after,
+  .workflow-power ul li:before {
+    height: 100%;
+    width: 1px;
+    left: 25px;
+  }
+  .workflow-power ul li:last-child:before {
+    width: 100%;
+    border-width: 0 0 0 1px;
+  }
+  .workflow-power {
+    padding: 36px 24px;
+  }
+  .workflow-power .cta .btn {
+    min-width: 100%;
+  }
+  .workflow-power ul p {
+    padding-left: 40px;
+  }
+  .workflows-power-wrap {
+    padding: 0 0 48px;
+  }
+  .who-we-help-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .who-we-help-header {
+    margin-bottom: 26px;
+  }
+  .who-we-help-section {
+    padding: 36px 0;
+  }
+  .data-trust-wrap {
+    padding: 50px 0;
   }
 }
 @media (max-width: 767px) {
+  .workflow-area {
+    gap: 24px;
+  }
+  .workflows-power-wrap {
+    padding: 0 0 34px;
+  }
+  .workflow-power ul {
+    gap: 20px;
+  }
+  .key-feature-wrap {
+    padding: 40px 0;
+  }
   .footer-bottom {
     gap: 30px;
   }
@@ -324,16 +412,32 @@
     width: 100%;
   }
   .what-expect,
-  .put-better-section {
+  .put-better-wrap {
     padding: 36px 0;
   }
-  .put-better-section .btn-grp {
+  .put-better-wrap .btn-grp {
     flex-wrap: wrap;
   }
   .expect-card {
     padding: 14px;
     gap: 20px;
     min-height: 100%;
+  }
+  .kf-right {
+    min-height: 100%;
+    padding: 24px;
+  }
+  .data-trust ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .data-trust-wrap {
+    padding: 44px 0;
+  }
+  .data-trust ul li .h3 {
+    font-size: 30px;
+  }
+  .data-trust ul li {
+    padding: 18px;
   }
 }
 @media (max-width: 475px) {
@@ -346,5 +450,21 @@
   .footer-bottom {
     flex-direction: column;
     gap: 20px;
+  }
+  .data-trust ul {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .kf-right .clip-images {
+    display: none;
+  }
+  .kf-list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .who-we-help-item {
+    flex-direction: column;
+  }
+  .who-we-help-img {
+    width: 100%;
+    height: 100%;
   }
 }

@@ -39,7 +39,6 @@
         </div>
     </div>
     <!-- banner Section -->
-
     <!-- Logos Section -->
     <div class="logos-wrap bg-img-wrap">
         <div class="container">
@@ -72,7 +71,6 @@
         </div>
     </div>
     <!-- Logos Section -->
-
     <!-- Problem Section -->
      <div class="the-problem-wrap bg-img-wrap">
         <div class="container">
@@ -138,7 +136,6 @@ same analysis every time the data changes.</p>
         </div>
      </div>
     <!-- Problem Section -->
-
     <!-- Stakes section -->
      <div class="the-stakes-wrap bg-img-wrap">
         <div class="container">
@@ -189,7 +186,92 @@ it happens!</p>
         </div>
      </div>
     <!-- Stakes section -->
-
+      <!-- Who We Help Section -->
+    <div class="who-we-help-section">
+        <div class="container">
+            <div class="who-we-help-header">
+                <h2 class="h2">WHO WE HELP</h2>
+                <a href="#" class="btn btn-arrow">Ask us how<svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#0654F2"/>
+                </svg></a>
+            </div>
+            <div class="who-we-help-grid">
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Operators" width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Operators</h3>
+                        <p>Wells, production, forecasts, and operational data rarely live in one place, making it harder to see what's actually happening across your assets.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Financial Services"  width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Financial Services</h3>
+                        <p>Disconnected records and inconsistent datasets make it harder to evaluate opportunities, compare assets, and forecast performance with confidence.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Minerals & Royalties"  width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Minerals &amp; Royalties</h3>
+                        <p>Ownership, production history, well activity, and market context can be fragmented across sources, complicating asset evaluation.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Midstream" width="200" height="120" />
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Midstream</h3>
+                        <p>Production, infrastructure, ownership, and regional activity can live across different sources, making the full picture difficult to see.</p>
+                    </div>
+                </div>
+                <div class="who-we-help-item">
+                    <div class="who-we-help-img">
+                        <img src="./assets/images/how-we-help.jpg" alt="Oil Field Services"  width="200" height="120"/>
+                    </div>
+                    <div class="who-we-help-content">
+                        <h3 class="h3">Oil Field Services</h3>
+                        <p>Finding and reconciling the right well, production, and operational data can slow down the work before a project even gets moving.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Who We Help Section -->
+     <!-- Data You Can Trust Section -->
+    <div class="data-trust-wrap">
+        <div class="container">
+            <div class="data-trust">
+              <div class="content">
+                  <h2 class="h2">DATA YOU CAN TRUST</h2>
+                <p>Work from one consistent dataset across jurisdictions, normalized at scale and ready to analyze without preprocessing. Bring private operational data alongside public records, with source documents connected back to each well.</p>
+              </div>
+                 <ul>
+                <li class="data-trust-card">
+                    <h3 class="h3">20,000 +</h3>
+                    <p>Users</p>
+</li>
+                <li class="data-trust-card">
+                    <h3 class="h3">12,000 +</h3>
+                    <p>Companies</p>
+</li>
+                <li class="data-trust-card">
+                    <h3 class="h3">6M +</h3>
+                    <p>Wells</p>
+</li>
+</ul>
+            </div>
+         
+        </div>
+    </div>
+    <!-- Data You Can Trust Section -->
     <!-- Latest From Section -->
     <div class="latest-from-wrap bg-img-wrap">
         <div class="container">
@@ -262,9 +344,161 @@ Building a Team</h3>
         </div>
     </div>
     <!-- Latest From Section -->
+    <!-- key featurs section -->
+     <div class="key-feature-wrap bg-img-wrap">
+        <div class="container">
+            <div class="key-feature">
+                <div class="content">
+                    <h2 class="h2">Key Feature</h2>
+                    <p>Everything inside WellDatabase is built around three connected solutions that help oil & gas teams find data, connect workflows, and scale operations.</p>
+                </div>
 
+                <div class="kf-area">
+                    <div class="kf-left">
+                        <div class="kf-item active" data-image="./assets/images/banner-video.png">
+                            <button class="kf-header" type="button" aria-expanded="true">
+                                <h3 class="h3">Find &amp; Analyze Data</h3>
+                            </button>
+                            <div class="kf-body">
+                                <div class="kf-body-inner">
+                                    <p >
+                                        Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
+                                    </p>
+                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <ul class="kf-list">
+                                        <li>Search &amp; Discovery</li>
+                                        <li>Coverage</li>
+                                        <li>Mapping</li>
+                                        <li>Welly AI</li>
+                                        <li>Analytics</li>
+                                        <li>Economics (Beta)</li>
+                                    </ul>
+                                                          <a href="#" class="btn btn-fill">Learn More
+                            <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"/>
+                        </svg>
+ </a>
+                                </div>
+                            </div>
+                        </div>
+
+                           <div class="kf-item" data-image="./assets/images/screen.png">
+                            <button class="kf-header" type="button" aria-expanded="true">
+                                <h3 class="h3">Connect & Export</h3>
+                            </button>
+                            <div class="kf-body">
+                                <div class="kf-body-inner">
+                                    <p >
+                                        Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
+                                    </p>
+                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <ul class="kf-list">
+                                        <li>Search &amp; Discovery</li>
+                                        <li>Coverage</li>
+                                        <li>Mapping</li>
+                                        <li>Welly AI</li>
+                                        <li>Analytics</li>
+                                        <li>Economics (Beta)</li>
+                                    </ul>
+                                                          <a href="#" class="btn btn-fill">Learn More
+                            <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"/>
+                        </svg>
+ </a>
+                                </div>
+                            </div>
+                        </div>
+
+                          <div class="kf-item" data-image="./assets/images/banner-video.png">
+                            <button class="kf-header" type="button" aria-expanded="true">
+                                <h3 class="h3">Enterprise Platform</h3>
+                            </button>
+                            <div class="kf-body">
+                                <div class="kf-body-inner">
+                                    <p >
+                                        Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
+                                    </p>
+                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <ul class="kf-list">
+                                        <li>Search &amp; Discovery</li>
+                                        <li>Coverage</li>
+                                        <li>Mapping</li>
+                                        <li>Welly AI</li>
+                                        <li>Analytics</li>
+                                        <li>Economics (Beta)</li>
+                                    </ul>
+                                                          <a href="#" class="btn btn-fill">Learn More
+                            <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"/>
+                        </svg>
+ </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kf-right">
+                        <div class="kf-image-frame">
+                            <img id="kf-preview-img" src="./assets/images/screen.png" width="670" height="460" alt="Feature Preview" />
+                        </div>
+                        <div class="clip-images">
+                            <span class="clip-img clip-tr"></span>
+                            <span class="clip-img clip-bl"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+     <!-- key feature section -->
+    <!-- Workflows Power Section -->
+    <div class="workflows-power-wrap bg-img-wrap">
+        <div class="container">
+            <div class="workflow-power">
+                <div class="workflow-img">
+                    <img src="./assets/images/workflow-img.png" alt="workflow-img" width="1126" height="524" />
+                </div>
+                <div class="workflow-area">
+ <div class="content">
+                    <h2 class="h2">The workflows powering
+modern oil & gas teams</h2>
+<p>Most platforms solve one step of the workflow. WellDatabase connects them all through one operational ecosystem built on trusted public and private data.</p>
+                </div>
+                <ul>
+                    <li>
+                        <div class="step-wrap">
+                            <span>1</span>
+                            <div class="text">Sign Up</div>
+                        </div>
+                        <p>Get started quickly with immediate access to trusted public datasets and securely connect your private operational data to begin working in one connected platform.</p>
+                    </li>
+                     <li>
+                        <div class="step-wrap">
+                            <span>2</span>
+                            <div class="text">Analyze</div>
+                        </div>
+                        <p>Circle the wells you need. The analysis is already there; pre-built and ready to use, with no setup or charts to build from scratch.</p>
+                    </li>
+                     <li>
+                        <div class="step-wrap">
+                            <span>3</span>
+                            <div class="text">Export</div>
+                        </div>
+                        <p>Share reports, forecasts, maps, and operational insights with your team or integrate data into existing business systems through flexible exports and APIs.</p>
+                    </li>
+                </ul>
+                <div class="cta">
+                    <a href="#" class="btn btn-arrow">Get Started<svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#0654F2"/>
+</svg></a>
+                </div>
+                </div>
+               
+            </div>
+        </div>
+    </div>
+     <!-- Workflows Power Section -->
     <!-- What Expect Section -->
-     <div class="what-expect-section">
+     <div class="what-expect-wrap">
         <img src="./assets/images/bg-element-topography.png" alt="expect-bg-img" width="1370" height="784" class="expect-bg-img"/>
         <div class="container">
             <div class="what-expect">
@@ -360,9 +594,59 @@ upfront</p>
         </div>
      </div>
      <!-- What Expect Section -->
-
+    <!-- What Teams Are Achieving Section -->
+    <div class="teams-achieving-wrap">
+        <div class="container">
+            <div class="teams-achieving-wrap">
+                <div class="teams-achieving-left">
+                    <h2 class="h2">WHAT TEAMS<br>ARE ACHIEVING<br>WITH<br>WELLDATABASE</h2>
+                </div>
+                <div class="teams-achieving-right">
+                    <div class="teams-achieving-slider">
+                        <div class="teams-achieving-slide">
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <div class="teams-achieving-role">Reservoir Engineering Manager</div>
+                                    <div class="teams-achieving-company">Baker Hughes</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="teams-achieving-slide">
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>Having well, production, and activity data in one place saves our team a significant amount of time.</h3>
+                                    <p>The mapping and analytics make it easy to move from a broad market view down to the individual wells that actually matter.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <div class="teams-achieving-role">VP of Operations</div>
+                                    <div class="teams-achieving-company">slb</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="teams-achieving-slide">
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <div class="teams-achieving-role">Reservoir Engineering Manager</div>
+                                    <div class="teams-achieving-company">Baker Hughes</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- What Teams Are Achieving Section -->
     <!-- Put Better Section -->
-    <div class="put-better-section">
+    <div class="put-better-wrap">
         <div class="container">
             <div class="put-better">
                 <div class="better-img">
@@ -401,6 +685,8 @@ upfront</p>
 
 
     <?php include("include/footer.php"); ?>
+
+
 </body>
 
 </html>
