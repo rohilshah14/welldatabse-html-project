@@ -21,7 +21,7 @@
   .latest-from-wrap ul {
     padding: 0 40px;
   }
-  .what-expect-section .expect-list {
+  .what-expect-wrap .expect-list {
     padding: 0;
   }
   .workflow-power {
@@ -38,20 +38,20 @@
   .kf-area {
     max-width: 100%;
   }
-  .what-expect-section .expect-list ul {
+  .what-expect-wrap .expect-list ul {
     padding: 0 20px;
   }
   .expect-card {
     padding: 18px;
   }
-  .put-better-section .btn-grp {
+  .put-better-wrap .btn-grp {
     padding-top: 0;
   }
-  .put-better-section .put-better .content .logo {
+  .put-better-wrap .put-better .content .logo {
     padding-top: 35px;
   }
   .what-expect,
-  .put-better-section {
+  .put-better-wrap {
     padding: 48px 0;
   }
   .put-better {
@@ -230,7 +230,6 @@
     justify-content: space-between;
     width: 100%;
   }
-
   .header-auth {
     flex-direction: column;
     align-items: stretch;
@@ -286,7 +285,7 @@
   .expect-list ul li {
     width: 48.4%;
   }
-  .put-better-section .put-better .content {
+  .put-better-wrap .put-better .content {
     padding: 40px 15px;
   }
   .kf-area {
@@ -420,10 +419,10 @@
     width: 100%;
   }
   .what-expect,
-  .put-better-section {
+  .put-better-wrap {
     padding: 36px 0;
   }
-  .put-better-section .btn-grp {
+  .put-better-wrap .btn-grp {
     flex-wrap: wrap;
   }
   .expect-card {

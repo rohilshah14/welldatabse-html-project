@@ -39,7 +39,6 @@
         </div>
     </div>
     <!-- banner Section -->
-
     <!-- Logos Section -->
     <div class="logos-wrap bg-img-wrap">
         <div class="container">
@@ -72,7 +71,6 @@
         </div>
     </div>
     <!-- Logos Section -->
-
     <!-- Problem Section -->
      <div class="the-problem-wrap bg-img-wrap">
         <div class="container">
@@ -138,7 +136,6 @@ same analysis every time the data changes.</p>
         </div>
      </div>
     <!-- Problem Section -->
-
     <!-- Stakes section -->
      <div class="the-stakes-wrap bg-img-wrap">
         <div class="container">
@@ -189,7 +186,6 @@ it happens!</p>
         </div>
      </div>
     <!-- Stakes section -->
-
       <!-- Who We Help Section -->
     <div class="who-we-help-section">
         <div class="container">
@@ -249,7 +245,6 @@ it happens!</p>
         </div>
     </div>
     <!-- Who We Help Section -->
-
      <!-- Data You Can Trust Section -->
     <div class="data-trust-wrap">
         <div class="container">
@@ -277,8 +272,6 @@ it happens!</p>
         </div>
     </div>
     <!-- Data You Can Trust Section -->
-
-
     <!-- Latest From Section -->
     <div class="latest-from-wrap bg-img-wrap">
         <div class="container">
@@ -351,7 +344,6 @@ Building a Team</h3>
         </div>
     </div>
     <!-- Latest From Section -->
-
     <!-- key featurs section -->
      <div class="key-feature-wrap bg-img-wrap">
         <div class="container">
@@ -458,7 +450,6 @@ Building a Team</h3>
         </div>
      </div>
      <!-- key feature section -->
-
     <!-- Workflows Power Section -->
     <div class="workflows-power-wrap bg-img-wrap">
         <div class="container">
@@ -506,9 +497,8 @@ modern oil & gas teams</h2>
         </div>
     </div>
      <!-- Workflows Power Section -->
-
     <!-- What Expect Section -->
-     <div class="what-expect-section">
+     <div class="what-expect-wrap">
         <img src="./assets/images/bg-element-topography.png" alt="expect-bg-img" width="1370" height="784" class="expect-bg-img"/>
         <div class="container">
             <div class="what-expect">
@@ -604,9 +594,8 @@ upfront</p>
         </div>
      </div>
      <!-- What Expect Section -->
-
     <!-- What Teams Are Achieving Section -->
-    <div class="teams-achieving-section">
+    <div class="teams-achieving-wrap">
         <div class="container">
             <div class="teams-achieving-wrap">
                 <div class="teams-achieving-left">
@@ -656,9 +645,8 @@ upfront</p>
         </div>
     </div>
     <!-- What Teams Are Achieving Section -->
-
     <!-- Put Better Section -->
-    <div class="put-better-section">
+    <div class="put-better-wrap">
         <div class="container">
             <div class="put-better">
                 <div class="better-img">
