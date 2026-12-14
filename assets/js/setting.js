@@ -103,3 +103,28 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+
+
+jQuery(document).ready(function ($) {
+  if ($(".teams-achieving-slider").length && !$(".teams-achieving-slider").hasClass("slick-initialized")) {
+    $(".teams-achieving-slider").slick({
+      slidesToShow: 2,
+      slidesToScroll: 1,
+      infinite: true,
+      speed: 500,
+      cssEase: "ease-in-out",
+      swipeToSlide: true,
+      draggable: true,
+      arrows: false,
+      dots: true,
+      responsive: [
+        {
+          breakpoint: 991,
+          settings: {
+            slidesToShow: 1
+          }
+        }
+      ]
+    });
+  }
+});

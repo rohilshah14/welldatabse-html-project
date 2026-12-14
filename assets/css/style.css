@@ -1398,3 +1398,152 @@ footer a:hover {
   font-weight: 600;
   line-height: 1.3;
 }
+
+
+/* What Teams Are Achieving Section */
+.teams-achieving-section {
+  background-color: #0b1636;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 20px 20px;
+  padding: 80px 0 90px;
+  overflow: hidden;
+}
+
+.teams-achieving-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+.teams-achieving-left {
+  flex: 0 0 300px;
+}
+
+.teams-achieving-left .h2 {
+  color: var(--white-color);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.teams-achieving-right {
+  flex: 1;
+  min-width: 0;
+  margin-right: -120px;
+}
+
+.teams-achieving-slider .slick-list {
+  overflow: hidden;
+}
+
+.teams-achieving-slide {
+  padding-right: 20px;
+}
+
+.teams-achieving-card {
+  background:
+    url('../images/stat-card-texture.png') no-repeat 0 0 / 100% 100%,
+    linear-gradient(45deg, rgba(242, 95, 41, 0.62) 0%, rgba(33, 106, 253, 0.72) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 36px 28px 30px;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.teams-achieving-body h3 {
+  color: var(--white-color);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 16px;
+}
+
+.teams-achieving-body p {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.teams-achieving-footer {
+  margin-top: 28px;
+}
+
+.teams-achieving-role {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 12px;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.teams-achieving-company {
+  color: var(--white-color);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.teams-achieving-slider .slick-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-top: 28px;
+  padding: 0;
+  list-style: none;
+  max-width: 240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.teams-achieving-slider .slick-dots li {
+  flex: 1;
+  height: 4px;
+  margin: 0;
+}
+
+.teams-achieving-slider .slick-dots li button {
+  width: 100%;
+  height: 4px;
+  padding: 0;
+  border: 0;
+  font-size: 0;
+  background: rgba(6, 84, 242, 0.65);
+  cursor: pointer;
+  display: block;
+}
+
+.teams-achieving-slider .slick-dots li:first-child button {
+  border-radius: 999px 0 0 999px;
+}
+
+.teams-achieving-slider .slick-dots li:last-child button {
+  border-radius: 0 999px 999px 0;
+}
+
+.teams-achieving-slider .slick-dots li.slick-active button {
+  background: var(--white-color);
+  border-radius: 999px;
+}
+
+@media (max-width: 991px) {
+  .teams-achieving-wrap {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .teams-achieving-left {
+    flex: none;
+  }
+
+  .teams-achieving-right {
+    width: 100%;
+    margin-right: 0;
+  }
+}

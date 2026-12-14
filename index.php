@@ -605,6 +605,58 @@ upfront</p>
      </div>
      <!-- What Expect Section -->
 
+    <!-- What Teams Are Achieving Section -->
+    <div class="teams-achieving-section">
+        <div class="container">
+            <div class="teams-achieving-wrap">
+                <div class="teams-achieving-left">
+                    <h2 class="h2">WHAT TEAMS<br>ARE ACHIEVING<br>WITH<br>WELLDATABASE</h2>
+                </div>
+                <div class="teams-achieving-right">
+                    <div class="teams-achieving-slider">
+                        <div class="teams-achieving-slide">
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <div class="teams-achieving-role">Reservoir Engineering Manager</div>
+                                    <div class="teams-achieving-company">Baker Hughes</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="teams-achieving-slide">
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>Having well, production, and activity data in one place saves our team a significant amount of time.</h3>
+                                    <p>The mapping and analytics make it easy to move from a broad market view down to the individual wells that actually matter.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <div class="teams-achieving-role">VP of Operations</div>
+                                    <div class="teams-achieving-company">slb</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="teams-achieving-slide">
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <div class="teams-achieving-role">Reservoir Engineering Manager</div>
+                                    <div class="teams-achieving-company">Baker Hughes</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- What Teams Are Achieving Section -->
+
     <!-- Put Better Section -->
     <div class="put-better-section">
         <div class="container">
