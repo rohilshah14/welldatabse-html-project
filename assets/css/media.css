@@ -206,20 +206,17 @@
       opacity 0.35s ease,
       visibility 0.35s ease;
   }
-
   .header-right.menu-open {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
     transform: translateX(0);
   }
-
   .header-menu > ul {
     flex-direction: column;
     align-items: stretch;
     gap: 30px;
   }
-
   .header-menu ul li {
     width: 100%;
     flex-direction: column;
@@ -236,7 +233,6 @@
     gap: 30px;
     padding-top: 30px;
   }
-
   .header-auth .cta,
   .header-auth .btn-nav {
     width: 100%;
@@ -259,12 +255,10 @@
     margin: 0;
     background: transparent;
   }
-
   .has-submenu:hover > a .menu-arrow {
     transform: rotate(45deg);
     margin-top: -4px;
   }
-
   .has-submenu.open > a .menu-arrow {
     transform: rotate(225deg);
     margin-top: 4px;
@@ -325,7 +319,6 @@
   .workflow-power .cta .btn {
     min-width: 100%;
   }
-
   .workflow-power ul p {
     padding-left: 40px;
   }

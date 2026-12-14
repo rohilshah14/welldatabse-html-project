@@ -115,8 +115,9 @@ jQuery(document).ready(function ($) {
     !$teamsSlider.hasClass("slick-initialized")
   ) {
     $teamsSlider.slick({
-      slidesToShow: 2,
+      slidesToShow: 1,
       slidesToScroll: 1,
+      variableWidth: true,
       infinite: true,
       speed: 500,
       cssEase: "ease-in-out",
@@ -126,8 +127,9 @@ jQuery(document).ready(function ($) {
       dots: true,
       responsive: [
         {
-          breakpoint: 991,
+          breakpoint: 575,
           settings: {
+            variableWidth: false,
             slidesToShow: 1,
           },
         },

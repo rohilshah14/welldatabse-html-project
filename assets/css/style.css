@@ -79,7 +79,6 @@ input[type="submit"] {
   -webkit-border-radius: 0;
   border-radius: 0;
 }
-
 input,
 textarea,
 select {
@@ -87,17 +86,14 @@ select {
   resize: none;
   font-family: var(--font-family);
 }
-
 a,
 input,
 button {
   outline: none !important;
 }
-
 button::-moz-focus-inner {
   border: 0;
 }
-
 h1,
 .h1,
 h2,
@@ -113,21 +109,18 @@ h6,
   margin: 0;
   padding: 0;
 }
-
 img {
   border: 0;
   vertical-align: top;
   max-width: 100%;
   height: auto;
 }
-
 ul,
 ol {
   margin: 0;
   padding: 0;
   list-style: none;
 }
-
 p {
   margin: 0 0 15px 0;
   padding: 0;
@@ -135,7 +128,6 @@ p {
 p + p {
   padding-top: 24px;
 }
-
 .slick-slide {
   outline: none !important;
 }
@@ -152,43 +144,34 @@ a:focus {
   outline: none;
   text-decoration: none;
 }
-
 input[type="search"]::-ms-clear {
   display: none;
   width: 0;
   height: 0;
 }
-
 input[type="search"]::-ms-reveal {
   display: none;
   width: 0;
   height: 0;
 }
-
 input[type="search"]::-webkit-search-decoration,
 input[type="search"]::-webkit-search-cancel-button,
 input[type="search"]::-webkit-search-results-button,
 input[type="search"]::-webkit-search-results-decoration {
   display: none;
 }
-
 input[type="search"] {
   -webkit-appearance: textfield;
   -webkit-appearance: none;
   -moz-appearance: none;
   appearance: none;
 }
-
 .search-dropdown input {
   -webkit-appearance: textfield;
   -webkit-appearance: none;
   -moz-appearance: none;
   appearance: none;
 }
-
-/*==============================================================
-	Bootstrap Hack
-==============================================================*/
 .form-control::-webkit-input-placeholder {
   opacity: 1;
   color: var(--primary-color);
@@ -218,11 +201,6 @@ input::-moz-placeholder {
 input:-ms-input-placeholder {
   opacity: 1;
 }
-
-/*==============================================================
-	Custom Style
-==============================================================*/
-
 .container {
   max-width: 1440px;
   width: 100%;
@@ -269,7 +247,6 @@ h4 {
   color: var(--white-color);
   line-height: 1.3;
 }
-
 .p,
 p {
   font-size: 16px;
@@ -331,7 +308,6 @@ svg path,
 svg {
   transition: var(--transition);
 }
-/* header start */
 .header-wrap {
   position: sticky;
   top: 0;
@@ -430,7 +406,6 @@ svg {
   visibility: visible;
   transform: translateY(0);
 }
-
 .has-submenu:hover > a .menu-arrow {
   transform: rotate(225deg);
   margin-top: 4px;
@@ -481,7 +456,11 @@ svg {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  mask-image: linear-gradient(to bottom, transparent 30%, var(--blac) 80%);
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 30%,
+    var(--black-color) 80%
+  );
 }
 .banner-content {
   display: flex;
@@ -1086,7 +1065,6 @@ footer a:hover {
     var(--orange-color) 0%,
     var(--primary-color) 100%
   );
-
   min-height: 480px;
 }
 .kf-image-frame {
@@ -1216,7 +1194,6 @@ footer a:hover {
   content: "";
   border: 1px dashed rgba(255, 255, 255, 1);
   top: 24px;
-
   height: 1px;
   position: absolute;
   z-index: 1;
@@ -1401,12 +1378,13 @@ footer a:hover {
 .teams-achieving-right {
   flex: 1;
   min-width: 0;
-  margin-right: -120px;
+  margin-right: calc(-50vw + 50%);
 }
 .teams-achieving-slider .slick-list {
   overflow: hidden;
 }
 .teams-achieving-slide {
+  width: 420px;
   padding-right: 20px;
 }
 .teams-achieving-card {
@@ -1469,6 +1447,7 @@ footer a:hover {
   flex: 1;
   height: 4px;
   margin: 0;
+  transition: flex 0.35s ease;
 }
 .teams-achieving-slider .slick-dots li button {
   width: 100%;
@@ -1479,6 +1458,9 @@ footer a:hover {
   background: rgba(6, 84, 242, 0.65);
   cursor: pointer;
   display: block;
+  transition:
+    background-color 0.35s ease,
+    border-radius 0.35s ease;
 }
 .teams-achieving-slider .slick-dots li:first-child button {
   border-radius: 999px 0 0 999px;
