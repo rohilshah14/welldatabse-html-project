@@ -1158,6 +1158,7 @@ footer a:hover {
   object-fit: cover;
 }
 .workflow-power .content {
+  padding: 0;
   position: relative;
   z-index: 1;
   display: flex;
@@ -1189,6 +1190,7 @@ footer a:hover {
 }
 .workflow-power ul {
   display: flex;
+  gap: 10px;
   flex-wrap: nowrap;
   width: 100%;
 }
@@ -1200,29 +1202,45 @@ footer a:hover {
 .workflow-power ul li {
   width: 33.33%;
   position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 24px;
 }
 .workflow-power ul li:first-child::after {
-  left: -45px;
+  left: -48px;
+  width: 48px;
 }
 .workflow-power ul li:first-child::after,
 .workflow-power ul li:before {
   content: "";
   border: 1px dashed rgba(255, 255, 255, 1);
   top: 24px;
-  width: 100%;
+
   height: 1px;
   position: absolute;
+  z-index: 1;
 }
 .workflow-power ul li:before {
-  right: -45px;
+  right: 0;
+  width: 298px;
+}
+.workflow-power ul li:last-child:before {
+  right: -40px;
+  width: 348px;
 }
 .workflow-power .content p {
   max-width: 562px;
   color: var(--white-color);
 }
 .step-wrap {
+  position: relative;
+  z-index: 2;
   padding: 10px;
-  background: rgba(205, 221, 254, 0.34);
+  background:
+    linear-gradient(rgba(205, 221, 254, 0.34), rgba(205, 221, 254, 0.34)),
+    var(--primary-color);
   display: inline-flex;
   gap: 12px;
   align-items: center;
@@ -1244,11 +1262,4 @@ footer a:hover {
   justify-content: center;
   border-radius: 5px;
   color: var(--primary-color);
-}
-.workflow-power ul li {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-
-  gap: 24px;
 }

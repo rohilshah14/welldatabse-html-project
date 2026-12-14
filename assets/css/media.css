@@ -26,6 +26,12 @@
   }
 }
 @media (max-width: 1280px) {
+  .workflow-power {
+    padding: 48px 35px;
+  }
+  .workflow-area {
+    gap: 32px;
+  }
   .kf-area {
     max-width: 100%;
   }
@@ -277,8 +283,55 @@
   .key-feature-wrap {
     padding: 48px 0;
   }
+  .workflow-power .content {
+    flex-direction: column;
+  }
+  .workflow-power .content .h2,
+  .workflow-power .content p,
+  .workflow-power ul p {
+    max-width: 100%;
+  }
+  .workflow-power ul {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .workflow-power ul li {
+    width: 100%;
+  }
+  .workflow-power ul li:first-child::after,
+  .workflow-power ul li:before {
+    height: 100%;
+    width: 1px;
+    left: 25px;
+  }
+  .workflow-power ul li:last-child:before {
+    width: 100%;
+    border-width: 0 0 0 1px;
+  }
+  .workflow-power {
+    padding: 36px 24px;
+  }
+  .workflow-power .cta .btn {
+    min-width: 100%;
+  }
+
+  .workflow-power ul p {
+    padding-left: 40px;
+  }
+  .workflows-power-wrap {
+    padding: 0 0 48px;
+  }
 }
 @media (max-width: 767px) {
+  .workflow-area {
+    gap: 24px;
+  }
+  .workflows-power-wrap {
+    padding: 0 0 34px;
+  }
+  .workflow-power ul {
+    gap: 20px;
+  }
   .key-feature-wrap {
     padding: 40px 0;
   }
