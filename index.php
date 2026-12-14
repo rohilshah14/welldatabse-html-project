@@ -9,7 +9,7 @@
     <?php include("include/header.php"); ?>
 
     <!-- banner Section -->
-    <div class="banner-wrap">
+    <section class="banner-wrap">
         <div class="container">
             <div class="banner">
                 <div class="banner-img">
@@ -37,10 +37,10 @@
                 <div class="clip-img clip-right"></div>
             </div>
         </div>
-    </div>
+</section>
     <!-- banner Section -->
     <!-- Logos Section -->
-    <div class="logos-wrap bg-img-wrap">
+    <section class="logos-wrap bg-img-wrap">
         <div class="container">
             <div class="logos">
                 <div class="logo-img">
@@ -69,10 +69,10 @@
                 </div>
             </div>
         </div>
-    </div>
+</section>
     <!-- Logos Section -->
     <!-- Problem Section -->
-     <div class="the-problem-wrap bg-img-wrap">
+     <section class="the-problem-wrap bg-img-wrap">
         <div class="container">
             <div class="the-problem">
                 <div class="content">
@@ -134,10 +134,10 @@ same analysis every time the data changes.</p>
                 </ul>
             </div>
         </div>
-     </div>
+</section>
     <!-- Problem Section -->
     <!-- Stakes section -->
-     <div class="the-stakes-wrap bg-img-wrap">
+     <section class="the-stakes-wrap bg-img-wrap">
         <div class="container">
             <div class="the-stakes">
                 <div class="content">
@@ -184,10 +184,10 @@ it happens!</p>
                 
             </div>
         </div>
-     </div>
+</section>
     <!-- Stakes section -->
       <!-- Who We Help Section -->
-    <div class="who-we-help-section">
+    <section class="who-we-help-section">
         <div class="container">
             <div class="who-we-help-header">
                 <h2 class="h2">WHO WE HELP</h2>
@@ -243,10 +243,10 @@ it happens!</p>
                 </div>
             </div>
         </div>
-    </div>
+</section>
     <!-- Who We Help Section -->
      <!-- Data You Can Trust Section -->
-    <div class="data-trust-wrap">
+    <section class="data-trust-wrap">
         <div class="container">
             <div class="data-trust">
               <div class="content">
@@ -270,10 +270,10 @@ it happens!</p>
             </div>
          
         </div>
-    </div>
+</section>
     <!-- Data You Can Trust Section -->
     <!-- Latest From Section -->
-    <div class="latest-from-wrap bg-img-wrap">
+    <section class="latest-from-wrap bg-img-wrap">
         <div class="container">
             <div class="latest-from">
                 <div class="content">
@@ -342,10 +342,10 @@ Building a Team</h3>
                 </ul>
             </div>
         </div>
-    </div>
+</section>
     <!-- Latest From Section -->
     <!-- key featurs section -->
-     <div class="key-feature-wrap bg-img-wrap">
+     <section class="key-feature-wrap bg-img-wrap">
         <div class="container">
             <div class="key-feature">
                 <div class="content">
@@ -448,10 +448,10 @@ Building a Team</h3>
                 </div>
             </div>
         </div>
-     </div>
+</section>
      <!-- key feature section -->
     <!-- Workflows Power Section -->
-    <div class="workflows-power-wrap bg-img-wrap">
+    <section class="workflows-power-wrap bg-img-wrap">
         <div class="container">
             <div class="workflow-power">
                 <div class="workflow-img">
@@ -495,10 +495,10 @@ modern oil & gas teams</h2>
                
             </div>
         </div>
-    </div>
+</section>
      <!-- Workflows Power Section -->
     <!-- What Expect Section -->
-     <div class="what-expect-wrap">
+     <section class="what-expect-wrap">
         <img src="./assets/images/bg-element-topography.png" alt="expect-bg-img" width="1370" height="784" class="expect-bg-img"/>
         <div class="container">
             <div class="what-expect">
@@ -592,10 +592,10 @@ upfront</p>
                 
             </div>
         </div>
-     </div>
+</section>
      <!-- What Expect Section -->
     <!-- What Teams Are Achieving Section -->
-    <div class="teams-achieving-wrap">
+    <section class="teams-achieving-wrap">
         <div class="container">
             <div class="teams-achieving-wrap">
                 <div class="teams-achieving-left">
@@ -643,10 +643,10 @@ upfront</p>
                 </div>
             </div>
         </div>
-    </div>
+</section>
     <!-- What Teams Are Achieving Section -->
     <!-- Put Better Section -->
-    <div class="put-better-wrap">
+    <section class="put-better-wrap">
         <div class="container">
             <div class="put-better">
                 <div class="better-img">
@@ -680,7 +680,7 @@ upfront</p>
                 </div>
             </div>
         </div>
-    </div>
+</section>
          <!-- Put Better Section -->
 
 
