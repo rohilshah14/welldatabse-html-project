@@ -106,6 +106,9 @@
   .who-we-help-header {
     margin-bottom: 36px;
   }
+  .data-trust-grid {
+    max-width: 1000px;
+  }
 }
 @media (max-width: 1024px) {
   .footer-top nav,
@@ -339,6 +342,9 @@
   .who-we-help-section {
     padding: 36px 0;
   }
+  .data-trust-section {
+    padding: 50px 0;
+  }
 }
 @media (max-width: 767px) {
   .workflow-area {
@@ -429,6 +435,18 @@
     min-height: 100%;
     padding: 24px;
   }
+  .data-trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .data-trust-section {
+    padding: 44px 0;
+  }
+  .data-trust-number {
+    font-size: 30px;
+  }
+  .data-trust-card {
+    padding: 18px;
+  }
 }
 @media (max-width: 475px) {
   .header-right {
@@ -440,6 +458,9 @@
   .footer-bottom {
     flex-direction: column;
     gap: 20px;
+  }
+  .data-trust-grid {
+    grid-template-columns: repeat(1, 1fr);
   }
   .kf-right .clip-images {
     display: none;

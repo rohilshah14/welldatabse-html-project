@@ -1267,7 +1267,6 @@ footer a:hover {
 
 /* Who We Help Section */
 .who-we-help-section {
-
   padding: 56px 0;
 }
 
@@ -1328,4 +1327,74 @@ footer a:hover {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+/* Data You Can Trust Section */
+.data-trust-section {
+  padding: 56px 0;
+}
+
+.data-trust-header .h2 {
+  color: var(--white-color);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 16px;
+}
+
+.data-trust-header p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.data-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 684px;
+  margin: 0 auto;
+}
+
+.data-trust-card {
+  background:
+    url("../images/stat-card-texture.png") no-repeat 0 0 / 100% 100%,
+    linear-gradient(
+      45deg,
+      rgba(242, 95, 41, 0.62) 0%,
+      rgba(33, 106, 253, 0.62) 100%
+    );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 160px;
+}
+.data-trust-section .content .h2 {
+  color: var(--white-color);
+}
+.data-trust-section .content p {
+  color: var(--white-color);
+  font-weight: 400;
+}
+.data-trust-section .content {
+  gap: 24px;
+  max-width: 640px;
+}
+.data-trust-number {
+  color: var(--white-color);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -1%;
+  margin-bottom: 6px;
+}
+
+.data-trust-label {
+  color: var(--white-color);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
 }

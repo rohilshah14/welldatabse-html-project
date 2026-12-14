@@ -250,6 +250,35 @@ it happens!</p>
     </div>
     <!-- Who We Help Section -->
 
+     <!-- Data You Can Trust Section -->
+    <div class="data-trust-section">
+        <div class="container">
+            <div class="data-trust">
+              <div class="content">
+                  <h2 class="h2">DATA YOU CAN TRUST</h2>
+                <p>Work from one consistent dataset across jurisdictions, normalized at scale and ready to analyze without preprocessing. Bring private operational data alongside public records, with source documents connected back to each well.</p>
+              </div>
+                 <div class="data-trust-grid">
+                <div class="data-trust-card">
+                    <div class="data-trust-number">20,000 +</div>
+                    <div class="data-trust-label">Users</div>
+                </div>
+                <div class="data-trust-card">
+                    <div class="data-trust-number">12,000 +</div>
+                    <div class="data-trust-label">Companies</div>
+                </div>
+                <div class="data-trust-card">
+                    <div class="data-trust-number">6M +</div>
+                    <div class="data-trust-label">Wells</div>
+                </div>
+            </div>
+            </div>
+         
+        </div>
+    </div>
+    <!-- Data You Can Trust Section -->
+
+
     <!-- Latest From Section -->
     <div class="latest-from-wrap bg-img-wrap">
         <div class="container">
