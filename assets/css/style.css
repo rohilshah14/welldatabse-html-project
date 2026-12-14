@@ -1124,3 +1124,131 @@ footer a:hover {
   rotate: 90deg;
   right: 139px;
 }
+.workflows-power-wrap {
+  padding: 0 0 60px;
+}
+.workflow-power {
+  position: relative;
+  z-index: 1;
+  padding: 55px 44px;
+  backdrop-filter: blur(26.700000762939453px);
+  background-color: var(--primary-color);
+  border-radius: 18px;
+}
+.workflow-area {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  align-items: center;
+}
+.workflow-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0) 63.1%, #000000 99%);
+}
+.workflow-img img {
+  border-radius: 18px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.workflow-power .content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+  max-width: 100%;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  text-align: left;
+}
+.workflow-power .content .h2 {
+  color: var(--white-color);
+  max-width: 300px;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 120%;
+  letter-spacing: -1%;
+  text-transform: none;
+  font-family: var(--font-family);
+}
+.workflow-power ul p {
+  color: var(--white-color);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.3;
+  letter-spacing: 2%;
+  max-width: 330px;
+}
+.workflow-power ul {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+.workflow-power .cta .btn {
+  display: inline-flex;
+  min-width: 214px;
+  justify-content: center;
+}
+.workflow-power ul li {
+  width: 33.33%;
+  position: relative;
+}
+.workflow-power ul li:first-child::after {
+  left: -45px;
+}
+.workflow-power ul li:first-child::after,
+.workflow-power ul li:before {
+  content: "";
+  border: 1px dashed rgba(255, 255, 255, 1);
+  top: 24px;
+  width: 100%;
+  height: 1px;
+  position: absolute;
+}
+.workflow-power ul li:before {
+  right: -45px;
+}
+.workflow-power .content p {
+  max-width: 562px;
+  color: var(--white-color);
+}
+.step-wrap {
+  padding: 10px;
+  background: rgba(205, 221, 254, 0.34);
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  border-radius: 12px;
+  font-weight: 700;
+  color: var(--white-color);
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: 2%;
+  text-align: center;
+}
+.step-wrap span {
+  width: 34px;
+  height: 34px;
+  background-color: var(--white-color);
+  box-shadow: 0px 4px 6.5px 0px rgba(0, 0, 0, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  color: var(--primary-color);
+}
+.workflow-power ul li {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 24px;
+}
