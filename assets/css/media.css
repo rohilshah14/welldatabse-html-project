@@ -130,7 +130,7 @@
   .the-stakes-wrap {
     padding: 60px 0 80px;
   }
-  .the-stakes-list img {
+  .obj-img {
     left: 100px;
   }
   .h1,
@@ -404,7 +404,7 @@
   .footer-bottom {
     gap: 30px;
   }
-  .the-stakes-list img {
+  .obj-img {
     left: 50px;
   }
   .header-right {
@@ -507,7 +507,7 @@
   .header-right {
     width: 100%;
   }
-  .the-stakes-list img {
+  .obj-img {
     display: none;
   }
   .footer-bottom {

@@ -9,7 +9,7 @@
     <?php include("include/header.php"); ?>
 
     <!-- banner Section -->
-    <section class="banner-wrap">
+    <section class="banner-wrap" data-aos="fade-up">
         <div class="container">
             <div class="banner">
                 <div class="banner-img">
@@ -42,7 +42,7 @@
     <!-- Logos Section -->
     <section class="logos-wrap bg-img-wrap">
         <div class="container">
-            <div class="logos">
+            <div class="logos" data-aos="fade-up">
                 <div class="logo-img">
                     <img src="./assets/images/SLB.png" alt="slb-image" width="80" height="48" />
                 </div>
@@ -74,13 +74,12 @@
     <!-- Problem Section -->
      <section class="the-problem-wrap bg-img-wrap">
         <div class="container">
-            <div class="the-problem">
+            <div class="the-problem" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">The Problem</h2>
                     <p>Oil & gas teams shouldn't have to spend their day finding, cleaning, reconciling,
 and rebuilding data before they can actually use it.</p>
                 </div>
-
                 <ul>
                     <li>
                         <a href="#" class="problem-card">
@@ -139,27 +138,26 @@ same analysis every time the data changes.</p>
     <!-- Stakes section -->
      <section class="the-stakes-wrap bg-img-wrap">
         <div class="container">
-            <div class="the-stakes">
+            <div class="the-stakes" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">The Stakes</h2>
                 </div>
                 <div class="the-stakes-list">
-                    <img src="./assets/images/Generative_Object.png" alt="generative-object-icon" width="144" height="157" />
+                    <img src="./assets/images/Generative_Object.png" alt="generative-object-icon" width="144" height="157" class="obj-img"/>
 <ul>
                     <li>
                         <div class="stake-card">
-                      <div class="clip-img clip-bottom">
-                                </div>
+                    
                             <h3 class="h3">You can waste weeks chasing the wrong answer.</h3>
                             <p>Your team can spend weeks
 investigating something that was
 a dead end from the start.</p>
+<div class="clip-img rip-img clip-top" bis_skin_checked="1">
+                                </div>
                         </div>
                     </li>
                         <li>
                         <div class="stake-card">
-                      <div class="clip-img clip-bottom">
-                                </div>
                             <h3 class="h3">Bad data can produce
 bad decisions.</h3>
                             <p>Garbage in, garbage out! The quality of the underlying
@@ -187,7 +185,7 @@ it happens!</p>
 </section>
     <!-- Stakes section -->
     <!-- the-solution section -->
-    <section class="the-solution-wrap">
+    <section class="the-solution-wrap" data-aos="fade-up">
         <div class="container">
            <div class="content">
             <h2 class="h2">The Solution</h2>
@@ -274,7 +272,7 @@ it happens!</p>
     </section>
     <!-- the-solution section -->
       <!-- Who We Help Section -->
-    <section class="who-we-help-section">
+    <section class="who-we-help-section" data-aos="fade-up">
         <div class="container">
             <div class="who-we-help-header">
                 <h2 class="h2">WHO WE HELP</h2>
@@ -333,7 +331,7 @@ it happens!</p>
 </section>
     <!-- Who We Help Section -->
      <!-- Data You Can Trust Section -->
-    <section class="data-trust-wrap">
+    <section class="data-trust-wrap" data-aos="fade-up">
         <div class="container">
             <div class="data-trust">
               <div class="content">
@@ -362,7 +360,7 @@ it happens!</p>
     <!-- Latest From Section -->
     <section class="latest-from-wrap bg-img-wrap">
         <div class="container">
-            <div class="latest-from">
+            <div class="latest-from" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">Latest From welldatabase</h2>
                 </div>
@@ -434,7 +432,7 @@ Building a Team</h3>
     <!-- key featurs section -->
      <section class="key-feature-wrap bg-img-wrap">
         <div class="container">
-            <div class="key-feature">
+            <div class="key-feature" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">Key Feature</h2>
                     <p>Everything inside WellDatabase is built around three connected solutions that help oil & gas teams find data, connect workflows, and scale operations.</p>
@@ -540,7 +538,7 @@ Building a Team</h3>
     <!-- Workflows Power Section -->
     <section class="workflows-power-wrap bg-img-wrap">
         <div class="container">
-            <div class="workflow-power">
+            <div class="workflow-power" data-aos="fade-up">
                 <div class="workflow-img">
                     <img src="./assets/images/workflow-img.png" alt="workflow-img" width="1126" height="524" />
                 </div>
@@ -585,7 +583,7 @@ modern oil & gas teams</h2>
 </section>
      <!-- Workflows Power Section -->
           <!-- What Teams Are Achieving Section -->
-    <section class="teams-achieving-wrap">
+    <section class="teams-achieving-wrap" data-aos="fade-up">
         <div class="container">
             <div class="teams-achieving">
                 <div class="teams-achieving-left">
@@ -639,7 +637,7 @@ modern oil & gas teams</h2>
 </section>
     <!-- What Teams Are Achieving Section -->
     <!-- What Expect Section -->
-     <section class="what-expect-wrap">
+     <section class="what-expect-wrap" data-aos="fade-up">
         <img src="./assets/images/bg-element-topography.png" alt="expect-bg-img" width="1370" height="784" class="expect-bg-img"/>
         <div class="container">
             <div class="what-expect">
@@ -736,7 +734,7 @@ upfront</p>
 </section>
      <!-- What Expect Section -->
     <!-- Put Better Section -->
-    <section class="put-better-wrap">
+    <section class="put-better-wrap" data-aos="fade-up">
         <div class="container">
             <div class="put-better">
                 <div class="better-img">

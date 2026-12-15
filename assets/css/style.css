@@ -613,6 +613,11 @@ svg {
   top: -25px;
   left: 102%;
 }
+.stake-card .clip-img.clip-top {
+  width: 59.39px;
+  height: 280px;
+  transform: matrix(0, -1, -1, 0, 0, 0);
+}
 .problem-card .clip-img.clip-bottom,
 .latest-card .clip-img.clip-bottom {
   rotate: -90deg;
@@ -687,7 +692,7 @@ svg {
   bottom: 0;
   background-image: url(../images/stack-clip.png);
 }
-.the-stakes-list img {
+.obj-img {
   position: absolute;
   left: 150px;
   top: -124px;
