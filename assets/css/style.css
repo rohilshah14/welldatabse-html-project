@@ -3,6 +3,7 @@
 :root {
   --font-family: "Articulat CF", serif;
   --secondary-font-family: "Hanson", serif;
+  --font: "Inter", sans-serif;
   --white-color: #ffffff;
   --black-color: #000000;
   --primary-color: #0654f2;
@@ -1360,13 +1361,21 @@ footer a:hover {
   font-weight: 600;
   line-height: 1.3;
 }
-.teams-achieving-wrap {
+.teams-achieving {
   display: flex;
   align-items: flex-start;
   gap: 48px;
 }
+.teams-achieving-wrap {
+  background: linear-gradient(
+    12.6deg,
+    rgba(242, 95, 41, 0.61) 0.84%,
+    rgba(6, 84, 242, 0) 28.72%
+  );
+  padding: 56px 0 44px;
+}
 .teams-achieving-left {
-  flex: 0 0 300px;
+  flex: 0 0 33.5%;
 }
 .teams-achieving-left .h2 {
   color: var(--white-color);
@@ -1378,26 +1387,53 @@ footer a:hover {
 .teams-achieving-right {
   flex: 1;
   min-width: 0;
+  position: relative;
   margin-right: calc(-50vw + 50%);
 }
-.teams-achieving-slider .slick-list {
+.teams-achieving-right:before {
+  content: "";
+  inset: 0;
+  margin: auto 0;
+  width: 165px;
+  height: 152px;
+  position: absolute;
+  background: url("../images/approving-wellie.png") no-repeat 100%;
+  left: -132px;
+  background-size: cover;
+}
+.teams-achieving-right ul .slick-list {
   overflow: hidden;
 }
-.teams-achieving-slide {
-  width: 420px;
-  padding-right: 20px;
+.teams-achieving-right ul li {
+  width: 400px;
+  padding-right: 16px;
+}
+.teams-achieving-right ul.slick-dots li {
+  padding-right: 0;
+  border-radius: 10px;
+}
+.teams-achieving-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    206.1deg,
+    rgba(255, 255, 255, 0) 37.95%,
+    #f25f29 87.12%
+  );
+  z-index: -1;
 }
 .teams-achieving-card {
-  background:
-    url("../images/stat-card-texture.png") no-repeat 0 0 / 100% 100%,
-    linear-gradient(
-      45deg,
-      rgba(242, 95, 41, 0.62) 0%,
-      rgba(33, 106, 253, 0.72) 100%
-    );
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+  background: var(--primary-color);
   border-radius: 10px;
-  padding: 36px 28px 30px;
+  padding: 40px 30px;
   min-height: 360px;
   display: flex;
   flex-direction: column;
@@ -1405,33 +1441,28 @@ footer a:hover {
 }
 .teams-achieving-body h3 {
   color: var(--white-color);
-  font-size: 20px;
   font-weight: 500;
-  line-height: 1.35;
-  margin: 0 0 16px;
+  line-height: 1.2;
+  letter-spacing: -1%;
+  margin-bottom: 8px;
 }
 .teams-achieving-body p {
-  color: rgba(255, 255, 255, 0.86);
-  font-size: 14px;
-  line-height: 1.55;
-  margin: 0;
+  color: var(--white-color);
+  font-weight: 400;
+  /* font-family: var(--font); */
+  letter-spacing: 0;
 }
 .teams-achieving-footer {
   margin-top: 28px;
 }
-.teams-achieving-role {
-  color: rgba(255, 255, 255, 0.8);
+.teams-achieving-card .teams-achieving-footer p {
+  color: var(--white-color);
   font-size: 12px;
   line-height: 1.3;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
+  letter-spacing: 0;
 }
-.teams-achieving-company {
-  color: var(--white-color);
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.2;
-}
-.teams-achieving-slider .slick-dots {
+.teams-achieving-right ul .slick-dots {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1442,33 +1473,458 @@ footer a:hover {
   max-width: 240px;
   margin-left: auto;
   margin-right: auto;
+  border-radius: 10px;
+  background-color: var(--white-color);
 }
-.teams-achieving-slider .slick-dots li {
+.teams-achieving-right ul .slick-dots li {
   flex: 1;
   height: 4px;
   margin: 0;
   transition: flex 0.35s ease;
 }
-.teams-achieving-slider .slick-dots li button {
+.teams-achieving-right ul .slick-dots li button {
   width: 100%;
   height: 4px;
   padding: 0;
   border: 0;
   font-size: 0;
-  background: rgba(6, 84, 242, 0.65);
+  background: var(--primary-color);
   cursor: pointer;
   display: block;
   transition:
     background-color 0.35s ease,
     border-radius 0.35s ease;
 }
-.teams-achieving-slider .slick-dots li:first-child button {
+.teams-achieving-right ul .slick-dots li:first-child button {
   border-radius: 999px 0 0 999px;
 }
-.teams-achieving-slider .slick-dots li:last-child button {
+.teams-achieving-right ul .slick-dots li:last-child button {
   border-radius: 0 999px 999px 0;
 }
-.teams-achieving-slider .slick-dots li.slick-active button {
+.teams-achieving-right ul .slick-dots li.slick-active button {
   background: var(--white-color);
   border-radius: 999px;
+}
+.teams-achieving-card .clip-img.team-clip {
+  width: 60px;
+  height: 280px;
+  transform: matrix(0, -1, -1, 0, 0, 0);
+  right: 100px;
+  bottom: -109px;
+}
+.the-solution-wrap {
+  padding: 56px 0 0;
+}
+.the-solution-wrap .content {
+  padding-bottom: 24px;
+}
+.the-solution-wrap .h2 {
+  color: var(--white-color);
+}
+.solution-stage {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.the-solution {
+  padding: 0 72px;
+}
+.solution-divider {
+  position: absolute;
+  top: -16px;
+  bottom: -16px;
+  left: 50%;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    rgba(59, 130, 246, 0) 0%,
+    rgba(59, 130, 246, 0.45) 20%,
+    rgba(59, 130, 246, 0.45) 80%,
+    rgba(59, 130, 246, 0) 100%
+  );
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+/* Background Mockups */
+.solution-bg-mockup {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 460px;
+  height: 360px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 6px solid #13224a;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0.92;
+}
+
+.solution-bg-left {
+  left: -40px;
+}
+
+.solution-bg-right {
+  right: -40px;
+}
+
+/* Excel Mockup */
+.excel-ribbon {
+  background: #217346;
+  color: #ffffff;
+  padding: 6px 10px 4px;
+  font-family: var(--font-family);
+  font-size: 10px;
+}
+
+.excel-title {
+  display: block;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.excel-tabs {
+  display: flex;
+  gap: 10px;
+  font-size: 9px;
+  opacity: 0.9;
+}
+
+.excel-tabs .active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.excel-grid {
+  font-family: var(--font-family);
+  font-size: 9px;
+  color: #1f2937;
+}
+
+.excel-row {
+  display: grid;
+  grid-template-columns: 24px 72px 72px 68px 62px 40px 64px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.excel-row span {
+  padding: 4px 6px;
+  border-right: 1px solid #e5e7eb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.excel-row.excel-head {
+  background: #f3f4f6;
+  font-weight: 600;
+  text-align: center;
+  color: #4b5563;
+}
+
+.excel-row span:first-child {
+  background: #f3f4f6;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* WellDatabase Dashboard Mockup */
+.wdb-dash-header {
+  display: flex;
+  gap: 12px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  font-family: var(--font-family);
+  font-size: 9px;
+  color: #64748b;
+}
+
+.wdb-tab.active {
+  color: #0b5cff;
+  font-weight: 700;
+  border-bottom: 2px solid #0b5cff;
+  padding-bottom: 2px;
+}
+
+.wdb-dash-body {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  height: calc(100% - 31px);
+  background: #f1f5f9;
+}
+
+.wdb-map-pane {
+  position: relative;
+  background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+  border-right: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.wdb-map-dots {
+  position: absolute;
+  inset: 14px;
+  border-radius: 6px;
+  background-image:
+    radial-gradient(circle, #10b981 2px, transparent 2.5px),
+    radial-gradient(circle, #ec4899 2px, transparent 2.5px),
+    radial-gradient(circle, #f59e0b 2px, transparent 2.5px);
+  background-size:
+    18px 18px,
+    24px 24px,
+    30px 30px;
+  background-position:
+    0 0,
+    8px 10px,
+    14px 4px;
+  opacity: 0.75;
+}
+
+.wdb-stats-pane {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wdb-kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.wdb-kpi {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 6px 8px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+}
+
+.wdb-kpi strong {
+  display: block;
+  font-family: var(--font-family);
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.wdb-kpi span {
+  font-family: var(--font-family);
+  font-size: 8px;
+  color: #64748b;
+}
+
+.wdb-chart-box {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 8px;
+  border: 1px solid #e2e8f0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.wdb-chart-title {
+  font-family: var(--font-family);
+  font-size: 9px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.wdb-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 54px;
+  padding-top: 6px;
+}
+
+.wdb-bars span {
+  width: 14px;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(180deg, #0b5cff 0%, #60a5fa 100%);
+  opacity: 0.75;
+}
+
+/* Foreground Comparison Cards */
+.solution-cards {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(2, 330px);
+  gap: 36px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.solution-card {
+  border-radius: 10px;
+  padding: 34px 26px 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.solution-card-without {
+  background: linear-gradient(180deg, #0b5cff 0%, #0043d6 100%);
+}
+
+.solution-card-with {
+  background: linear-gradient(
+    180deg,
+    #0b5cff 0%,
+    #3d52a0 35%,
+    #b86b52 72%,
+    #e85a24 100%
+  );
+}
+
+.solution-card-title {
+  font-family: var(--font-family);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Without WellDatabase Flow */
+.without-flow {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.without-flow::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 50%;
+  border-left: 1.5px dashed rgba(255, 255, 255, 0.45);
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+/* With WellDatabase Flow */
+.with-flow {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  width: 100%;
+  min-height: 360px;
+}
+
+.with-lines {
+  position: absolute;
+  inset: 16px 0;
+  width: 100%;
+  height: calc(100% - 32px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Shared Flow Pills */
+.flow-pill {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 16px 7px 7px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.pill-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pill-icon-orange {
+  background: #e85a24;
+}
+
+.flow-pill-repeat {
+  background: rgba(168, 67, 58, 0.88);
+  border-color: rgba(232, 90, 36, 0.45);
+}
+
+.flow-pill-ready {
+  background: rgba(255, 255, 255, 0.94);
+  color: #0b5cff;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.wdb-center-badge {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0b5cff;
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+
+@media (max-width: 1199px) {
+  .solution-bg-left {
+    left: -140px;
+  }
+  .solution-bg-right {
+    right: -140px;
+  }
+}
+
+@media (max-width: 991px) {
+  .solution-bg-mockup,
+  .solution-divider {
+    display: none;
+  }
+  .solution-cards {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    width: 100%;
+    gap: 24px;
+  }
+  .with-flow {
+    min-height: 300px;
+  }
 }

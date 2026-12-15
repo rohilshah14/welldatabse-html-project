@@ -107,7 +107,7 @@ jQuery(document).ready(function ($) {
     }
   });
 
-  const $teamsSlider = $(".teams-achieving-slider");
+  const $teamsSlider = $(".teams-achieving-right ul");
 
   if (
     $teamsSlider.length &&

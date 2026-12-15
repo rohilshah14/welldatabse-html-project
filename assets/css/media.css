@@ -439,6 +439,19 @@
   .data-trust ul li {
     padding: 18px;
   }
+  .teams-achieving-left {
+    flex: 0 0 100%;
+  }
+  .teams-achieving {
+    flex-wrap: wrap;
+  }
+  .teams-achieving-left .h2 br,
+  .teams-achieving-right:before {
+    display: none;
+  }
+  .teams-achieving-card {
+    padding: 30px;
+  }
 }
 @media (max-width: 475px) {
   .header-right {
