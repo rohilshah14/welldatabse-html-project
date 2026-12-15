@@ -1538,7 +1538,6 @@ footer a:hover {
   left: 50%;
   width: 1px;
   background: linear-gradient(180deg, #0654f2 0%, #f25f29 50%, #0654f2 100%);
-
   transform: translateX(-50%);
   z-index: 1;
 }
@@ -1546,23 +1545,28 @@ footer a:hover {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: 600px;
+  width: 50%;
   height: 404px;
   border-radius: 10px;
-  background: var(--white-color);
-  border: 6px solid #13224a;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
   overflow: hidden;
   z-index: 1;
 }
-
+.solution-bg-mockup img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .solution-bg-left {
   left: -40px;
 }
-
 .solution-bg-right {
   right: -40px;
 }
-
 .solution-cards {
   position: relative;
   z-index: 2;
@@ -1585,7 +1589,6 @@ footer a:hover {
 .solution-card-without {
   background: rgba(6, 84, 242, 0.86);
   backdrop-filter: blur(26.7px);
-  border-radius: 10px;
 }
 
 .solution-card-with {
@@ -1598,7 +1601,7 @@ footer a:hover {
   );
 }
 
-.solution-card-title {
+.solution-card .h3 {
   font-weight: 500;
   padding-bottom: 24px;
   font-size: 20px;
@@ -1606,7 +1609,7 @@ footer a:hover {
   letter-spacing: -1%;
   color: var(--white-color);
 }
-.without-flow {
+.solution-cards ul {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1614,7 +1617,6 @@ footer a:hover {
   gap: 20px;
   width: 100%;
 }
-
 .without-flow::before {
   content: "";
   position: absolute;
@@ -1625,7 +1627,7 @@ footer a:hover {
   transform: translateX(-50%);
   z-index: 0;
 }
-.with-flow {
+.solution-card.solution-card-with ul {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1634,11 +1636,12 @@ footer a:hover {
   flex: 1;
   width: 100%;
 }
-.with-flow-img {
+.solution-card.solution-card-with ul li.with-flow-img {
   position: absolute;
   height: 100%;
+  background-color: transparent;
 }
-.with-flow-img img {
+.solution-card.solution-card-with ul li.with-flow-img img {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -1653,7 +1656,7 @@ footer a:hover {
 }
 
 /* Shared Flow Pills */
-.flow-pill {
+.solution-card ul li {
   position: relative;
   z-index: 1;
   display: inline-flex;
@@ -1678,7 +1681,7 @@ footer a:hover {
   box-shadow: var(--box-shadow);
   flex-shrink: 0;
 }
-.flow-pill p {
+.solution-card ul li p {
   color: var(--white-color);
   letter-spacing: 2%;
   font-size: 14px;
@@ -1687,18 +1690,18 @@ footer a:hover {
   background: #e85a24;
 }
 
-.flow-pill-repeat {
+.solution-card ul li.flow-pill-repeat {
   background: rgba(242, 95, 41, 0.58);
 }
 
-.flow-pill-ready {
+.solution-card ul li.flow-pill-ready {
   background: rgba(236, 241, 249, 0.95);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
 }
-.flow-pill.flow-pill-ready p {
+.solution-card.solution-card-with ul li.flow-pill-ready p {
   color: var(--primary-color);
 }
-.wdb-center-badge {
+.solution-card.solution-card-with ul li.wdb-center-badge {
   position: relative;
   z-index: 1;
   display: inline-flex;

@@ -204,74 +204,68 @@ it happens!</p>
                 <div class="solution-cards">
              
                     <div class="solution-card solution-card-without">
-                        <h3 class="solution-card-title">Without WellDatabase</h3>
-                        <div class="without-flow">
-                            <div class="flow-pill">
+                        <h3 class="h3">Without WellDatabase</h3>
+                        <ul >
+                            <li>
                                 <span class="pill-icon">
                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
                                 <p>Download</p>
-                            </div>
-                            <div class="flow-pill">
+</li>
+                            <li>
                                 <span class="pill-icon">
                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
                                 <p>Excel</p>
-                            </div>
-                            <div class="flow-pill">
+</li>
+                            <li>
                                 <span class="pill-icon">
                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
                                 <p>Clean Data</p>
-                            </div>
-                            <div class="flow-pill">
+</li>
+                            <li>
                                 <span class="pill-icon">
                                    <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
                                 <p>Build Charts</p>
-                            </div>
-                            <div class="flow-pill">
+</li>
+                            <li>
                                 <span class="pill-icon">
                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
                                 <p>Realize you're missing data</p>
-                            </div>
-                            <div class="flow-pill flow-pill-repeat">
+</li>
+                            <li class="flow-pill-repeat">
                                 <span class="pill-icon pill-icon-orange">
                                     <img src="./assets/images/repeat.svg" alt="repeat-img" width="14" height="14" />
                                 </span>
                                 <p>Repeat</p>
-                            </div>
-                        </div>
+</li>
+</ul>
                     </div>
-
-                    <!-- With WellDatabase -->
                     <div class="solution-card solution-card-with">
-                        <h3 class="solution-card-title">With WellDatabase</h3>
-                        <div class="with-flow">
-                            <div class="with-flow-img">
+                        <h3 class="h3">With WellDatabase</h3>
+                        <ul>
+                            <li class="with-flow-img">
  <img src="./assets/images/flow.png" alt="flow-img" width="316" height="316" />
-                            </div>
-                           
-
-                            <div class="flow-pill">
+</li>
+                            <li>
                                 <span class="pill-icon">
                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
                                 <p>Filter to your Wells</p>
-                            </div>
-
-                            <div class="wdb-center-badge">
+</li>
+                            <li class="wdb-center-badge">
                                 <img src="./assets/images/blue-logo.png" alt="blue-logo-img" width="152" height="24" />
-                            </div>
-
-                            <div class="flow-pill flow-pill-ready">
+</li>
+                            <li class="flow-pill-ready">
                                 <span class="pill-icon">
                                       <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
                                 <p>The Analysis Is Ready For You!</p>
-                            </div>
-                        </div>
+</li>
+</ul>
                     </div>
                 </div>
             </div>
