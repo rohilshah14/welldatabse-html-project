@@ -1,24 +1,28 @@
-$(document).ready(function () {
+jQuery(document).ready(function ($) {
   $(".header-toggle").on("click", function () {
     const $this = $(this);
     const isActive = !$this.hasClass("active");
-    $this.toggleClass("active", isActive);
 
+    $this.toggleClass("active", isActive);
     $(".header-right").toggleClass("menu-open", isActive);
   });
 
   $(".has-submenu > a").on("click", function (e) {
     if ($(window).width() <= 991) {
       e.preventDefault();
+
       const $parent = $(this).closest(".has-submenu");
+
       $parent.toggleClass("open");
       $parent.children(".sub-menu").stop(true, true).slideToggle(300);
     }
   });
 
   const $logos = $(".logos");
+
   function initLogosSlider() {
-    if (!$logos.length) return;
+    if (!$logos.length || typeof $.fn.slick !== "function") return;
+
     if ($(window).width() <= 1440) {
       if (!$logos.hasClass("slick-initialized")) {
         $logos.slick({
@@ -67,11 +71,139 @@ $(document).ready(function () {
   }
 
   initLogosSlider();
-  $(window).on("resize", initLogosSlider);
 
   function toggleHeaderSticky() {
     $(".header-wrap").toggleClass("header-sticky", $(window).scrollTop() > 0);
   }
+
   toggleHeaderSticky();
+
   $(window).on("scroll", toggleHeaderSticky);
+
+  const $items = $(".kf-item");
+  const $previewImg = $("#kf-preview-img");
+
+  $items.find(".kf-header").on("click", function () {
+    const $header = $(this);
+    const $item = $header.closest(".kf-item");
+
+    if ($item.hasClass("active") || !$previewImg.length) return;
+
+    $items.removeClass("active");
+    $items.find(".kf-header").attr("aria-expanded", "false");
+
+    $item.addClass("active");
+    $header.attr("aria-expanded", "true");
+
+    const newSrc = $item.attr("data-image");
+
+    if (newSrc && $previewImg.attr("src") !== newSrc) {
+      $previewImg.addClass("fading");
+
+      setTimeout(function () {
+        $previewImg.attr("src", newSrc);
+        $previewImg.removeClass("fading");
+      }, 180);
+    }
+  });
+
+  const $teamsSlider = $(".teams-achieving-right ul");
+
+  if (
+    $teamsSlider.length &&
+    typeof $.fn.slick === "function" &&
+    !$teamsSlider.hasClass("slick-initialized")
+  ) {
+    $teamsSlider.slick({
+      slidesToShow: 1,
+      slidesToScroll: 1,
+      variableWidth: true,
+      infinite: true,
+      speed: 500,
+      cssEase: "ease-in-out",
+      swipeToSlide: true,
+      draggable: true,
+      arrows: false,
+      dots: true,
+      responsive: [
+        {
+          breakpoint: 575,
+          settings: {
+            variableWidth: false,
+            slidesToShow: 1,
+          },
+        },
+      ],
+    });
+  }
+  const $section = $(".data-trust-wrap");
+
+  if ($section.length) {
+    let counted = false;
+
+    function startCounters() {
+      if (counted) return;
+
+      counted = true;
+
+      $section.find(".data-trust ul h3").each(function () {
+        const $el = $(this);
+        const raw = $.trim($el.text());
+        const match = raw.match(/^([\d,]+)(.*)$/);
+
+        if (!match) return;
+
+        const target = parseInt(match[1].replace(/,/g, ""), 10);
+        const suffix = match[2] || "";
+        const duration = 1500;
+        const startTime = $.now();
+
+        function animateCounter() {
+          const progress = Math.min(($.now() - startTime) / duration, 1);
+
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.floor(eased * target);
+
+          $el.text(current.toLocaleString() + suffix);
+
+          if (progress < 1) {
+            requestAnimationFrame(animateCounter);
+          } else {
+            $el.text(target.toLocaleString() + suffix);
+          }
+        }
+
+        requestAnimationFrame(animateCounter);
+      });
+    }
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        function (entries) {
+          $.each(entries, function (index, entry) {
+            if (entry.isIntersecting) {
+              startCounters();
+              observer.disconnect();
+            }
+          });
+        },
+        {
+          threshold: 0.25,
+        },
+      );
+
+      observer.observe($section[0]);
+    } else {
+      startCounters();
+    }
+  }
+  let resizeTimer;
+
+  $(window).on("resize", function () {
+    clearTimeout(resizeTimer);
+
+    resizeTimer = setTimeout(function () {
+      initLogosSlider();
+    }, 150);
+  });
 });
