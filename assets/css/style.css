@@ -1526,43 +1526,33 @@ footer a:hover {
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 44px 0;
 }
 .the-solution {
   padding: 0 72px;
 }
 .solution-divider {
   position: absolute;
-  top: -16px;
-  bottom: -16px;
+  top: 0;
+  bottom: 0;
   left: 50%;
   width: 1px;
-  background: linear-gradient(
-    to bottom,
-    rgba(59, 130, 246, 0) 0%,
-    rgba(59, 130, 246, 0.45) 20%,
-    rgba(59, 130, 246, 0.45) 80%,
-    rgba(59, 130, 246, 0) 100%
-  );
+  background: linear-gradient(180deg, #0654f2 0%, #f25f29 50%, #0654f2 100%);
+
   transform: translateX(-50%);
   z-index: 1;
 }
-
-/* Background Mockups */
 .solution-bg-mockup {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: 460px;
-  height: 360px;
+  width: 600px;
+  height: 404px;
   border-radius: 10px;
-  background: #ffffff;
+  background: var(--white-color);
   border: 6px solid #13224a;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   overflow: hidden;
   z-index: 1;
-  pointer-events: none;
-  user-select: none;
-  opacity: 0.92;
 }
 
 .solution-bg-left {
@@ -1573,188 +1563,6 @@ footer a:hover {
   right: -40px;
 }
 
-/* Excel Mockup */
-.excel-ribbon {
-  background: #217346;
-  color: #ffffff;
-  padding: 6px 10px 4px;
-  font-family: var(--font-family);
-  font-size: 10px;
-}
-
-.excel-title {
-  display: block;
-  text-align: center;
-  font-weight: 600;
-  margin-bottom: 4px;
-}
-
-.excel-tabs {
-  display: flex;
-  gap: 10px;
-  font-size: 9px;
-  opacity: 0.9;
-}
-
-.excel-tabs .active {
-  font-weight: 700;
-  text-decoration: underline;
-}
-
-.excel-grid {
-  font-family: var(--font-family);
-  font-size: 9px;
-  color: #1f2937;
-}
-
-.excel-row {
-  display: grid;
-  grid-template-columns: 24px 72px 72px 68px 62px 40px 64px;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-.excel-row span {
-  padding: 4px 6px;
-  border-right: 1px solid #e5e7eb;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.excel-row.excel-head {
-  background: #f3f4f6;
-  font-weight: 600;
-  text-align: center;
-  color: #4b5563;
-}
-
-.excel-row span:first-child {
-  background: #f3f4f6;
-  text-align: center;
-  color: #6b7280;
-}
-
-/* WellDatabase Dashboard Mockup */
-.wdb-dash-header {
-  display: flex;
-  gap: 12px;
-  padding: 8px 12px;
-  background: #f8fafc;
-  border-bottom: 1px solid #e2e8f0;
-  font-family: var(--font-family);
-  font-size: 9px;
-  color: #64748b;
-}
-
-.wdb-tab.active {
-  color: #0b5cff;
-  font-weight: 700;
-  border-bottom: 2px solid #0b5cff;
-  padding-bottom: 2px;
-}
-
-.wdb-dash-body {
-  display: grid;
-  grid-template-columns: 1.1fr 1fr;
-  height: calc(100% - 31px);
-  background: #f1f5f9;
-}
-
-.wdb-map-pane {
-  position: relative;
-  background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
-  border-right: 1px solid #e2e8f0;
-  overflow: hidden;
-}
-
-.wdb-map-dots {
-  position: absolute;
-  inset: 14px;
-  border-radius: 6px;
-  background-image:
-    radial-gradient(circle, #10b981 2px, transparent 2.5px),
-    radial-gradient(circle, #ec4899 2px, transparent 2.5px),
-    radial-gradient(circle, #f59e0b 2px, transparent 2.5px);
-  background-size:
-    18px 18px,
-    24px 24px,
-    30px 30px;
-  background-position:
-    0 0,
-    8px 10px,
-    14px 4px;
-  opacity: 0.75;
-}
-
-.wdb-stats-pane {
-  padding: 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.wdb-kpi-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px;
-}
-
-.wdb-kpi {
-  background: #ffffff;
-  border-radius: 6px;
-  padding: 6px 8px;
-  text-align: center;
-  border: 1px solid #e2e8f0;
-}
-
-.wdb-kpi strong {
-  display: block;
-  font-family: var(--font-family);
-  font-size: 12px;
-  font-weight: 700;
-  color: #0f172a;
-}
-
-.wdb-kpi span {
-  font-family: var(--font-family);
-  font-size: 8px;
-  color: #64748b;
-}
-
-.wdb-chart-box {
-  background: #ffffff;
-  border-radius: 6px;
-  padding: 8px;
-  border: 1px solid #e2e8f0;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.wdb-chart-title {
-  font-family: var(--font-family);
-  font-size: 9px;
-  font-weight: 600;
-  color: #334155;
-}
-
-.wdb-bars {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-around;
-  height: 54px;
-  padding-top: 6px;
-}
-
-.wdb-bars span {
-  width: 14px;
-  border-radius: 3px 3px 0 0;
-  background: linear-gradient(180deg, #0b5cff 0%, #60a5fa 100%);
-  opacity: 0.75;
-}
-
-/* Foreground Comparison Cards */
 .solution-cards {
   position: relative;
   z-index: 2;
@@ -1775,7 +1583,9 @@ footer a:hover {
 }
 
 .solution-card-without {
-  background: linear-gradient(180deg, #0b5cff 0%, #0043d6 100%);
+  background: rgba(6, 84, 242, 0.86);
+  backdrop-filter: blur(26.7px);
+  border-radius: 10px;
 }
 
 .solution-card-with {
@@ -1789,22 +1599,19 @@ footer a:hover {
 }
 
 .solution-card-title {
-  font-family: var(--font-family);
+  font-weight: 500;
+  padding-bottom: 24px;
   font-size: 20px;
-  font-weight: 600;
-  line-height: 1.25;
-  color: #ffffff;
-  text-align: center;
-  margin-bottom: 24px;
+  line-height: 1.2;
+  letter-spacing: -1%;
+  color: var(--white-color);
 }
-
-/* Without WellDatabase Flow */
 .without-flow {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 20px;
   width: 100%;
 }
 
@@ -1818,8 +1625,6 @@ footer a:hover {
   transform: translateX(-50%);
   z-index: 0;
 }
-
-/* With WellDatabase Flow */
 .with-flow {
   position: relative;
   display: flex;
@@ -1828,9 +1633,16 @@ footer a:hover {
   justify-content: space-between;
   flex: 1;
   width: 100%;
-  min-height: 360px;
 }
-
+.with-flow-img {
+  position: absolute;
+  height: 100%;
+}
+.with-flow-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
 .with-lines {
   position: absolute;
   inset: 16px 0;
@@ -1847,47 +1659,45 @@ footer a:hover {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  padding: 7px 16px 7px 7px;
-  border-radius: 8px;
+  padding: 10px 16px 10px 10px;
+  border-radius: 12px;
   background: rgba(255, 255, 255, 0.22);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  color: #ffffff;
-  font-family: var(--font-family);
-  font-size: 13px;
-  font-weight: 500;
-  line-height: 1.2;
-  white-space: nowrap;
+  color: var(--white-color);
 }
 
 .pill-icon {
-  width: 32px;
-  height: 32px;
-  border-radius: 6px;
-  background: #ffffff;
+  width: 34px;
+  height: 34px;
+  border-radius: 5px;
+  background: var(--white-color);
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  box-shadow: var(--box-shadow);
   flex-shrink: 0;
 }
-
+.flow-pill p {
+  color: var(--white-color);
+  letter-spacing: 2%;
+  font-size: 14px;
+}
 .pill-icon-orange {
   background: #e85a24;
 }
 
 .flow-pill-repeat {
-  background: rgba(168, 67, 58, 0.88);
-  border-color: rgba(232, 90, 36, 0.45);
+  background: rgba(242, 95, 41, 0.58);
 }
 
 .flow-pill-ready {
-  background: rgba(255, 255, 255, 0.94);
-  color: #0b5cff;
-  font-weight: 600;
+  background: rgba(236, 241, 249, 0.95);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
 }
-
+.flow-pill.flow-pill-ready p {
+  color: var(--primary-color);
+}
 .wdb-center-badge {
   position: relative;
   z-index: 1;
@@ -1902,29 +1712,4 @@ footer a:hover {
   font-size: 18px;
   font-weight: 700;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
-}
-
-@media (max-width: 1199px) {
-  .solution-bg-left {
-    left: -140px;
-  }
-  .solution-bg-right {
-    right: -140px;
-  }
-}
-
-@media (max-width: 991px) {
-  .solution-bg-mockup,
-  .solution-divider {
-    display: none;
-  }
-  .solution-cards {
-    grid-template-columns: 1fr;
-    max-width: 360px;
-    width: 100%;
-    gap: 24px;
-  }
-  .with-flow {
-    min-height: 300px;
-  }
 }

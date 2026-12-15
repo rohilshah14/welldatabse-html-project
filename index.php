@@ -195,68 +195,14 @@ it happens!</p>
           <div class="the-solution">
               <div class="solution-stage">
                 <div class="solution-bg-mockup solution-bg-left" aria-hidden="true">
-                    <div class="excel-ribbon">
-                        <span class="excel-title">WellDatabase.xlsx</span>
-                        <div class="excel-tabs">
-                            <span>File</span><span class="active">Home</span><span>Insert</span><span>Page Layout</span><span>Formulas</span><span>Data</span><span>Review</span><span>View</span>
-                        </div>
-                    </div>
-                    <div class="excel-grid">
-                        <div class="excel-row excel-head">
-                            <span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span>
-                        </div>
-                        <div class="excel-row"><span>1</span><span>Well Name</span><span>API</span><span>Field</span><span>County</span><span>State</span><span>Spud Date</span></div>
-                        <div class="excel-row"><span>2</span><span>TC 101</span><span>4232930121</span><span>Midland</span><span>Midland</span><span>TX</span><span>1/5/2018</span></div>
-                        <div class="excel-row"><span>3</span><span>Red Hills 24</span><span>3002541102</span><span>Red Hills</span><span>Lea</span><span>NM</span><span>3/14/2019</span></div>
-                        <div class="excel-row"><span>4</span><span>Wolf 408</span><span>4230133409</span><span>Wolfcamp</span><span>Loving</span><span>TX</span><span>5/22/2020</span></div>
-                        <div class="excel-row"><span>5</span><span>C-12</span><span>0512340982</span><span>DJ Basin</span><span>Weld</span><span>CO</span><span>10/11/2017</span></div>
-                        <div class="excel-row"><span>6</span><span>HW 19</span><span>4210539812</span><span>Midland</span><span>Crockett</span><span>TX</span><span>2/18/2021</span></div>
-                        <div class="excel-row"><span>7</span><span>Auburn 1</span><span>3305309123</span><span>Bakken</span><span>McKenzie</span><span>ND</span><span>8/9/2018</span></div>
-                        <div class="excel-row"><span>8</span><span>EF 204</span><span>4212736610</span><span>Eagle Ford</span><span>Dimmit</span><span>TX</span><span>4/25/2020</span></div>
-                        <div class="excel-row"><span>9</span><span>STACK 7</span><span>3501725411</span><span>STACK</span><span>Canadian</span><span>OK</span><span>6/12/2019</span></div>
-                        <div class="excel-row"><span>10</span><span>DJ 04-16</span><span>0512344120</span><span>Niobrara</span><span>Weld</span><span>CO</span><span>1/29/2018</span></div>
-                        <div class="excel-row"><span>11</span><span>Haynes 44</span><span>1703125901</span><span>Haynesville</span><span>De Soto</span><span>LA</span><span>9/3/2021</span></div>
-                        <div class="excel-row"><span>12</span><span>Weld 512</span><span>0512345120</span><span>DJ Basin</span><span>Weld</span><span>CO</span><span>11/14/2019</span></div>
-                        <div class="excel-row"><span>13</span><span>Perm 88</span><span>4238938810</span><span>Delaware</span><span>Reeves</span><span>TX</span><span>7/7/2020</span></div>
-                        <div class="excel-row"><span>14</span><span>SCOOP 3</span><span>3505124400</span><span>SCOOP</span><span>Grady</span><span>OK</span><span>4/18/2019</span></div>
-                    </div>
+                    <img src="./assets/images/screen-img.png" alt="screen-mockup" width="600" height="404"/>
                 </div>
                 <div class="solution-bg-mockup solution-bg-right" aria-hidden="true">
-                    <div class="wdb-dash-header">
-                        <span class="wdb-tab active">Overview</span>
-                        <span class="wdb-tab">Production</span>
-                        <span class="wdb-tab">Lateral Offset</span>
-                        <span class="wdb-tab">Monthly Production</span>
-                    </div>
-                    <div class="wdb-dash-body">
-                        <div class="wdb-map-pane">
-                            <div class="wdb-map-dots"></div>
-                        </div>
-                        <div class="wdb-stats-pane">
-                            <div class="wdb-kpi-grid">
-                                <div class="wdb-kpi"><strong>8,678</strong><span>Total Wells</span></div>
-                                <div class="wdb-kpi"><strong>5,966</strong><span>Avg Lateral</span></div>
-                                <div class="wdb-kpi"><strong>136,970</strong><span>Avg 12-Month Oil</span></div>
-                                <div class="wdb-kpi"><strong>240,573</strong><span>Avg Cumulative Oil</span></div>
-                            </div>
-                            <div class="wdb-chart-box">
-                                <div class="wdb-chart-title">Lateral Length</div>
-                                <div class="wdb-bars">
-                                    <span style="height:55%"></span><span style="height:75%"></span><span style="height:62%"></span><span style="height:40%"></span><span style="height:48%"></span>
-                                </div>
-                            </div>
-                            <div class="wdb-chart-box">
-                                <div class="wdb-chart-title">Choke Range</div>
-                                <div class="wdb-bars">
-                                    <span style="height:42%"></span><span style="height:68%"></span><span style="height:80%"></span><span style="height:50%"></span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                 <img src="./assets/images/screen-img.png" alt="screen-img" width="600" height="404"/>
                 </div>
                 <div class="solution-divider" aria-hidden="true"></div>
                 <div class="solution-cards">
-                    <!-- Without WellDatabase -->
+             
                     <div class="solution-card solution-card-without">
                         <h3 class="solution-card-title">Without WellDatabase</h3>
                         <div class="without-flow">
@@ -264,37 +210,37 @@ it happens!</p>
                                 <span class="pill-icon">
                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">Download</span>
+                                <p>Download</p>
                             </div>
                             <div class="flow-pill">
                                 <span class="pill-icon">
                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">Excel</span>
+                                <p>Excel</p>
                             </div>
                             <div class="flow-pill">
                                 <span class="pill-icon">
                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">Clean Data</span>
+                                <p>Clean Data</p>
                             </div>
                             <div class="flow-pill">
                                 <span class="pill-icon">
                                    <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">Build Charts</span>
+                                <p>Build Charts</p>
                             </div>
                             <div class="flow-pill">
                                 <span class="pill-icon">
                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">Realize you're missing data</span>
+                                <p>Realize you're missing data</p>
                             </div>
                             <div class="flow-pill flow-pill-repeat">
                                 <span class="pill-icon pill-icon-orange">
                                     <img src="./assets/images/repeat.svg" alt="repeat-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">Repeat</span>
+                                <p>Repeat</p>
                             </div>
                         </div>
                     </div>
@@ -303,13 +249,16 @@ it happens!</p>
                     <div class="solution-card solution-card-with">
                         <h3 class="solution-card-title">With WellDatabase</h3>
                         <div class="with-flow">
-                            <img src="./assets/images/flow.png" alt="flow-img" width="316" height="316" />
+                            <div class="with-flow-img">
+ <img src="./assets/images/flow.png" alt="flow-img" width="316" height="316" />
+                            </div>
+                           
 
                             <div class="flow-pill">
                                 <span class="pill-icon">
                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">Filter to your Wells</span>
+                                <p>Filter to your Wells</p>
                             </div>
 
                             <div class="wdb-center-badge">
@@ -320,7 +269,7 @@ it happens!</p>
                                 <span class="pill-icon">
                                       <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
                                 </span>
-                                <span class="pill-text">The Analysis Is Ready For You!</span>
+                                <p>The Analysis Is Ready For You!</p>
                             </div>
                         </div>
                     </div>
