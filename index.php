@@ -9,7 +9,7 @@
     <?php include("include/header.php"); ?>
 
     <!-- banner Section -->
-    <div class="banner-wrap">
+    <section class="banner-wrap" data-aos="fade-up">
         <div class="container">
             <div class="banner">
                 <div class="banner-img">
@@ -37,12 +37,12 @@
                 <div class="clip-img clip-right"></div>
             </div>
         </div>
-    </div>
+</section>
     <!-- banner Section -->
     <!-- Logos Section -->
-    <div class="logos-wrap bg-img-wrap">
+    <section class="logos-wrap bg-img-wrap">
         <div class="container">
-            <div class="logos">
+            <div class="logos" data-aos="fade-up">
                 <div class="logo-img">
                     <img src="./assets/images/SLB.png" alt="slb-image" width="80" height="48" />
                 </div>
@@ -69,18 +69,17 @@
                 </div>
             </div>
         </div>
-    </div>
+</section>
     <!-- Logos Section -->
     <!-- Problem Section -->
-     <div class="the-problem-wrap bg-img-wrap">
+     <section class="the-problem-wrap bg-img-wrap">
         <div class="container">
-            <div class="the-problem">
+            <div class="the-problem" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">The Problem</h2>
                     <p>Oil & gas teams shouldn't have to spend their day finding, cleaning, reconciling,
 and rebuilding data before they can actually use it.</p>
                 </div>
-
                 <ul>
                     <li>
                         <a href="#" class="problem-card">
@@ -134,32 +133,31 @@ same analysis every time the data changes.</p>
                 </ul>
             </div>
         </div>
-     </div>
+</section>
     <!-- Problem Section -->
     <!-- Stakes section -->
-     <div class="the-stakes-wrap bg-img-wrap">
+     <section class="the-stakes-wrap bg-img-wrap">
         <div class="container">
-            <div class="the-stakes">
+            <div class="the-stakes" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">The Stakes</h2>
                 </div>
                 <div class="the-stakes-list">
-                    <img src="./assets/images/Generative_Object.png" alt="generative-object-icon" width="144" height="157" />
+                    <img src="./assets/images/Generative_Object.png" alt="generative-object-icon" width="144" height="157" class="obj-img"/>
 <ul>
                     <li>
                         <div class="stake-card">
-                      <div class="clip-img clip-bottom">
-                                </div>
+                    
                             <h3 class="h3">You can waste weeks chasing the wrong answer.</h3>
                             <p>Your team can spend weeks
 investigating something that was
 a dead end from the start.</p>
+<div class="clip-img rip-img clip-top" bis_skin_checked="1">
+                                </div>
                         </div>
                     </li>
                         <li>
                         <div class="stake-card">
-                      <div class="clip-img clip-bottom">
-                                </div>
                             <h3 class="h3">Bad data can produce
 bad decisions.</h3>
                             <p>Garbage in, garbage out! The quality of the underlying
@@ -184,10 +182,97 @@ it happens!</p>
                 
             </div>
         </div>
-     </div>
+</section>
     <!-- Stakes section -->
+    <!-- the-solution section -->
+    <section class="the-solution-wrap" data-aos="fade-up">
+        <div class="container">
+           <div class="content">
+            <h2 class="h2">The Solution</h2>
+           </div>
+          <div class="the-solution">
+              <div class="solution-stage">
+                <div class="solution-bg-mockup solution-bg-left" aria-hidden="true">
+                    <img src="./assets/images/screen-img.png" alt="screen-mockup" width="600" height="404"/>
+                </div>
+                <div class="solution-bg-mockup solution-bg-right" aria-hidden="true">
+                 <img src="./assets/images/screen-img.png" alt="screen-img" width="600" height="404"/>
+                </div>
+                <div class="solution-divider" aria-hidden="true"></div>
+                <div class="solution-cards">
+             
+                    <div class="solution-card solution-card-without">
+                        <h3 class="h3">Without WellDatabase</h3>
+                        <ul >
+                            <li>
+                                <span class="pill-icon">
+                                    <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                </span>
+                                <p>Download</p>
+</li>
+                            <li>
+                                <span class="pill-icon">
+                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                </span>
+                                <p>Excel</p>
+</li>
+                            <li>
+                                <span class="pill-icon">
+                                    <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                </span>
+                                <p>Clean Data</p>
+</li>
+                            <li>
+                                <span class="pill-icon">
+                                   <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                </span>
+                                <p>Build Charts</p>
+</li>
+                            <li>
+                                <span class="pill-icon">
+                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                </span>
+                                <p>Realize you're missing data</p>
+</li>
+                            <li class="flow-pill-repeat">
+                                <span class="pill-icon pill-icon-orange">
+                                    <img src="./assets/images/repeat.svg" alt="repeat-img" width="14" height="14" />
+                                </span>
+                                <p>Repeat</p>
+</li>
+</ul>
+                    </div>
+                    <div class="solution-card solution-card-with">
+                        <h3 class="h3">With WellDatabase</h3>
+                        <ul>
+                            <li class="with-flow-img">
+ <img src="./assets/images/flow.png" alt="flow-img" width="316" height="316" />
+</li>
+                            <li>
+                                <span class="pill-icon">
+                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                </span>
+                                <p>Filter to your Wells</p>
+</li>
+                            <li class="wdb-center-badge">
+                                <img src="./assets/images/blue-logo.png" alt="blue-logo-img" width="152" height="24" />
+</li>
+                            <li class="flow-pill-ready">
+                                <span class="pill-icon">
+                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                </span>
+                                <p>The Analysis Is Ready For You!</p>
+</li>
+</ul>
+                    </div>
+                </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    <!-- the-solution section -->
       <!-- Who We Help Section -->
-    <div class="who-we-help-section">
+    <section class="who-we-help-section" data-aos="fade-up">
         <div class="container">
             <div class="who-we-help-header">
                 <h2 class="h2">WHO WE HELP</h2>
@@ -243,10 +328,10 @@ it happens!</p>
                 </div>
             </div>
         </div>
-    </div>
+</section>
     <!-- Who We Help Section -->
      <!-- Data You Can Trust Section -->
-    <div class="data-trust-wrap">
+    <section class="data-trust-wrap" data-aos="fade-up">
         <div class="container">
             <div class="data-trust">
               <div class="content">
@@ -270,12 +355,12 @@ it happens!</p>
             </div>
          
         </div>
-    </div>
+</section>
     <!-- Data You Can Trust Section -->
     <!-- Latest From Section -->
-    <div class="latest-from-wrap bg-img-wrap">
+    <section class="latest-from-wrap bg-img-wrap">
         <div class="container">
-            <div class="latest-from">
+            <div class="latest-from" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">Latest From welldatabase</h2>
                 </div>
@@ -342,12 +427,12 @@ Building a Team</h3>
                 </ul>
             </div>
         </div>
-    </div>
+</section>
     <!-- Latest From Section -->
     <!-- key featurs section -->
-     <div class="key-feature-wrap bg-img-wrap">
+     <section class="key-feature-wrap bg-img-wrap">
         <div class="container">
-            <div class="key-feature">
+            <div class="key-feature" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">Key Feature</h2>
                     <p>Everything inside WellDatabase is built around three connected solutions that help oil & gas teams find data, connect workflows, and scale operations.</p>
@@ -448,12 +533,12 @@ Building a Team</h3>
                 </div>
             </div>
         </div>
-     </div>
+</section>
      <!-- key feature section -->
     <!-- Workflows Power Section -->
-    <div class="workflows-power-wrap bg-img-wrap">
+    <section class="workflows-power-wrap bg-img-wrap">
         <div class="container">
-            <div class="workflow-power">
+            <div class="workflow-power" data-aos="fade-up">
                 <div class="workflow-img">
                     <img src="./assets/images/workflow-img.png" alt="workflow-img" width="1126" height="524" />
                 </div>
@@ -495,10 +580,64 @@ modern oil & gas teams</h2>
                
             </div>
         </div>
-    </div>
+</section>
      <!-- Workflows Power Section -->
+          <!-- What Teams Are Achieving Section -->
+    <section class="teams-achieving-wrap" data-aos="fade-up">
+        <div class="container">
+            <div class="teams-achieving">
+                <div class="teams-achieving-left">
+                    <h2 class="h2">What teams <br>are achieving <br>with <br>welldatabase</h2>
+                </div>
+                <div class="teams-achieving-right">
+                    <ul>
+                        <li>
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <p>Reservoir Engineering Manager</p>
+                                     <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                </div>
+                                <span class="clip-img team-clip"></span>
+                            </div>
+</li>
+                        <li>
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>Having well, production, and activity data in one place saves our team a significant amount of time.</h3>
+                                    <p>The mapping and analytics make it easy to move from a broad market view down to the individual wells that actually matter.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <p>VP of Operations</p>
+                                    <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                </div>
+                                 <span class="clip-img team-clip"></span>
+                            </div>
+</li>
+                        <li>
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <p>Reservoir Engineering Manager</p>
+                                       <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                </div>
+                                 <span class="clip-img team-clip"></span>
+                            </div>
+</li>
+</ul>
+                </div>
+            </div>
+        </div>
+</section>
+    <!-- What Teams Are Achieving Section -->
     <!-- What Expect Section -->
-     <div class="what-expect-wrap">
+     <section class="what-expect-wrap" data-aos="fade-up">
         <img src="./assets/images/bg-element-topography.png" alt="expect-bg-img" width="1370" height="784" class="expect-bg-img"/>
         <div class="container">
             <div class="what-expect">
@@ -592,61 +731,10 @@ upfront</p>
                 
             </div>
         </div>
-     </div>
+</section>
      <!-- What Expect Section -->
-    <!-- What Teams Are Achieving Section -->
-    <div class="teams-achieving-wrap">
-        <div class="container">
-            <div class="teams-achieving-wrap">
-                <div class="teams-achieving-left">
-                    <h2 class="h2">WHAT TEAMS<br>ARE ACHIEVING<br>WITH<br>WELLDATABASE</h2>
-                </div>
-                <div class="teams-achieving-right">
-                    <div class="teams-achieving-slider">
-                        <div class="teams-achieving-slide">
-                            <div class="teams-achieving-card">
-                                <div class="teams-achieving-body">
-                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
-                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
-                                </div>
-                                <div class="teams-achieving-footer">
-                                    <div class="teams-achieving-role">Reservoir Engineering Manager</div>
-                                    <div class="teams-achieving-company">Baker Hughes</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="teams-achieving-slide">
-                            <div class="teams-achieving-card">
-                                <div class="teams-achieving-body">
-                                    <h3>Having well, production, and activity data in one place saves our team a significant amount of time.</h3>
-                                    <p>The mapping and analytics make it easy to move from a broad market view down to the individual wells that actually matter.</p>
-                                </div>
-                                <div class="teams-achieving-footer">
-                                    <div class="teams-achieving-role">VP of Operations</div>
-                                    <div class="teams-achieving-company">slb</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="teams-achieving-slide">
-                            <div class="teams-achieving-card">
-                                <div class="teams-achieving-body">
-                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
-                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
-                                </div>
-                                <div class="teams-achieving-footer">
-                                    <div class="teams-achieving-role">Reservoir Engineering Manager</div>
-                                    <div class="teams-achieving-company">Baker Hughes</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- What Teams Are Achieving Section -->
     <!-- Put Better Section -->
-    <div class="put-better-wrap">
+    <section class="put-better-wrap" data-aos="fade-up">
         <div class="container">
             <div class="put-better">
                 <div class="better-img">
@@ -680,7 +768,7 @@ upfront</p>
                 </div>
             </div>
         </div>
-    </div>
+</section>
          <!-- Put Better Section -->
 
 

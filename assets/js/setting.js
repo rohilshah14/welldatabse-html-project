@@ -107,7 +107,7 @@ jQuery(document).ready(function ($) {
     }
   });
 
-  const $teamsSlider = $(".teams-achieving-slider");
+  const $teamsSlider = $(".teams-achieving-right ul");
 
   if (
     $teamsSlider.length &&
@@ -207,3 +207,11 @@ jQuery(document).ready(function ($) {
     }, 150);
   });
 });
+
+if (typeof AOS !== "undefined") {
+  AOS.init({
+    duration: 800,
+    once: true,
+    offset: 50,
+  });
+}

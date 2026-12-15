@@ -1,4 +1,4 @@
-<div class="footer-wrap">
+<div class="footer-wrap" data-aos="fade-up">
     <footer>
         <div class="container">
             <div class="footer-content">
