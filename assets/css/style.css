@@ -272,6 +272,7 @@ p {
   display: flex;
   gap: 10px;
   align-items: center;
+  justify-content: center;
 }
 .btn:hover {
   background-color: var(--orange-color);
@@ -1486,6 +1487,9 @@ footer a:hover {
 .teams-achieving-right .teams-slide {
   width: 400px;
   padding-right: 16px;
+}
+body.no-scroll {
+  overflow: hidden;
 }
 .teams-achieving-right .slick-dots {
   position: relative;

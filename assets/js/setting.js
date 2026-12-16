@@ -6,6 +6,7 @@ jQuery(document).ready(function ($) {
     $this.toggleClass("active", isActive);
     $this.attr("aria-expanded", isActive ? "true" : "false");
     $(".header-right").toggleClass("menu-open", isActive);
+    $("body").toggleClass("no-scroll", isActive);
   });
 
   $(".has-submenu > a").on("click", function (e) {
