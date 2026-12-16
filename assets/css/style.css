@@ -497,7 +497,8 @@ svg {
   left: 0;
   right: 0;
   bottom: 0;
-  background: var(--white-color) url(../images/grid-pattern-light.svg) repeat;
+  background: var(--white-color) url(../images/grid-pattern-dark.svg) repeat
+    center top;
   width: 100%;
   height: 160px;
 }
@@ -535,6 +536,10 @@ svg {
   width: 77px;
   height: 363px;
 }
+.bg-img-wrap {
+  background: var(--white-color) url(../images/grid-pattern-dark.svg) repeat
+    center top;
+}
 .logos-wrap {
   padding: 44px 0;
 }
@@ -554,9 +559,7 @@ svg {
   align-items: center;
   gap: 15px;
 }
-.bg-img-wrap {
-  background: var(--white-color) url(../images/grid-pattern-light.svg);
-}
+
 .the-problem-wrap {
   padding: 56px 0;
 }
@@ -1671,7 +1674,12 @@ body.no-scroll {
   bottom: 0;
   left: 50%;
   width: 1px;
-  background: linear-gradient(180deg, var(--primary-color) 0%, var(--orange-color) 50%, var(--primary-color) 100%);
+  background: linear-gradient(
+    180deg,
+    var(--primary-color) 0%,
+    var(--orange-color) 50%,
+    var(--primary-color) 100%
+  );
   transform: translateX(-50%);
   z-index: 1;
 }

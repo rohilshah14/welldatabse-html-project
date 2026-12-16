@@ -149,7 +149,7 @@ same analysis every time the data changes.</p>
                             <p>Your team can spend weeks
 investigating something that was
 a dead end from the start.</p>
-<div class="clip-img rip-img clip-top" bis_skin_checked="1">
+<div class="clip-img rip-img clip-top">
                                 </div>
                         </div>
                     </li>
@@ -160,7 +160,7 @@ bad decisions.</h3>
                             <p>Garbage in, garbage out! The quality of the underlying
  data changes the quality of the
  decision.</p>
- <div class="clip-img rip-img clip-top" bis_skin_checked="1">
+ <div class="clip-img rip-img clip-top">
                                 </div>
                         </div>
                     </li>
@@ -174,7 +174,7 @@ on
                             <p>Renewal costs can skyrocket overnight
 with no warning before
 it happens!</p>
-<div class="clip-img rip-img clip-top" bis_skin_checked="1">
+<div class="clip-img rip-img clip-top">
                                 </div>
                         </div>
                     </li>
@@ -340,7 +340,7 @@ it happens!</p>
         <div class="container">
             <div class="data-trust" data-aos="fade-up">
                 <div class="data-trust-img">
-                    <img src="./assets/images/back.png" alt="back-vector-imag" width="1370" height="784" >
+                    <img src="./assets/images/Back.png" alt="back-vector-imag" width="1370" height="784" >
                 </div>
               <div class="content">
                   <h2 class="h2">DATA YOU CAN TRUST</h2>
@@ -378,14 +378,14 @@ it happens!</p>
                     <div class="kf-left">
                         <div class="kf-item active" data-image="./assets/images/banner-video.png">
                             <button class="kf-header" type="button" aria-expanded="true">
-                                <h3 class="h3">Find &amp; Analyze Data</h3>
+                                <span class="h3">Find &amp; Analyze Data</span>
                             </button>
                             <div class="kf-body">
                                 <div class="kf-body-inner">
                                     <p >
                                         Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
                                     </p>
-                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <span class="kf-list-title">Key Features:</span>
                                     <ul class="kf-list">
                                         <li>Search &amp; Discovery</li>
                                         <li>Coverage</li>
@@ -405,14 +405,14 @@ it happens!</p>
 
                            <div class="kf-item" data-image="./assets/images/screen.png">
                             <button class="kf-header" type="button" aria-expanded="true">
-                                <h3 class="h3">Connect & Export</h3>
+                                <span class="h3">Connect & Export</span>
                             </button>
                             <div class="kf-body">
                                 <div class="kf-body-inner">
                                     <p >
                                         Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
                                     </p>
-                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <span class="kf-list-title">Key Features:</span>
                                     <ul class="kf-list">
                                         <li>Search &amp; Discovery</li>
                                         <li>Coverage</li>
@@ -432,14 +432,14 @@ it happens!</p>
 
                           <div class="kf-item" data-image="./assets/images/banner-video.png">
                             <button class="kf-header" type="button" aria-expanded="true">
-                                <h3 class="h3">Enterprise Platform</h3>
+                                <span class="h3">Enterprise Platform</span>
                             </button>
                             <div class="kf-body">
                                 <div class="kf-body-inner">
                                     <p >
                                         Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
                                     </p>
-                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <span class="kf-list-title">Key Features:</span>
                                     <ul class="kf-list">
                                         <li>Search &amp; Discovery</li>
                                         <li>Coverage</li>
@@ -650,7 +650,7 @@ Building a Team</h3>
         <div class="container">
             <div class="what-expect">
                 <div class="expect-bg-img data-trust-img">
-                      <img src="./assets/images/back.png" alt="expect-bg-img" width="1370" height="784" >
+                      <img src="./assets/images/Back.png" alt="expect-bg-img" width="1370" height="784" >
                 </div>
                  
                 <div class="content">

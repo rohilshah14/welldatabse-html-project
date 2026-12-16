@@ -1,10 +1,10 @@
-<section class="header-wrap">
+<div class="header-wrap">
     <header>
         <div class="container container-lg">
             <div class="header-content">
                 <div class="header-left">
-                    <a href="/">
-                        <img src="./assets/images/header_logo.svg" width="170" height="19" alt="welldatabse-logo" />
+                    <a href="index.php">
+                        <img src="./assets/images/header_logo.svg" width="170" height="19" alt="welldatabse-logo">
                     </a>
                 </div>
                 <button class="header-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -60,4 +60,4 @@
             </div>
         </div>
     </header>
-</section>
+</div>
