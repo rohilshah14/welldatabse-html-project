@@ -25,8 +25,22 @@
   .what-expect-wrap .expect-list ul {
     padding: 0 100px;
   }
+  .faq-grid {
+    padding: 0 15px;
+    gap: 10px 30px;
+  }
 }
 @media (max-width: 1280px) {
+  .faq-wrap .faq {
+    padding: 90px 0 50px;
+  }
+  .faq-question {
+    letter-spacing: 0;
+    font-size: 18px;
+  }
+  .faq-header {
+    padding: 16px 20px;
+  }
   .what-expect-wrap .expect-list ul br {
     display: none;
   }
@@ -374,8 +388,29 @@
   .put-better .clip-images .clip-img.clip-tr {
     right: 100px;
   }
+  .faq-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .faq-wrap .faq {
+    padding: 76px 0 42px;
+  }
+  .faq-header {
+    padding: 16px;
+  }
+  .faq-answer p {
+    font-size: 15px;
+  }
+  .faq-body-inner {
+    padding: 0 20px;
+  }
+  .faq-item.active .faq-body-inner {
+    padding-bottom: 15px;
+  }
 }
 @media (max-width: 767px) {
+  .faq-wrap .faq {
+    padding: 60px 0 30px;
+  }
   .solution-bg-mockup {
     position: relative;
     top: 0;
