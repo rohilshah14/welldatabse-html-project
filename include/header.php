@@ -7,7 +7,7 @@
                         <img src="./assets/images/header_logo.svg" width="170" height="19" alt="welldatabse-logo" />
                     </a>
                 </div>
-                <button class="header-toggle">
+                <button class="header-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>

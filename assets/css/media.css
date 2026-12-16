@@ -4,15 +4,6 @@
   }
 }
 @media (max-width: 1440px) {
-  .logos .slick-track {
-    display: flex;
-    align-items: center;
-  }
-  .logos .logo-img {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
   .logos-wrap .logos {
     padding: 0 20px;
   }
@@ -27,8 +18,22 @@
   .workflow-power {
     margin: 0;
   }
+  .who-we-help,
+  .the-solution {
+    padding: 56px 15px;
+  }
+  .what-expect-wrap .expect-list ul {
+    padding: 0 100px;
+  }
 }
 @media (max-width: 1280px) {
+  .what-expect-wrap .expect-list ul br {
+    display: none;
+  }
+  .expect-card .expect-icon {
+    align-items: center;
+    gap: 12px;
+  }
   .workflow-power {
     padding: 48px 35px;
   }
@@ -94,13 +99,16 @@
     padding: 38px 0;
   }
   .kf-body-inner {
-    padding: 0 24px 24px 24px;
+    padding: 0 24px;
     gap: 20px;
+  }
+  .kf-item.active .kf-body-inner {
+    padding-bottom: 24px;
   }
   .kf-item .kf-header {
     padding: 24px;
   }
-  .who-we-help-section {
+  who-we-help {
     padding: 44px 0;
   }
   .who-we-help-header {
@@ -108,6 +116,10 @@
   }
   .data-trust ul {
     max-width: 1000px;
+  }
+  .who-we-help-img {
+    flex: 0 0 165px;
+    height: 100%;
   }
 }
 @media (max-width: 1024px) {
@@ -331,14 +343,11 @@
   .who-we-help-header {
     margin-bottom: 26px;
   }
-  .who-we-help-section {
+  who-we-help {
     padding: 36px 0;
   }
-  .data-trust-wrap {
-    padding: 50px 0;
-  }
-  .the-solution-wrap {
-    padding: 46px 0 0;
+  .data-trust {
+    padding: 50px 15px;
   }
   .solution-card {
     padding: 30px 20px 25px;
@@ -350,7 +359,20 @@
     padding: 32px 0;
   }
   .the-solution {
-    padding: 0 50px;
+    padding: 50px 15px;
+  }
+  .footer-image {
+    bottom: -50px;
+  }
+  .put-better .clip-img {
+    width: 63px;
+    height: 328px;
+  }
+  .put-better .clip-images .clip-img.clip-br {
+    bottom: 0;
+  }
+  .put-better .clip-images .clip-img.clip-tr {
+    right: 100px;
   }
 }
 @media (max-width: 767px) {
@@ -380,7 +402,7 @@
     min-height: 400px;
   }
   .the-solution {
-    padding: 0;
+    padding: 44px 15px;
   }
   .solution-cards {
     grid-template-columns: 1fr;
@@ -480,8 +502,8 @@
   .data-trust ul {
     grid-template-columns: repeat(2, 1fr);
   }
-  .data-trust-wrap {
-    padding: 44px 0;
+  .data-trust {
+    padding: 44px 15px;
   }
   .data-trust ul li .h3 {
     font-size: 30px;
@@ -494,6 +516,7 @@
   }
   .teams-achieving {
     flex-wrap: wrap;
+    gap: 30px;
   }
   .teams-achieving-left .h2 br,
   .teams-achieving-right:before {
@@ -501,6 +524,9 @@
   }
   .teams-achieving-card {
     padding: 30px;
+  }
+  .put-better-wrap .put-better .content {
+    padding: 50px 35px;
   }
 }
 @media (max-width: 475px) {
@@ -532,5 +558,8 @@
   }
   .solution-stage {
     padding: 0;
+  }
+  .put-better .clip-images {
+    display: none;
   }
 }
