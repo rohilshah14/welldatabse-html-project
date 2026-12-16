@@ -521,7 +521,7 @@ modern oil & gas teams</h2>
         </div>
 </section>
      <!-- Workflows Power Section --></li>
-                <!-- What Teams Are Achieving Section -->
+    <!-- What Teams Are Achieving Section -->
     <section class="teams-achieving-wrap" >
         <div class="container">
             <div class="teams-achieving" data-aos="fade-up">
