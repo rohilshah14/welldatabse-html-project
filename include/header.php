@@ -1,4 +1,4 @@
-<div class="header-wrap">
+<section class="header-wrap">
     <header>
         <div class="container container-lg">
             <div class="header-content">
@@ -29,7 +29,7 @@
                             </li>
 
                             <li>
-                                <a href="#">Pricing</a>
+                                <a href="pricing.php">Pricing</a>
                             </li>
 
                             <li>
@@ -60,5 +60,4 @@
             </div>
         </div>
     </header>
-
-</div>
+</section>

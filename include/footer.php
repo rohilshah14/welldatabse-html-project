@@ -1,4 +1,4 @@
-<div class="footer-wrap">
+<section class="footer-wrap">
     <footer>
         <div class="container">
             <div class="footer-image">
@@ -41,7 +41,7 @@ The Woodlands, TX 77380</a>
             </div>
         </div> 
     </footer>
-</div>
+</section>
 
 <!-- JS File -->
 <script src="assets/js/jquery-3.7.1.min.js"></script>
