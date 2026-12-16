@@ -7,7 +7,7 @@
     <?php include("include/header.php"); ?>
     <main>
         <!-- Lite Plan Section -->
-        <section class="lite-plan-wrap">
+        <div class="lite-plan-wrap">
             <div class="container">
                 <div class="lite-plan">
                     <div class="lite-plan-content">
@@ -17,7 +17,7 @@
                             </span>
                             <span class="h4">Lite Plan</span>
                             <div class="lite-img">
-                                <img src="./assets/images/paper-rip-2.png" alt="Paper Rip Image" width="40" height="30" >
+                                <img src="./assets/images/paper-rip-2.png" alt="" width="40" height="30" >
                             </div>
                     </div>
                     <div class="lite-plan-right">
@@ -34,15 +34,62 @@
                    
                 </div>
             </div>
-        </section>
+</div>
         <!-- Lite Plan Section -->
-
+         <!-- Why Pricing Section -->
+    <section class="why-pricing-wrap">
+        <div class="container">
+            <div class="why-pricing">
+                <div class="content">
+                    <div class="quote">
+                        Enterprise
+                    </div>
+                    <h2 class="h2">Why enterprise pricing<br>
+is a conversation.</h2>
+<p>Our plans are published because nobody should have to book a call to find out what software costs. Enterprise is the one place we can't put a number on the page, and the reason is straightforward: at that size the shape of the thing changes.</p>
+                </div>
+            </div>
+              <div class="what-change">
+                <div class="content">
+                    <h2 class="h2">What changes at enterprise scale?</h2>
+                </div>
+                <ul>
+                    <li>
+                        <h3 class="h4">Unlimited<br>
+usage</h3>
+                        <p>No caps on exports, layers, dashboards or projects.</p>
+                    </li>
+                      <li>
+                        <h3 class="h4">Built for a<br>
+whole team</h3>
+                        <p>User management, plus shared layers and dashboards across the organisation, so the work doesn't sit in one person's login.</p>
+                    </li>
+                      <li>
+                        <h3 class="h4">API<br>
+access</h3>
+                        <p>Direct integration into your own systems and warehouses.</p>
+                    </li>
+                      <li>
+                        <h3 class="h4">Add-ons<br>
+that fit usage</h3>
+                        <p>Data Rooms, Inventory Analysis and the M&A Database, where they're useful.</p>
+                    </li>
+                      <li>
+                        <h3 class="h4">A named person to call.<br>
+usage</h3>
+                        <p>Pricing depends on how many seats you need and which of the above you'll use. Tell us what your team is trying to do and we'll give you a number</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Why Pricing Section -->
         <!-- FAQ Section -->
         <section class="faq-wrap">
             <div class="container">
                 <div class="faq">
                     <div class="faq-bg">
-                        <img src="./assets/images/section-bg.svg" alt="faq section background image" width="1370" height="784"> 
+                        <img src="./assets/images/section-bg.svg" alt="" width="1370" height="784"> 
                     </div>
                      <div class="content">
                     <h2 class="h2">Fequently Asked Questions</h2>

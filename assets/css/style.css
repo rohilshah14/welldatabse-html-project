@@ -2072,3 +2072,87 @@ body.no-scroll {
 .lite-plan-inner .btn {
   flex-shrink: 0;
 }
+.why-pricing-wrap {
+  padding: 56px 0;
+  background:
+    linear-gradient(0deg, rgba(6, 84, 242, 0.12), rgba(6, 84, 242, 0.12)),
+    linear-gradient(
+      12.6deg,
+      rgba(242, 95, 41, 0.61) 0.84%,
+      rgba(6, 84, 242, 0) 28.72%
+    );
+}
+.why-pricing-wrap .content {
+  max-width: 920px;
+}
+.why-pricing-wrap .content h2,
+.why-pricing-wrap .content p {
+  color: var(--white-color);
+}
+.why-pricing-wrap .content .quote {
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 130%;
+  letter-spacing: 2%;
+  color: var(--white-color);
+  padding: 6px 10px 4px 23px;
+  border-radius: 5px;
+  background: rgba(205, 221, 254, 0.34);
+  position: relative;
+}
+.why-pricing-wrap .content .quote::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  background: var(--Accent-Green, #54dc4a);
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+}
+.what-change ul li {
+  min-height: 260px;
+  background: linear-gradient(
+    45deg,
+    rgba(242, 95, 41, 0.62) 0%,
+    rgba(33, 106, 253, 0.62) 100%
+  );
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  padding: 22px;
+  border-radius: 10px;
+  backdrop-filter: blur(26.7px);
+  width: 20%;
+}
+.what-change {
+  padding-top: 10px;
+}
+.what-change ul {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+.what-change ul li .h4 {
+  color: var(--white-color);
+  padding-left: 18px;
+  position: relative;
+}
+.what-change ul li .h4:before {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: var(--white-color);
+  top: 8px;
+  left: 0;
+}
+.what-change ul li p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  overflow: hidden;
+  color: var(--white-color);
+}

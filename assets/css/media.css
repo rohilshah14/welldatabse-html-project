@@ -32,6 +32,9 @@
   .lite-plan {
     margin: 0;
   }
+  .what-change ul li {
+    width: 25%;
+  }
 }
 @media (max-width: 1280px) {
   .faq-wrap .faq {
@@ -143,6 +146,9 @@
   }
   .lite-plan-left {
     flex: 0 0 190px;
+  }
+  .why-pricing-wrap {
+    padding: 50px 0;
   }
 }
 @media (max-width: 1024px) {
@@ -428,8 +434,17 @@
   .faq-item.active .faq-body-inner {
     padding-bottom: 15px;
   }
+  .why-pricing-wrap {
+    padding: 44px 0;
+  }
 }
 @media (max-width: 767px) {
+  .lite-plan-right p {
+    text-align: center;
+  }
+  .why-pricing-wrap {
+    padding: 35px 0;
+  }
   .faq-wrap .faq {
     padding: 60px 0 30px;
   }
