@@ -4,6 +4,7 @@ jQuery(document).ready(function ($) {
     const isActive = !$this.hasClass("active");
 
     $this.toggleClass("active", isActive);
+    $this.attr("aria-expanded", isActive ? "true" : "false");
     $(".header-right").toggleClass("menu-open", isActive);
   });
 
