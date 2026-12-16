@@ -1480,14 +1480,14 @@ footer a:hover {
   left: -132px;
   background-size: cover;
 }
-.teams-achieving-right ul .slick-list {
+.teams-achieving-right .teams-slider .slick-list {
   overflow: hidden;
 }
-.teams-achieving-right ul li {
+.teams-achieving-right .teams-slide {
   width: 400px;
   padding-right: 16px;
 }
-.teams-achieving-right ul.slick-dots li {
+.teams-achieving-right ul.slick-dots .teams-slide {
   padding-right: 0;
   border-radius: 10px;
 }
@@ -1541,7 +1541,7 @@ footer a:hover {
   margin-bottom: 8px;
   letter-spacing: 0;
 }
-.teams-achieving-right ul .slick-dots {
+.teams-achieving-right .team-slider .slick-dots {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1555,13 +1555,13 @@ footer a:hover {
   border-radius: 10px;
   background-color: var(--white-color);
 }
-.teams-achieving-right ul .slick-dots li {
+.teams-achieving-right .team-slider .slick-dots .team-slide {
   flex: 1;
   height: 4px;
   margin: 0;
   transition: flex 0.35s ease;
 }
-.teams-achieving-right ul .slick-dots li button {
+.teams-achieving-right .team-slider .slick-dots .team-slide button {
   width: 100%;
   height: 4px;
   padding: 0;
@@ -1574,13 +1574,13 @@ footer a:hover {
     background-color 0.35s ease,
     border-radius 0.35s ease;
 }
-.teams-achieving-right ul .slick-dots li:first-child button {
+.teams-achieving-right .team-slider .slick-dots .team-slide:first-child button {
   border-radius: 999px 0 0 999px;
 }
-.teams-achieving-right ul .slick-dots li:last-child button {
+.teams-achieving-right .team-slider .slick-dots .team-slide:last-child button {
   border-radius: 0 999px 999px 0;
 }
-.teams-achieving-right ul .slick-dots li.slick-active button {
+.teams-achieving-right .team-slider .slick-dots .team-slide.slick-active button {
   background: var(--white-color);
   border-radius: 999px;
 }

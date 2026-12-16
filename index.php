@@ -521,15 +521,15 @@ modern oil & gas teams</h2>
 </section>
      <!-- Workflows Power Section --></li>
                 <!-- What Teams Are Achieving Section -->
-    <section class="teams-achieving-wrap" data-aos="fade-up">
+    <section class="teams-achieving-wrap" >
         <div class="container">
-            <div class="teams-achieving">
+            <div class="teams-achieving" data-aos="fade-up">
                 <div class="teams-achieving-left">
                     <h2 class="h2">What teams <br>are achieving <br>with <br>welldatabase</h2>
                 </div>
                 <div class="teams-achieving-right">
-                    <ul>
-                        <li>
+                    <div class="teams-slider">
+                        <div class="teams-slide">
                             <div class="teams-achieving-card">
                                 <div class="teams-achieving-body">
                                     <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
@@ -541,8 +541,8 @@ modern oil & gas teams</h2>
                                 </div>
                                 <span class="clip-img team-clip"></span>
                             </div>
-</li>
-                        <li>
+                        </div>
+                        <div class="teams-slide">
                             <div class="teams-achieving-card">
                                 <div class="teams-achieving-body">
                                     <h3>Having well, production, and activity data in one place saves our team a significant amount of time.</h3>
@@ -554,8 +554,8 @@ modern oil & gas teams</h2>
                                 </div>
                                  <span class="clip-img team-clip"></span>
                             </div>
-</li>
-                        <li>
+                        </div>
+                        <div class="teams-slide">
                             <div class="teams-achieving-card">
                                 <div class="teams-achieving-body">
                                     <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
@@ -567,17 +567,17 @@ modern oil & gas teams</h2>
                                 </div>
                                  <span class="clip-img team-clip"></span>
                             </div>
-</li>
-</ul>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 </section>
     <!-- What Teams Are Achieving Section -->
     <!-- Latest From Section -->
-    <section class="latest-from-wrap bg-img-wrap" data-aos="fade-up">
+    <section class="latest-from-wrap bg-img-wrap" >
         <div class="container">
-            <div class="latest-from" >
+            <div class="latest-from" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">Latest From welldatabase</h2>
                 </div>
