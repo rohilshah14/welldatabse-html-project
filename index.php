@@ -8,6 +8,7 @@
 <body>
     <?php include("include/header.php"); ?>
 
+    <main>
     <!-- banner Section -->
     <section class="banner-wrap" data-aos="fade-up">
         <div class="container">
@@ -784,7 +785,7 @@ upfront</p>
         </div>
 </section>
          <!-- Put Better Section -->
-
+    </main>
 
     <?php include("include/footer.php"); ?>
 
