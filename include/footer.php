@@ -1,8 +1,8 @@
-<div class="footer-wrap">
+﻿<div class="footer-wrap">
     <footer>
         <div class="container">
             <div class="footer-image">
-                <img src="./assets/images/favicon.png" alt="footer-back-image" width="236" height="240" >
+                <img src="./assets/images/favicon.png" alt="Decorative wave pattern in the website background" width="236" height="240" >
             </div>
             <div class="footer-content">
                 <div class="footer-top">

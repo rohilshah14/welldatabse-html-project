@@ -100,6 +100,20 @@ jQuery(function ($) {
     }
   });
 
+  $(".faq-header").on("click", function () {
+    const $header = $(this);
+    const $item = $header.closest(".faq-item");
+    const isActive = !$item.hasClass("active");
+
+    $(".faq-item").removeClass("active");
+    $(".faq-header").attr("aria-expanded", "false");
+
+    if (isActive) {
+      $item.addClass("active");
+      $header.attr("aria-expanded", "true");
+    }
+  });
+
   const $teamsSlider = $(".teams-achieving-right .teams-slider");
 
   if (
