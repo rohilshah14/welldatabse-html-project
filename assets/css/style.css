@@ -609,7 +609,7 @@ svg {
   left: 7px;
   bottom: 0;
   width: 86px;
-  height: 105px;
+  height: auto;
   z-index: 11;
 }
 .problem-card .clip-img,
