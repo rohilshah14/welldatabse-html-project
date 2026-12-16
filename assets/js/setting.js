@@ -105,8 +105,13 @@ jQuery(function ($) {
     const $item = $header.closest(".faq-item");
     const isActive = !$item.hasClass("active");
 
-    $item.toggleClass("active", isActive);
-    $header.attr("aria-expanded", isActive ? "true" : "false");
+    $(".faq-item").removeClass("active");
+    $(".faq-header").attr("aria-expanded", "false");
+
+    if (isActive) {
+      $item.addClass("active");
+      $header.attr("aria-expanded", "true");
+    }
   });
 
   const $teamsSlider = $(".teams-achieving-right .teams-slider");
