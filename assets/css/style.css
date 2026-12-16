@@ -9,6 +9,7 @@
   --primary-color: #0654f2;
   --secondary-color: #545757;
   --dark-blue-color: #0f1640;
+  --dark-color: #080b21;
   --border-color: #d0d0d0;
   --light-gray-color: #848484;
   --orange-color: #f25f29;
@@ -752,7 +753,20 @@ footer a:hover {
   color: var(--orange-color);
 }
 .footer-wrap {
-  background-color: var(--dark-blue-color);
+  overflow: hidden;
+  background-color: var(--dark-color);
+}
+.footer-wrap .container {
+  position: relative;
+}
+.footer-content {
+  position: relative;
+  z-index: 1;
+}
+.footer-image {
+  position: absolute;
+  bottom: 0;
+  right: 0;
 }
 .footer-bottom {
   display: flex;
@@ -889,9 +903,14 @@ footer a:hover {
 }
 .what-expect {
   padding: 56px 0;
-  border-width: 0px, 1px, 1px, 1px;
+  border-width: 0px 1px 1px 1px;
   border-style: solid;
   border-color: rgba(43, 67, 115, 1);
+  position: relative;
+  z-index: 1;
+}
+.expect-bg-img.data-trust-img {
+  top: 0;
 }
 .expect-card p {
   font-size: 15px;
@@ -959,27 +978,27 @@ footer a:hover {
 .put-better-wrap .btn-grp {
   padding-top: 24px;
 }
-.put-better .clip-images {
+/* .put-better .clip-images {
   position: absolute;
-}
+} */
 .put-better .clip-images .clip-img.clip-tl {
   top: 0;
   left: 0;
 }
 .put-better .clip-images .clip-img.clip-bl {
-  bottom: -139px;
+  bottom: -146px;
   left: 139px;
   transform: rotate(-90deg);
 }
 .put-better .clip-images .clip-img.clip-tr {
-  top: -139px;
-  right: 139px;
+  top: -138px;
+  right: 136px;
   transform: rotate(90deg);
 }
 .put-better .clip-images .clip-img.clip-br {
-  bottom: 0;
+  bottom: 8px;
   right: 0;
-  transform: scaleX(-1);
+  transform: rotate(-180deg);
 }
 .kf-area {
   display: grid;
@@ -993,7 +1012,7 @@ footer a:hover {
 .kf-left {
   display: flex;
   flex-direction: column;
-  border-width: 1px 0px 1px 1px;
+  border-width: 1px;
   border-style: solid;
   border-color: var(--border-color);
 }
@@ -1031,18 +1050,28 @@ footer a:hover {
   font-weight: 600;
 }
 .kf-body {
-  display: none;
-  overflow: hidden;
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s ease;
 }
 .kf-item.active .kf-body {
-  display: block;
+  grid-template-rows: 1fr;
+  opacity: 1;
 }
 .kf-body-inner {
+  min-height: 0;
   overflow: hidden;
-  padding: 0 32px 32px 32px;
+  padding: 0 32px;
   display: flex;
   flex-direction: column;
   gap: 24px;
+  transition: padding-bottom 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.kf-item.active .kf-body-inner {
+  padding-bottom: 32px;
 }
 .kf-list-title {
   font-size: 16px;

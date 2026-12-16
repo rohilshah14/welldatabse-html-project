@@ -1,6 +1,9 @@
-<div class="footer-wrap" data-aos="fade-up">
+<div class="footer-wrap">
     <footer>
         <div class="container">
+            <div class="footer-image">
+                <img src="./assets/images/favicon.png" alt="footer-back-image" width="236" height="240" />
+            </div>
             <div class="footer-content">
                 <div class="footer-top">
                             <a href="/" class="footer-logo">

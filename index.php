@@ -520,10 +520,64 @@ modern oil & gas teams</h2>
         </div>
 </section>
      <!-- Workflows Power Section --></li>
-    <!-- Latest From Section -->
-    <section class="latest-from-wrap bg-img-wrap">
+                <!-- What Teams Are Achieving Section -->
+    <section class="teams-achieving-wrap" data-aos="fade-up">
         <div class="container">
-            <div class="latest-from" data-aos="fade-up">
+            <div class="teams-achieving">
+                <div class="teams-achieving-left">
+                    <h2 class="h2">What teams <br>are achieving <br>with <br>welldatabase</h2>
+                </div>
+                <div class="teams-achieving-right">
+                    <ul>
+                        <li>
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <p>Reservoir Engineering Manager</p>
+                                     <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                </div>
+                                <span class="clip-img team-clip"></span>
+                            </div>
+</li>
+                        <li>
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>Having well, production, and activity data in one place saves our team a significant amount of time.</h3>
+                                    <p>The mapping and analytics make it easy to move from a broad market view down to the individual wells that actually matter.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <p>VP of Operations</p>
+                                    <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                </div>
+                                 <span class="clip-img team-clip"></span>
+                            </div>
+</li>
+                        <li>
+                            <div class="teams-achieving-card">
+                                <div class="teams-achieving-body">
+                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
+                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
+                                </div>
+                                <div class="teams-achieving-footer">
+                                    <p>Reservoir Engineering Manager</p>
+                                       <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                </div>
+                                 <span class="clip-img team-clip"></span>
+                            </div>
+</li>
+</ul>
+                </div>
+            </div>
+        </div>
+</section>
+    <!-- What Teams Are Achieving Section -->
+    <!-- Latest From Section -->
+    <section class="latest-from-wrap bg-img-wrap" data-aos="fade-up">
+        <div class="container">
+            <div class="latest-from" >
                 <div class="content">
                     <h2 class="h2">Latest From welldatabase</h2>
                 </div>
@@ -592,66 +646,15 @@ Building a Team</h3>
         </div>
 </section>
     <!-- Latest From Section -->
-
-          <!-- What Teams Are Achieving Section -->
-    <section class="teams-achieving-wrap" data-aos="fade-up">
-        <div class="container">
-            <div class="teams-achieving">
-                <div class="teams-achieving-left">
-                    <h2 class="h2">What teams <br>are achieving <br>with <br>welldatabase</h2>
-                </div>
-                <div class="teams-achieving-right">
-                    <ul>
-                        <li>
-                            <div class="teams-achieving-card">
-                                <div class="teams-achieving-body">
-                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
-                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
-                                </div>
-                                <div class="teams-achieving-footer">
-                                    <p>Reservoir Engineering Manager</p>
-                                     <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
-                                </div>
-                                <span class="clip-img team-clip"></span>
-                            </div>
-</li>
-                        <li>
-                            <div class="teams-achieving-card">
-                                <div class="teams-achieving-body">
-                                    <h3>Having well, production, and activity data in one place saves our team a significant amount of time.</h3>
-                                    <p>The mapping and analytics make it easy to move from a broad market view down to the individual wells that actually matter.</p>
-                                </div>
-                                <div class="teams-achieving-footer">
-                                    <p>VP of Operations</p>
-                                    <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
-                                </div>
-                                 <span class="clip-img team-clip"></span>
-                            </div>
-</li>
-                        <li>
-                            <div class="teams-achieving-card">
-                                <div class="teams-achieving-body">
-                                    <h3>WellDatabase has completely changed how we approach asset evaluation.</h3>
-                                    <p>Instead of pulling information from multiple sources and rebuilding the same analysis, our team can get to the data we need and start making decisions much faster.</p>
-                                </div>
-                                <div class="teams-achieving-footer">
-                                    <p>Reservoir Engineering Manager</p>
-                                       <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
-                                </div>
-                                 <span class="clip-img team-clip"></span>
-                            </div>
-</li>
-</ul>
-                </div>
-            </div>
-        </div>
-</section>
-    <!-- What Teams Are Achieving Section -->
     <!-- What Expect Section -->
      <section class="what-expect-wrap" data-aos="fade-up">
-        <img src="./assets/images/bg-element-topography.png" alt="expect-bg-img" width="1370" height="784" class="expect-bg-img"/>
+     
         <div class="container">
             <div class="what-expect">
+                <div class="expect-bg-img data-trust-img">
+                      <img src="./assets/images/back.png" alt="expect-bg-img" width="1370" height="784" />
+                </div>
+                 
                 <div class="content">
                     <h2 class="h2">What you can expect from us.</h2>
                 </div>

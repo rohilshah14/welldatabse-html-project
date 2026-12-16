@@ -22,8 +22,18 @@
   .the-solution {
     padding: 56px 15px;
   }
+  .what-expect-wrap .expect-list ul {
+    padding: 0 100px;
+  }
 }
 @media (max-width: 1280px) {
+  .what-expect-wrap .expect-list ul br {
+    display: none;
+  }
+  .expect-card .expect-icon {
+    align-items: center;
+    gap: 12px;
+  }
   .workflow-power {
     padding: 48px 35px;
   }
@@ -89,8 +99,11 @@
     padding: 38px 0;
   }
   .kf-body-inner {
-    padding: 0 24px 24px 24px;
+    padding: 0 24px;
     gap: 20px;
+  }
+  .kf-item.active .kf-body-inner {
+    padding-bottom: 24px;
   }
   .kf-item .kf-header {
     padding: 24px;
@@ -348,6 +361,19 @@
   .the-solution {
     padding: 0 50px;
   }
+  .footer-image {
+    bottom: -50px;
+  }
+  .put-better .clip-img {
+    width: 63px;
+    height: 328px;
+  }
+  .put-better .clip-images .clip-img.clip-br {
+    bottom: 0;
+  }
+  .put-better .clip-images .clip-img.clip-tr {
+    right: 100px;
+  }
 }
 @media (max-width: 767px) {
   .solution-bg-mockup {
@@ -498,6 +524,9 @@
   .teams-achieving-card {
     padding: 30px;
   }
+  .put-better-wrap .put-better .content {
+    padding: 50px 35px;
+  }
 }
 @media (max-width: 475px) {
   .header-right {
@@ -528,5 +557,8 @@
   }
   .solution-stage {
     padding: 0;
+  }
+  .put-better .clip-images {
+    display: none;
   }
 }
