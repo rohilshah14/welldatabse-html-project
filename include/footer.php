@@ -1,13 +1,13 @@
-<div class="footer-wrap">
+﻿<div class="footer-wrap">
     <footer>
         <div class="container">
             <div class="footer-image">
-                <img src="./assets/images/favicon.png" alt="footer-back-image" width="236" height="240" />
+                <img src="./assets/images/favicon.png" alt="Decorative wave pattern in the website background" width="236" height="240" >
             </div>
             <div class="footer-content">
                 <div class="footer-top">
-                            <a href="/" class="footer-logo">
-                                <img src="./assets/images/footer-logo.png" alt="footer-logo" width="206" height="32"/>
+                            <a href="index.php" class="footer-logo">
+                                <img src="./assets/images/footer-logo.png" alt="footer-logo" width="206" height="32">
                             </a>
                             <nav>
                                 <a href="#">Media</a>
@@ -23,17 +23,17 @@
                 </div>
                 <div class="footer-bottom">
                     <div class="contact-info">
-                        <img src="./assets/images/location.png" alt="location" width="26" height="26" />
+                        <img src="./assets/images/location.png" alt="location" width="26" height="26" >
                         <a href="#">4 Waterway Square Pl<br>
 Suite 477,
 The Woodlands, TX 77380</a>
                     </div>
                      <div class="contact-info">
-                        <img src="./assets/images/phone.png" alt="phone" width="26" height="26" />
+                        <img src="./assets/images/phone.png" alt="phone" width="26" height="26" >
                         <a href="tel:832698355">832 698 9355</a>
                     </div>
                      <div class="contact-info">
-                        <img src="./assets/images/email.png" alt="email" width="26" height="26" />
+                        <img src="./assets/images/email.png" alt="email" width="26" height="26" >
                         <a href="mailto:info@welldatabase.com"> info@welldatabase.com</a>
                     </div>
                 </div>

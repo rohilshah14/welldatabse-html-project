@@ -1,10 +1,10 @@
-<div class="header-wrap">
+﻿<div class="header-wrap">
     <header>
         <div class="container container-lg">
             <div class="header-content">
                 <div class="header-left">
-                    <a href="/">
-                        <img src="./assets/images/header_logo.svg" width="170" height="19" alt="welldatabse-logo" />
+                    <a href="index.php">
+                        <img src="./assets/images/header_logo.svg" width="170" height="19" alt="WellDatabase">
                     </a>
                 </div>
                 <button class="header-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -18,7 +18,7 @@
                             <li class="has-submenu">
                                 <a href="index.php">
                                     Solutions
-                                    <span class="menu-arrow"></span>
+                                    <span class="menu-arrow" aria-hidden="true"></span>
                                 </a>
 
                                 <ul class="sub-menu">
@@ -29,7 +29,7 @@
                             </li>
 
                             <li>
-                                <a href="#">Pricing</a>
+                                <a href="pricing.php">Pricing</a>
                             </li>
 
                             <li>
@@ -38,7 +38,7 @@
                             <li class="has-submenu">
                                 <a href="#">
                                     About Us
-                                    <span class="menu-arrow"></span>
+                                    <span class="menu-arrow" aria-hidden="true"></span>
                                 </a>
 
                                 <ul class="sub-menu">
@@ -60,5 +60,4 @@
             </div>
         </div>
     </header>
-
 </div>

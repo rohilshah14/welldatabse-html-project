@@ -1,25 +1,22 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
-
 <head>
     <?php include("include/head.php"); ?>
 </head>
-
 <body>
     <?php include("include/header.php"); ?>
-
     <main>
     <!-- banner Section -->
     <section class="banner-wrap" data-aos="fade-up">
         <div class="container">
             <div class="banner">
                 <div class="banner-img">
-                    <img src="./assets/images/banner-image.png" alt="banner-main-image" width="1440" height="730" />
+                    <img src="./assets/images/banner-image.png" alt="Oil and gas well site landscape" width="1440" height="730" >
                 </div>
                 <div class="banner-content">
                     <h1 class="h1 text-center">Stop digging, start drilling.</h1>
                     <p>WellDatabase brings trusted public data, private operational data, mapping, analytics, forecasting, economics, and AI together
-                        in one connected platform—helping teams move from exploration to decision-making faster.</p>
+                        in one connected platformâ€”helping teams move from exploration to decision-making faster.</p>
                     <div class="btn-grp">
                         <a href="#" class="btn btn-arrow">Get started 
                             <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -32,7 +29,7 @@
                     </div>
                 </div>
                 <div class="banner-video">
-                    <img src="./assets/images/banner-video.png" width="980" height="534" alt="banner-video-image" />
+                    <img src="./assets/images/banner-video.png" width="980" height="534" alt="WellDatabase platform dashboard preview" >
                 </div>
                 <div class="clip-img clip-left"></div>
                 <div class="clip-img clip-right"></div>
@@ -41,36 +38,36 @@
 </section>
     <!-- banner Section -->
     <!-- Logos Section -->
-    <section class="logos-wrap bg-img-wrap">
+    <div class="logos-wrap bg-img-wrap">
         <div class="container">
             <div class="logos" data-aos="fade-up">
                 <div class="logo-img">
-                    <img src="./assets/images/SLB.svg" alt="slb-image" width="80" height="48" />
+                    <img src="./assets/images/SLB.svg" alt="SLB" width="80" height="48" >
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/BakerHughes-logo .svg" alt="bakerhughes-image" width="149" height="24" />
+                    <img src="./assets/images/BakerHughes-logo.svg" alt="Baker Hughes" width="149" height="24" >
                 </div>
                 <div class="logo-img">
-                    <img src="./assets/images/ChordEnergy-logo .svg" alt="chordenergy-image" width="150" height="40" />
+                    <img src="./assets/images/ChordEnergy-logo.svg" alt="Chord Energy" width="150" height="40" >
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/PurpleLandMngt-logo.svg" alt="purpleland-image" width="74" height="54" />
+                    <img src="./assets/images/PurpleLandMngt-logo.svg" alt="Purple Land Management" width="74" height="54" >
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/Datagration-logo .svg" alt="datagration-image" width="134" height="28" />
+                    <img src="./assets/images/Datagration-logo.svg" alt="Datagration" width="134" height="28">
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/MeritAdvisors-logo.svg" alt="meritadvisors-image" width="114" height="34" />
+                    <img src="./assets/images/MeritAdvisors-logo.svg" alt="Merit Advisors" width="114" height="34" >
                 </div>
                  <div class="logo-img">
-                    <img src="./assets/images/Energia-logo.svg" alt="energia-image" width="151" height="14" />
+                    <img src="./assets/images/Energia-logo.svg" alt="Energia" width="151" height="14" >
                 </div>
                  <div class="logo-img">
-                    <img src="./assets/images/M1neral-logof.svg" alt="mineral-logo" width="102" height="22" />
+                    <img src="./assets/images/M1neral-logof.svg" alt="M1neral" width="102" height="22" >
                 </div>
             </div>
         </div>
-</section>
+</div>
     <!-- Logos Section -->
     <!-- Problem Section -->
      <section class="the-problem-wrap bg-img-wrap">
@@ -85,8 +82,8 @@ and rebuilding data before they can actually use it.</p>
                     <li>
                         <a href="#" class="problem-card">
                             <div class="img">
-                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" class="main-image" />
-                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <img src="./assets/images/problem13.png" alt="Engineer searching state well records on a laptop" width="380" height="260" class="main-image">
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="Wellie mascot" width="86" height="104">
                                 <div class="clip-img clip-top">
                                 </div>
                                 <div class="clip-img clip-bottom">
@@ -101,8 +98,8 @@ state website</h3>
                      <li>
                        <a href="#" class="problem-card">
                             <div class="img">
-                                <img src="./assets/images/problem-2.png" alt="problem-two-image" width="380" height="260" class="main-image" />
-                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <img src="./assets/images/problem-2.png" alt="Analyst comparing two conflicting spreadsheets" width="380" height="260" class="main-image">
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="Wellie mascot" width="86" height="104" >
                                 <div class="clip-img clip-top">
                                 </div>
                                 <div class="clip-img clip-bottom">
@@ -118,8 +115,8 @@ No obvious answer for which one is right.</p>
                      <li>
                         <a href="#" class="problem-card">
                             <div class="img">
-                                <img src="./assets/images/problem13.png" alt="problem-one-image" width="380" height="260" class="main-image" />
-                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="problematic-wellie" width="86" height="104" />
+                                <img src="./assets/images/problem13.png" alt="Engineer searching state well records on a laptop" width="380" height="260" class="main-image" >
+                                <img class="wellie-icon" src="./assets/images/problematic-wellie.png" alt="Wellie mascot" width="86" height="104" >
                                 <div class="clip-img clip-top">
                                 </div>
                                 <div class="clip-img clip-bottom">
@@ -144,7 +141,7 @@ same analysis every time the data changes.</p>
                     <h2 class="h2">The Stakes</h2>
                 </div>
                 <div class="the-stakes-list">
-                    <img src="./assets/images/Generative_Object.png" alt="generative-object-icon" width="144" height="157" class="obj-img"/>
+                    <img src="./assets/images/Generative_Object.png" alt="Generative Object Stacke Icon" width="144" height="157" class="obj-img">
 <ul>
                     <li>
                         <div class="stake-card">
@@ -152,7 +149,7 @@ same analysis every time the data changes.</p>
                             <p>Your team can spend weeks
 investigating something that was
 a dead end from the start.</p>
-<div class="clip-img rip-img clip-top" bis_skin_checked="1">
+<div class="clip-img rip-img clip-top">
                                 </div>
                         </div>
                     </li>
@@ -163,7 +160,7 @@ bad decisions.</h3>
                             <p>Garbage in, garbage out! The quality of the underlying
  data changes the quality of the
  decision.</p>
- <div class="clip-img rip-img clip-top" bis_skin_checked="1">
+ <div class="clip-img rip-img clip-top">
                                 </div>
                         </div>
                     </li>
@@ -177,7 +174,7 @@ on
                             <p>Renewal costs can skyrocket overnight
 with no warning before
 it happens!</p>
-<div class="clip-img rip-img clip-top" bis_skin_checked="1">
+<div class="clip-img rip-img clip-top">
                                 </div>
                         </div>
                     </li>
@@ -198,10 +195,10 @@ it happens!</p>
            </div>
               <div class="solution-stage">
                 <div class="solution-bg-mockup solution-bg-left" aria-hidden="true">
-                    <img src="./assets/images/screen-img.png" alt="screen-mockup" width="600" height="404"/>
+                    <img src="./assets/images/screen-img.png" alt="WellDatabase analytics interface" width="600" height="404">
                 </div>
                 <div class="solution-bg-mockup solution-bg-right" aria-hidden="true">
-                 <img src="./assets/images/screen-img.png" alt="screen-img" width="600" height="404"/>
+                 <img src="./assets/images/screen-img.png" alt="WellDatabase mapping and data view" width="600" height="404">
                 </div>
                 <div class="solution-divider" aria-hidden="true"></div>
                 <div class="solution-cards">
@@ -211,37 +208,37 @@ it happens!</p>
                         <ul >
                             <li>
                                 <span class="pill-icon">
-                                    <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                    <img src="./assets/images/download.svg" alt="" width="14" height="14" >
                                 </span>
                                 <p>Download</p>
 </li>
                             <li>
                                 <span class="pill-icon">
-                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                     <img src="./assets/images/download.svg" alt="" width="14" height="14" >
                                 </span>
                                 <p>Excel</p>
 </li>
                             <li>
                                 <span class="pill-icon">
-                                    <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                    <img src="./assets/images/download.svg" alt="" width="14" height="14">
                                 </span>
                                 <p>Clean Data</p>
 </li>
                             <li>
                                 <span class="pill-icon">
-                                   <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                   <img src="./assets/images/download.svg" alt="" width="14" height="14">
                                 </span>
                                 <p>Build Charts</p>
 </li>
                             <li>
                                 <span class="pill-icon">
-                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                     <img src="./assets/images/download.svg" alt="" width="14" height="14">
                                 </span>
                                 <p>Realize you're missing data</p>
 </li>
                             <li class="flow-pill-repeat">
                                 <span class="pill-icon pill-icon-orange">
-                                    <img src="./assets/images/repeat.svg" alt="repeat-img" width="14" height="14" />
+                                    <img src="./assets/images/repeat.svg" alt="" width="14" height="14">
                                 </span>
                                 <p>Repeat</p>
 </li>
@@ -251,20 +248,20 @@ it happens!</p>
                         <h3 class="h3">With WellDatabase</h3>
                         <ul>
                             <li class="with-flow-img">
- <img src="./assets/images/flow.png" alt="flow-img" width="316" height="316" />
+ <img src="./assets/images/flow.png" alt="Connected data workflow diagram" width="316" height="316" >
 </li>
                             <li>
                                 <span class="pill-icon">
-                                     <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                     <img src="./assets/images/download.svg" alt="" width="14" height="14" >
                                 </span>
                                 <p>Filter to your Wells</p>
 </li>
                             <li class="wdb-center-badge">
-                                <img src="./assets/images/blue-logo.png" alt="blue-logo-img" width="152" height="24" />
+                                <img src="./assets/images/blue-logo.png" alt="WellDatabase" width="152" height="24" >
 </li>
                             <li class="flow-pill-ready">
                                 <span class="pill-icon">
-                                      <img src="./assets/images/download.svg" alt="download-img" width="14" height="14" />
+                                      <img src="./assets/images/download.svg" alt="" width="14" height="14" >
                                 </span>
                                 <p>The Analysis Is Ready For You!</p>
 </li>
@@ -289,7 +286,7 @@ it happens!</p>
             <div class="who-we-help-grid">
                 <div class="who-we-help-item">
                     <div class="who-we-help-img">
-                        <img src="./assets/images/how-we-help.jpg" alt="Operators" width="200" height="120" />
+                        <img src="./assets/images/how-we-help.jpg" alt="Operators" width="200" height="120" >
                     </div>
                     <div class="who-we-help-content">
                         <h3 class="h3">Operators</h3>
@@ -298,7 +295,7 @@ it happens!</p>
                 </div>
                 <div class="who-we-help-item">
                     <div class="who-we-help-img">
-                        <img src="./assets/images/how-we-help.jpg" alt="Financial Services"  width="200" height="120" />
+                        <img src="./assets/images/how-we-help.jpg" alt="Financial Services"  width="200" height="120" >
                     </div>
                     <div class="who-we-help-content">
                         <h3 class="h3">Financial Services</h3>
@@ -307,7 +304,7 @@ it happens!</p>
                 </div>
                 <div class="who-we-help-item">
                     <div class="who-we-help-img">
-                        <img src="./assets/images/how-we-help.jpg" alt="Minerals & Royalties"  width="200" height="120" />
+                        <img src="./assets/images/how-we-help.jpg" alt="Minerals & Royalties"  width="200" height="120" >
                     </div>
                     <div class="who-we-help-content">
                         <h3 class="h3">Minerals &amp; Royalties</h3>
@@ -316,7 +313,7 @@ it happens!</p>
                 </div>
                 <div class="who-we-help-item">
                     <div class="who-we-help-img">
-                        <img src="./assets/images/how-we-help.jpg" alt="Midstream" width="200" height="120" />
+                        <img src="./assets/images/how-we-help.jpg" alt="Midstream" width="200" height="120" >
                     </div>
                     <div class="who-we-help-content">
                         <h3 class="h3">Midstream</h3>
@@ -325,7 +322,7 @@ it happens!</p>
                 </div>
                 <div class="who-we-help-item">
                     <div class="who-we-help-img">
-                        <img src="./assets/images/how-we-help.jpg" alt="Oil Field Services"  width="200" height="120"/>
+                        <img src="./assets/images/how-we-help.jpg" alt="Oil Field Services"  width="200" height="120">
                     </div>
                     <div class="who-we-help-content">
                         <h3 class="h3">Oil Field Services</h3>
@@ -343,7 +340,7 @@ it happens!</p>
         <div class="container">
             <div class="data-trust" data-aos="fade-up">
                 <div class="data-trust-img">
-                    <img src="./assets/images/back.png" alt="back-vector-imag" width="1370" height="784" />
+                    <img src="./assets/images/Back.png" alt="Decorative wave pattern in the website background" width="1370" height="784" >
                 </div>
               <div class="content">
                   <h2 class="h2">DATA YOU CAN TRUST</h2>
@@ -381,14 +378,14 @@ it happens!</p>
                     <div class="kf-left">
                         <div class="kf-item active" data-image="./assets/images/banner-video.png">
                             <button class="kf-header" type="button" aria-expanded="true">
-                                <h3 class="h3">Find &amp; Analyze Data</h3>
+                                <span class="h3">Find &amp; Analyze Data</span>
                             </button>
                             <div class="kf-body">
                                 <div class="kf-body-inner">
                                     <p >
                                         Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
                                     </p>
-                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <span class="kf-list-title">Key Features:</span>
                                     <ul class="kf-list">
                                         <li>Search &amp; Discovery</li>
                                         <li>Coverage</li>
@@ -408,14 +405,14 @@ it happens!</p>
 
                            <div class="kf-item" data-image="./assets/images/screen.png">
                             <button class="kf-header" type="button" aria-expanded="true">
-                                <h3 class="h3">Connect & Export</h3>
+                                <span class="h3">Connect & Export</span>
                             </button>
                             <div class="kf-body">
                                 <div class="kf-body-inner">
                                     <p >
                                         Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
                                     </p>
-                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <span class="kf-list-title">Key Features:</span>
                                     <ul class="kf-list">
                                         <li>Search &amp; Discovery</li>
                                         <li>Coverage</li>
@@ -435,14 +432,14 @@ it happens!</p>
 
                           <div class="kf-item" data-image="./assets/images/banner-video.png">
                             <button class="kf-header" type="button" aria-expanded="true">
-                                <h3 class="h3">Enterprise Platform</h3>
+                                <span class="h3">Enterprise Platform</span>
                             </button>
                             <div class="kf-body">
                                 <div class="kf-body-inner">
                                     <p >
                                         Quickly discover trusted oil &amp; gas data, visualize operations, and uncover insights from one connected platform.
                                     </p>
-                                    <h4 class="kf-list-title">Key Features:</h4>
+                                    <span class="kf-list-title">Key Features:</span>
                                     <ul class="kf-list">
                                         <li>Search &amp; Discovery</li>
                                         <li>Coverage</li>
@@ -462,7 +459,7 @@ it happens!</p>
                     </div>
                     <div class="kf-right">
                         <div class="kf-image-frame">
-                            <img id="kf-preview-img" src="./assets/images/screen.png" width="670" height="460" alt="Feature Preview" />
+                            <img id="kf-preview-img" src="./assets/images/screen.png" width="670" height="460" alt="Feature Preview" >
                         </div>
                         <div class="clip-images">
                             <span class="clip-img clip-tr"></span>
@@ -479,7 +476,7 @@ it happens!</p>
         <div class="container">
             <div class="workflow-power" data-aos="fade-up">
                 <div class="workflow-img">
-                    <img src="./assets/images/workflow-img.png" alt="workflow-img" width="1126" height="524" />
+                    <img src="./assets/images/workflow-img.png" alt="Connected oil and gas workflow illustration" width="1126" height="524">
                 </div>
                 <div class="workflow-area">
  <div class="content">
@@ -520,7 +517,7 @@ modern oil & gas teams</h2>
             </div>
         </div>
 </section>
-     <!-- Workflows Power Section --></li>
+     <!-- Workflows Power Section -->
     <!-- What Teams Are Achieving Section -->
     <section class="teams-achieving-wrap" >
         <div class="container">
@@ -538,7 +535,7 @@ modern oil & gas teams</h2>
                                 </div>
                                 <div class="teams-achieving-footer">
                                     <p>Reservoir Engineering Manager</p>
-                                     <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="slb-logo" width="50" height="30"/></div>
+                                     <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="SLB" width="50" height="30"></div>
                                 </div>
                                 <span class="clip-img team-clip"></span>
                             </div>
@@ -551,7 +548,7 @@ modern oil & gas teams</h2>
                                 </div>
                                 <div class="teams-achieving-footer">
                                     <p>VP of Operations</p>
-                                    <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="slb-logo" width="50" height="30"/></div>
+                                    <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="SLB" width="50" height="30"></div>
                                 </div>
                                  <span class="clip-img team-clip"></span>
                             </div>
@@ -564,7 +561,7 @@ modern oil & gas teams</h2>
                                 </div>
                                 <div class="teams-achieving-footer">
                                     <p>Reservoir Engineering Manager</p>
-                                       <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="slb-logo" width="50" height="30"/></div>
+                                       <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="SLB" width="50" height="30"></div>
                                 </div>
                                  <span class="clip-img team-clip"></span>
                             </div>
@@ -586,7 +583,7 @@ modern oil & gas teams</h2>
                     <li>
                         <a class="latest-card" href="#">
                             <div class="latest-img">
-                                <img src="./assets/images/latest-one.jpg" alt="latest-one" width="380" height="200" />
+                                <img src="./assets/images/latest-one.jpg" alt="Oilfield operations team reviewing well data" width="380" height="200" >
                                  <div class="clip-img clip-top">
                                 </div>
                                 <div class="clip-img clip-bottom">
@@ -605,7 +602,7 @@ modern oil & gas teams</h2>
                        <li>
                         <a class="latest-card" href="#">
                             <div class="latest-img">
-                                <img src="./assets/images/latest-two.png" alt="latest-two" width="380" height="200" />
+                                <img src="./assets/images/latest-two.png" alt="Digital well analytics and production chart" width="380" height="200" >
                                  <div class="clip-img clip-top">
                                 </div>
                                 <div class="clip-img clip-bottom">
@@ -625,7 +622,7 @@ Some forecasts are straightforward. Others contain assumptions that can material
                        <li>
                         <a class="latest-card" href="#">
                             <div class="latest-img">
-                                <img src="./assets/images/latest-one.jpg" alt="latest-one" width="380" height="200" />
+                                <img src="./assets/images/latest-one.jpg" alt="Oilfield operations team reviewing well data" width="380" height="200" >
                                  <div class="clip-img clip-top">
                                 </div>
                                 <div class="clip-img clip-bottom">
@@ -653,7 +650,7 @@ Building a Team</h3>
         <div class="container">
             <div class="what-expect">
                 <div class="expect-bg-img data-trust-img">
-                      <img src="./assets/images/back.png" alt="expect-bg-img" width="1370" height="784" />
+                      <img src="./assets/images/Back.png" alt="Decorative wave pattern in the website background" width="1370" height="784" >
                 </div>
                  
                 <div class="content">
@@ -665,12 +662,12 @@ Building a Team</h3>
                         <div class="expect-card">
                             <div class="expect-icon">
                                 <div class="icon">
-                                <img src="./assets/images/icon-one.png" alt="icon-one" width="23" height="18" />
+                                <img src="./assets/images/icon-one.png" alt="" width="23" height="18" >
                             </div>
                             <h3 class="h4">Clear <br>
 Pricing</h3>
                             </div>
-                            <p>Know what you’re<br>
+                            <p>Know what youâ€™re<br>
 paying
 upfront</p>
                         </div>
@@ -679,7 +676,7 @@ upfront</p>
                         <div class="expect-card">
                             <div class="expect-icon">
                                 <div class="icon">
-                                <img src="./assets/images/Union.png" alt="Union" width="23" height="18" />
+                                <img src="./assets/images/Union.png" alt="" width="23" height="18" >
                             </div>
                             <h3 class="h4">No surprise<br>
 annual increases</h3>
@@ -692,7 +689,7 @@ you continue with us</p>
                         <div class="expect-card">
                             <div class="expect-icon">
                                 <div class="icon">
-                                <img src="./assets/images/Group.png" alt="Group" width="23" height="18" />
+                                <img src="./assets/images/Group.png" alt="Expect Icon" width="23" height="18" >
                             </div>
                             <h3 class="h4">Flexible subscription
 options</h3>
@@ -705,7 +702,7 @@ every user type and size</p>
                         <div class="expect-card">
                             <div class="expect-icon">
                                 <div class="icon">
-                                <img src="./assets/images/Vector.png" alt="Vector" width="23" height="18" />
+                                <img src="./assets/images/Vector.png" alt="Expect Vector" width="23" height="18" >
                             </div>
                             <h3 class="h4">No purge<br>
 clauses</h3>
@@ -718,7 +715,7 @@ you need it.</p>
                         <div class="expect-card">
                             <div class="expect-icon">
                                 <div class="icon">
-                                <img src="./assets/images/Group.png" alt="Group" width="23" height="18" />
+                                <img src="./assets/images/Group.png" alt="Expect Icon Vector" width="23" height="18" >
                             </div>
                             <h3 class="h4">Flexible subscription
 options</h3>
@@ -731,12 +728,12 @@ every user type and size</p>
                         <div class="expect-card">
                             <div class="expect-icon">
                                 <div class="icon">
-                                <img src="./assets/images/icon-one.png" alt="icon-one" width="23" height="18" />
+                                <img src="./assets/images/icon-one.png" alt="Expect Icon" width="23" height="18" >
                             </div>
                             <h3 class="h4">Clear <br>
 Pricing</h3>
                             </div>
-                            <p>Know what you’re<br>
+                            <p>Know what youâ€™re<br>
 paying
 upfront</p>
                         </div>
@@ -753,7 +750,7 @@ upfront</p>
         <div class="container">
             <div class="put-better">
                 <div class="better-img">
-                    <img src="./assets/images/put-better-data.png" width="1226" height="524" alt="put-better-data-image"/>
+                    <img src="./assets/images/put-better-data.png" width="1226" height="524" alt="WellDatabase platform overview">
                 </div>
                  <div class="clip-images">
                         <span class="clip-img clip-tl"></span>
@@ -777,7 +774,7 @@ upfront</p>
 </svg></a>
                     </div>
                         <a class="logo" href="#">
- <img src="./assets/images/white-logo.png" alt="white-logo" width="206" height="32" />
+ <img src="./assets/images/white-logo.png" alt="WellDatabase" width="206" height="32" >
 </a>
                        
                 </div>
@@ -786,10 +783,6 @@ upfront</p>
 </section>
          <!-- Put Better Section -->
     </main>
-
     <?php include("include/footer.php"); ?>
-
-
 </body>
-
 </html>
