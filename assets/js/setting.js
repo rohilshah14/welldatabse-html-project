@@ -23,50 +23,46 @@ jQuery(document).ready(function ($) {
   function initLogosSlider() {
     if (!$logos.length || typeof $.fn.slick !== "function") return;
 
-    if ($(window).width() <= 1440) {
-      if (!$logos.hasClass("slick-initialized")) {
-        $logos.slick({
-          slidesToShow: 6,
-          slidesToScroll: 1,
-          infinite: true,
-          arrows: false,
-          dots: false,
-          autoplay: true,
-          autoplaySpeed: 0,
-          speed: 5000,
-          cssEase: "linear",
-          pauseOnHover: false,
-          pauseOnFocus: false,
-          responsive: [
-            {
-              breakpoint: 1200,
-              settings: {
-                slidesToShow: 5,
-              },
+    if (!$logos.hasClass("slick-initialized")) {
+      $logos.slick({
+        slidesToShow: 6,
+        slidesToScroll: 1,
+        infinite: true,
+        arrows: false,
+        dots: false,
+        autoplay: true,
+        autoplaySpeed: 0,
+        speed: 5000,
+        cssEase: "linear",
+        pauseOnHover: false,
+        pauseOnFocus: false,
+        responsive: [
+          {
+            breakpoint: 1200,
+            settings: {
+              slidesToShow: 5,
             },
-            {
-              breakpoint: 991,
-              settings: {
-                slidesToShow: 4,
-              },
+          },
+          {
+            breakpoint: 991,
+            settings: {
+              slidesToShow: 4,
             },
-            {
-              breakpoint: 767,
-              settings: {
-                slidesToShow: 3,
-              },
+          },
+          {
+            breakpoint: 767,
+            settings: {
+              slidesToShow: 3,
             },
-            {
-              breakpoint: 575,
-              settings: {
-                slidesToShow: 2,
-              },
+          },
+          {
+            breakpoint: 575,
+            settings: {
+              slidesToShow: 2,
             },
-          ],
-        });
-      }
-    } else if ($logos.hasClass("slick-initialized")) {
-      $logos.slick("unslick");
+          },
+        ],
+      });
     }
   }
 

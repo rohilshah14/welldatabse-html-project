@@ -147,7 +147,6 @@ same analysis every time the data changes.</p>
 <ul>
                     <li>
                         <div class="stake-card">
-                    
                             <h3 class="h3">You can waste weeks chasing the wrong answer.</h3>
                             <p>Your team can spend weeks
 investigating something that was
@@ -163,6 +162,8 @@ bad decisions.</h3>
                             <p>Garbage in, garbage out! The quality of the underlying
  data changes the quality of the
  decision.</p>
+ <div class="clip-img rip-img clip-top" bis_skin_checked="1">
+                                </div>
                         </div>
                     </li>
                         <li>
@@ -175,6 +176,8 @@ on
                             <p>Renewal costs can skyrocket overnight
 with no warning before
 it happens!</p>
+<div class="clip-img rip-img clip-top" bis_skin_checked="1">
+                                </div>
                         </div>
                     </li>
                 </ul>
@@ -187,10 +190,11 @@ it happens!</p>
     <!-- the-solution section -->
     <section class="the-solution-wrap" data-aos="fade-up">
         <div class="container">
-           <div class="content">
+          
+          <div class="the-solution">
+             <div class="content">
             <h2 class="h2">The Solution</h2>
            </div>
-          <div class="the-solution">
               <div class="solution-stage">
                 <div class="solution-bg-mockup solution-bg-left" aria-hidden="true">
                     <img src="./assets/images/screen-img.png" alt="screen-mockup" width="600" height="404"/>
@@ -274,7 +278,8 @@ it happens!</p>
       <!-- Who We Help Section -->
     <section class="who-we-help-section" data-aos="fade-up">
         <div class="container">
-            <div class="who-we-help-header">
+            <div class="who-we-help">
+<div class="who-we-help-header">
                 <h2 class="h2">WHO WE HELP</h2>
                 <a href="#" class="btn btn-arrow">Ask us how<svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#0654F2"/>
@@ -327,13 +332,18 @@ it happens!</p>
                     </div>
                 </div>
             </div>
+            </div>
+            
         </div>
 </section>
     <!-- Who We Help Section -->
      <!-- Data You Can Trust Section -->
-    <section class="data-trust-wrap" data-aos="fade-up">
+    <section class="data-trust-wrap" >
         <div class="container">
-            <div class="data-trust">
+            <div class="data-trust" data-aos="fade-up">
+                <div class="data-trust-img">
+                    <img src="./assets/images/back.png" alt="back-vector-imag" width="1370" height="784" />
+                </div>
               <div class="content">
                   <h2 class="h2">DATA YOU CAN TRUST</h2>
                 <p>Work from one consistent dataset across jurisdictions, normalized at scale and ready to analyze without preprocessing. Bring private operational data alongside public records, with source documents connected back to each well.</p>
@@ -357,79 +367,7 @@ it happens!</p>
         </div>
 </section>
     <!-- Data You Can Trust Section -->
-    <!-- Latest From Section -->
-    <section class="latest-from-wrap bg-img-wrap">
-        <div class="container">
-            <div class="latest-from" data-aos="fade-up">
-                <div class="content">
-                    <h2 class="h2">Latest From welldatabase</h2>
-                </div>
-                <ul>
-                    <li>
-                        <a class="latest-card" href="#">
-                            <div class="latest-img">
-                                <img src="./assets/images/latest-one.jpg" alt="latest-one" width="380" height="200" />
-                                 <div class="clip-img clip-top">
-                                </div>
-                                <div class="clip-img clip-bottom">
-                                </div>
-                            </div>
-                            <div class="latest-content">
-                                <div class="name">Podcast</div>
-                                <h3 class="h3">The Drill Down Series Episode 11 Season Finale</h3>
-                                <p>15 years ago, John & Joshua embarked on a journey from a small office to lead a database solution. With no sales experience and a simple weekend project, they began their way through challenges. This episode is leaning in on the real and raw story of WellDatabase Origin and shares the story of their first customer! Listen to Episode 4 now and discover the real story behind WellDatabase's success.</p>
-                                <div class="btn btn-fill">Watch Epoisode <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"></path>
-                        </svg></div>
-                            </div>
-                        </a>
-                    </li>
-                       <li>
-                        <a class="latest-card" href="#">
-                            <div class="latest-img">
-                                <img src="./assets/images/latest-two.png" alt="latest-two" width="380" height="200" />
-                                 <div class="clip-img clip-top">
-                                </div>
-                                <div class="clip-img clip-bottom">
-                                </div>
-                            </div>
-                            <div class="latest-content">
-                                <div class="name">Blog</div>
-                                <h3 class="h3">Introducing your new integration partner AlphaX</h3>
-                                <p>When you're evaluating a 300-well acquisition package, not every well deserves the same level of engineering attention.
-Some forecasts are straightforward. Others contain assumptions that can materially impact reserves, economics, and ultimately, what you're willing to bid. The challenge is knowing which wells deserve a closer look before the bid is locked.</p>
-                                <div class="btn btn-fill">Read More <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"></path>
-                        </svg></div>
-                            </div>
-                        </a>
-                    </li>
-                       <li>
-                        <a class="latest-card" href="#">
-                            <div class="latest-img">
-                                <img src="./assets/images/latest-one.jpg" alt="latest-one" width="380" height="200" />
-                                 <div class="clip-img clip-top">
-                                </div>
-                                <div class="clip-img clip-bottom">
-                                </div>
-                            </div>
-                            <div class="latest-content">
-                                <div class="name">Podcast</div>
-                                <h3 class="h3">The Drill Down Series Episode 10
-Building a Team</h3>
-                                <p>15 years ago, John & Joshua embarked on a journey from a small office to lead a database solution. With no sales experience and a simple weekend project, they began their way through challenges. This episode is leaning in on the real and raw story of WellDatabase Origin and shares the story of their first customer! Listen to Episode 4 now and discover the real story behind WellDatabase's success.</p>
-                                <div class="btn btn-fill">Watch Epoisode <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"></path>
-                        </svg></div>
-                            </div>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-</section>
-    <!-- Latest From Section -->
-    <!-- key featurs section -->
+         <!-- key featurs section -->
      <section class="key-feature-wrap bg-img-wrap">
         <div class="container">
             <div class="key-feature" data-aos="fade-up">
@@ -581,7 +519,80 @@ modern oil & gas teams</h2>
             </div>
         </div>
 </section>
-     <!-- Workflows Power Section -->
+     <!-- Workflows Power Section --></li>
+    <!-- Latest From Section -->
+    <section class="latest-from-wrap bg-img-wrap">
+        <div class="container">
+            <div class="latest-from" data-aos="fade-up">
+                <div class="content">
+                    <h2 class="h2">Latest From welldatabase</h2>
+                </div>
+                <ul>
+                    <li>
+                        <a class="latest-card" href="#">
+                            <div class="latest-img">
+                                <img src="./assets/images/latest-one.jpg" alt="latest-one" width="380" height="200" />
+                                 <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+                            </div>
+                            <div class="latest-content">
+                                <div class="name">Podcast</div>
+                                <h3 class="h3">The Drill Down Series Episode 11 Season Finale</h3>
+                                <p>15 years ago, John & Joshua embarked on a journey from a small office to lead a database solution. With no sales experience and a simple weekend project, they began their way through challenges. This episode is leaning in on the real and raw story of WellDatabase Origin and shares the story of their first customer! Listen to Episode 4 now and discover the real story behind WellDatabase's success.</p>
+                                <div class="btn btn-fill">Watch Epoisode <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"></path>
+                        </svg></div>
+                            </div>
+                        </a>
+                    </li>
+                       <li>
+                        <a class="latest-card" href="#">
+                            <div class="latest-img">
+                                <img src="./assets/images/latest-two.png" alt="latest-two" width="380" height="200" />
+                                 <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+                            </div>
+                            <div class="latest-content">
+                                <div class="name">Blog</div>
+                                <h3 class="h3">Introducing your new integration partner AlphaX</h3>
+                                <p>When you're evaluating a 300-well acquisition package, not every well deserves the same level of engineering attention.
+Some forecasts are straightforward. Others contain assumptions that can materially impact reserves, economics, and ultimately, what you're willing to bid. The challenge is knowing which wells deserve a closer look before the bid is locked.</p>
+                                <div class="btn btn-fill">Read More <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"></path>
+                        </svg></div>
+                            </div>
+                        </a>
+                    </li>
+                       <li>
+                        <a class="latest-card" href="#">
+                            <div class="latest-img">
+                                <img src="./assets/images/latest-one.jpg" alt="latest-one" width="380" height="200" />
+                                 <div class="clip-img clip-top">
+                                </div>
+                                <div class="clip-img clip-bottom">
+                                </div>
+                            </div>
+                            <div class="latest-content">
+                                <div class="name">Podcast</div>
+                                <h3 class="h3">The Drill Down Series Episode 10
+Building a Team</h3>
+                                <p>15 years ago, John & Joshua embarked on a journey from a small office to lead a database solution. With no sales experience and a simple weekend project, they began their way through challenges. This episode is leaning in on the real and raw story of WellDatabase Origin and shares the story of their first customer! Listen to Episode 4 now and discover the real story behind WellDatabase's success.</p>
+                                <div class="btn btn-fill">Watch Epoisode <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"></path>
+                        </svg></div>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+</section>
+    <!-- Latest From Section -->
+
           <!-- What Teams Are Achieving Section -->
     <section class="teams-achieving-wrap" data-aos="fade-up">
         <div class="container">
