@@ -2125,10 +2125,10 @@ body.no-scroll {
   padding: 22px;
   border-radius: 10px;
   backdrop-filter: blur(26.7px);
-  width: 20%;
 }
 .what-change {
   padding-top: 10px;
+  margin: 0 72px;
 }
 .what-change ul {
   display: grid;

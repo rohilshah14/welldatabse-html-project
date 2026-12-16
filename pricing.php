@@ -7,7 +7,7 @@
     <?php include("include/header.php"); ?>
     <main>
         <!-- Lite Plan Section -->
-        <div class="lite-plan-wrap">
+        <div class="lite-plan-wrap" data-aos="fade-up">
             <div class="container">
                 <div class="lite-plan">
                     <div class="lite-plan-content">
@@ -39,7 +39,7 @@
          <!-- Why Pricing Section -->
     <section class="why-pricing-wrap">
         <div class="container">
-            <div class="why-pricing">
+            <div class="why-pricing" data-aos="fade-up">
                 <div class="content">
                     <div class="quote">
                         Enterprise
@@ -49,7 +49,7 @@ is a conversation.</h2>
 <p>Our plans are published because nobody should have to book a call to find out what software costs. Enterprise is the one place we can't put a number on the page, and the reason is straightforward: at that size the shape of the thing changes.</p>
                 </div>
             </div>
-              <div class="what-change">
+              <div class="what-change" data-aos="fade-up">
                 <div class="content">
                     <h2 class="h2">What changes at enterprise scale?</h2>
                 </div>
@@ -85,7 +85,7 @@ usage</h3>
     </section>
     <!-- Why Pricing Section -->
         <!-- FAQ Section -->
-        <section class="faq-wrap">
+        <section class="faq-wrap" data-aos="fade-up">
             <div class="container">
                 <div class="faq">
                     <div class="faq-bg">
