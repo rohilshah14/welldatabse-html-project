@@ -538,7 +538,7 @@ modern oil & gas teams</h2>
                                 </div>
                                 <div class="teams-achieving-footer">
                                     <p>Reservoir Engineering Manager</p>
-                                     <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                     <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="slb-logo" width="50" height="30"/></div>
                                 </div>
                                 <span class="clip-img team-clip"></span>
                             </div>
@@ -551,7 +551,7 @@ modern oil & gas teams</h2>
                                 </div>
                                 <div class="teams-achieving-footer">
                                     <p>VP of Operations</p>
-                                    <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                    <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="slb-logo" width="50" height="30"/></div>
                                 </div>
                                  <span class="clip-img team-clip"></span>
                             </div>
@@ -564,7 +564,7 @@ modern oil & gas teams</h2>
                                 </div>
                                 <div class="teams-achieving-footer">
                                     <p>Reservoir Engineering Manager</p>
-                                       <div class="teams-achieving-company"><img src="./assets/images/slb.svg" alt="slb-logo" width="50" height="30"/></div>
+                                       <div class="teams-achieving-company"><img src="./assets/images/SLB-white.svg" alt="slb-logo" width="50" height="30"/></div>
                                 </div>
                                  <span class="clip-img team-clip"></span>
                             </div>
