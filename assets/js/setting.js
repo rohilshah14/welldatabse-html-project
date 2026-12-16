@@ -9,6 +9,17 @@ jQuery(document).ready(function ($) {
     $("body").toggleClass("no-scroll", isActive);
   });
 
+  $(document).on("click", function (e) {
+    if (
+      $(".header-right").hasClass("menu-open") &&
+      !$(e.target).closest(".header-right, .header-toggle").length
+    ) {
+      $(".header-toggle").removeClass("active").attr("aria-expanded", "false");
+      $(".header-right").removeClass("menu-open");
+      $("body").removeClass("no-scroll");
+    }
+  });
+
   $(".has-submenu > a").on("click", function (e) {
     if ($(window).width() <= 991) {
       e.preventDefault();
