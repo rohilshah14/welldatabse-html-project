@@ -112,6 +112,18 @@ jQuery(document).ready(function ($) {
     typeof $.fn.slick === "function" &&
     !$teamsSlider.hasClass("slick-initialized")
   ) {
+    $teamsSlider.on("init", function (event, slick) {
+      const $dots = $(this).find(".slick-dots");
+      $dots.css({
+        "--dot-count": slick.slideCount,
+        "--dot-index": slick.currentSlide || 0,
+      });
+    });
+
+    $teamsSlider.on("beforeChange", function (event, slick, currentSlide, nextSlide) {
+      $(this).find(".slick-dots").css("--dot-index", nextSlide);
+    });
+
     $teamsSlider.slick({
       slidesToShow: 1,
       slidesToScroll: 1,

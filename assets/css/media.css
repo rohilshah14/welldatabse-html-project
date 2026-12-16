@@ -516,6 +516,7 @@
   }
   .teams-achieving {
     flex-wrap: wrap;
+    gap: 30px;
   }
   .teams-achieving-left .h2 br,
   .teams-achieving-right:before {
