@@ -29,6 +29,9 @@
     padding: 0 15px;
     gap: 10px 30px;
   }
+  .lite-plan {
+    margin: 0;
+  }
 }
 @media (max-width: 1280px) {
   .faq-wrap .faq {
@@ -135,8 +138,27 @@
     flex: 0 0 165px;
     height: 100%;
   }
+  .lite-plan-wrap {
+    padding: 50px 0;
+  }
+  .lite-plan-left {
+    flex: 0 0 190px;
+  }
 }
 @media (max-width: 1024px) {
+  .lite-img {
+    bottom: -20px;
+  }
+  .lite-plan-wrap {
+    padding: 42px 0;
+  }
+  .lite-plan-content {
+    flex-direction: column;
+  }
+  .lite-plan-left {
+    flex: 0 0 100%;
+    padding: 24px 15px;
+  }
   .footer-top nav,
   .social-links {
     gap: 30px;
@@ -562,6 +584,17 @@
   }
   .put-better-wrap .put-better .content {
     padding: 50px 35px;
+  }
+  .lite-plan-inner {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .lite-plan-left {
+    padding: 20px 10px;
+    justify-content: center;
+  }
+  .lite-plan-wrap {
+    padding: 35px 0;
   }
 }
 @media (max-width: 475px) {
