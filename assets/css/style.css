@@ -9,6 +9,7 @@
   --primary-color: #0654f2;
   --secondary-color: #545757;
   --dark-blue-color: #0f1640;
+  --dark-color: #080b21;
   --border-color: #d0d0d0;
   --light-gray-color: #848484;
   --orange-color: #f25f29;
@@ -271,6 +272,7 @@ p {
   display: flex;
   gap: 10px;
   align-items: center;
+  justify-content: center;
 }
 .btn:hover {
   background-color: var(--orange-color);
@@ -534,6 +536,15 @@ svg {
 .logos-wrap {
   padding: 44px 0;
 }
+.logos .slick-track {
+  display: flex;
+  align-items: center;
+}
+.logos .logo-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 .logos-wrap .logos {
   padding: 0 33px;
   display: flex;
@@ -599,7 +610,7 @@ svg {
   left: 7px;
   bottom: 0;
   width: 86px;
-  height: 105px;
+  height: auto;
   z-index: 11;
 }
 .problem-card .clip-img,
@@ -612,6 +623,18 @@ svg {
   transform-origin: top left;
   top: -25px;
   left: 102%;
+}
+.stake-card .clip-img.clip-top {
+  width: 60px;
+  height: 280px;
+  transform: matrix(0, -1, -1, 0, 0, 0);
+  right: 105px;
+  bottom: 0;
+  top: 68px;
+  transition: var(--transition);
+}
+.the-stakes-wrap .stake-card:hover .clip-img.clip-top {
+  top: 55px;
 }
 .problem-card .clip-img.clip-bottom,
 .latest-card .clip-img.clip-bottom {
@@ -687,7 +710,7 @@ svg {
   bottom: 0;
   background-image: url(../images/stack-clip.png);
 }
-.the-stakes-list img {
+.obj-img {
   position: absolute;
   left: 150px;
   top: -124px;
@@ -731,7 +754,20 @@ footer a:hover {
   color: var(--orange-color);
 }
 .footer-wrap {
-  background-color: var(--dark-blue-color);
+  overflow: hidden;
+  background-color: var(--dark-color);
+}
+.footer-wrap .container {
+  position: relative;
+}
+.footer-content {
+  position: relative;
+  z-index: 1;
+}
+.footer-image {
+  position: absolute;
+  bottom: 0;
+  right: 0;
 }
 .footer-bottom {
   display: flex;
@@ -868,9 +904,14 @@ footer a:hover {
 }
 .what-expect {
   padding: 56px 0;
-  border-width: 0px, 1px, 1px, 1px;
+  border-width: 0px 1px 1px 1px;
   border-style: solid;
   border-color: rgba(43, 67, 115, 1);
+  position: relative;
+  z-index: 1;
+}
+.expect-bg-img.data-trust-img {
+  top: 0;
 }
 .expect-card p {
   font-size: 15px;
@@ -938,27 +979,27 @@ footer a:hover {
 .put-better-wrap .btn-grp {
   padding-top: 24px;
 }
-.put-better .clip-images {
+/* .put-better .clip-images {
   position: absolute;
-}
+} */
 .put-better .clip-images .clip-img.clip-tl {
   top: 0;
   left: 0;
 }
 .put-better .clip-images .clip-img.clip-bl {
-  bottom: -139px;
+  bottom: -146px;
   left: 139px;
   transform: rotate(-90deg);
 }
 .put-better .clip-images .clip-img.clip-tr {
-  top: -139px;
-  right: 139px;
+  top: -138px;
+  right: 136px;
   transform: rotate(90deg);
 }
 .put-better .clip-images .clip-img.clip-br {
-  bottom: 0;
+  bottom: 8px;
   right: 0;
-  transform: scaleX(-1);
+  transform: rotate(-180deg);
 }
 .kf-area {
   display: grid;
@@ -972,7 +1013,7 @@ footer a:hover {
 .kf-left {
   display: flex;
   flex-direction: column;
-  border-width: 1px 0px 1px 1px;
+  border-width: 1px;
   border-style: solid;
   border-color: var(--border-color);
 }
@@ -1010,18 +1051,28 @@ footer a:hover {
   font-weight: 600;
 }
 .kf-body {
-  display: none;
-  overflow: hidden;
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s ease;
 }
 .kf-item.active .kf-body {
-  display: block;
+  grid-template-rows: 1fr;
+  opacity: 1;
 }
 .kf-body-inner {
+  min-height: 0;
   overflow: hidden;
-  padding: 0 32px 32px 32px;
+  padding: 0 32px;
   display: flex;
   flex-direction: column;
   gap: 24px;
+  transition: padding-bottom 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.kf-item.active .kf-body-inner {
+  padding-bottom: 32px;
 }
 .kf-list-title {
   font-size: 16px;
@@ -1240,8 +1291,12 @@ footer a:hover {
   border-radius: 5px;
   color: var(--primary-color);
 }
-.who-we-help-section {
-  padding: 56px 0;
+
+.who-we-help {
+  padding: 56px 72px;
+  border-width: 0 1px 1px 1px;
+  border-style: solid;
+  border-color: rgba(43, 67, 115, 1);
 }
 .who-we-help-header {
   display: flex;
@@ -1295,16 +1350,31 @@ footer a:hover {
 .who-we-help-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
-.data-trust-wrap {
-  padding: 56px 0;
+.data-trust {
+  padding: 56px 15px;
+  overflow: hidden;
+  border-width: 0 1px 1px 1px;
+  border-style: solid;
+  border-color: rgba(43, 67, 115, 1);
+}
+.data-trust-img {
+  position: absolute;
+  top: 95px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.data-trust-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .data-trust-header .h2 {
   color: var(--white-color);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   margin: 0 0 16px;
 }
 .data-trust-header p {
@@ -1328,6 +1398,8 @@ footer a:hover {
       rgba(242, 95, 41, 0.62) 0%,
       rgba(33, 106, 253, 0.62) 100%
     );
+  backdrop-filter: blur(26.7px);
+
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 10px;
   padding: 22px;
@@ -1335,6 +1407,14 @@ footer a:hover {
   flex-direction: column;
   justify-content: flex-end;
   min-height: 160px;
+}
+.data-trust-wrap {
+  background: linear-gradient(
+    12.6deg,
+    rgba(242, 95, 41, 0.61) 0.84%,
+    rgba(6, 84, 242, 0) 28.72%
+  );
+  overflow: hidden;
 }
 .data-trust-wrap .content .h2 {
   color: var(--white-color);
@@ -1401,16 +1481,65 @@ footer a:hover {
   left: -132px;
   background-size: cover;
 }
-.teams-achieving-right ul .slick-list {
+.teams-achieving-right .teams-slider .slick-list {
   overflow: hidden;
 }
-.teams-achieving-right ul li {
+.teams-achieving-right .teams-slide {
   width: 400px;
   padding-right: 16px;
 }
-.teams-achieving-right ul.slick-dots li {
-  padding-right: 0;
-  border-radius: 10px;
+body.no-scroll {
+  overflow: hidden;
+}
+.teams-achieving-right .slick-dots {
+  position: relative;
+  display: flex;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 28px auto 0;
+  width: 100%;
+  max-width: 320px;
+  height: 6px;
+  background: var(--primary-color, #0654f2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.teams-achieving-right .slick-dots::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: calc(100% / var(--dot-count, 3));
+  background: var(--white-color, #ffffff);
+  border-radius: 999px;
+  transform: translateX(calc(var(--dot-index, 0) * 100%));
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+.teams-achieving-right .slick-dots li {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  width: auto;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  border-radius: 999px;
+}
+.teams-achieving-right .slick-dots li button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 0;
+  line-height: 0;
+  color: transparent;
+  cursor: pointer;
+  border-radius: 999px;
 }
 .teams-achieving-card::before {
   content: "";
@@ -1419,7 +1548,6 @@ footer a:hover {
   top: 0;
   width: 100%;
   height: 100%;
-
   background: linear-gradient(
     206.1deg,
     rgba(255, 255, 255, 0) 37.95%,
@@ -1462,7 +1590,7 @@ footer a:hover {
   margin-bottom: 8px;
   letter-spacing: 0;
 }
-.teams-achieving-right ul .slick-dots {
+.teams-achieving-right .team-slider .slick-dots {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1476,13 +1604,13 @@ footer a:hover {
   border-radius: 10px;
   background-color: var(--white-color);
 }
-.teams-achieving-right ul .slick-dots li {
+.teams-achieving-right .team-slider .slick-dots .team-slide {
   flex: 1;
   height: 4px;
   margin: 0;
   transition: flex 0.35s ease;
 }
-.teams-achieving-right ul .slick-dots li button {
+.teams-achieving-right .team-slider .slick-dots .team-slide button {
   width: 100%;
   height: 4px;
   padding: 0;
@@ -1495,13 +1623,17 @@ footer a:hover {
     background-color 0.35s ease,
     border-radius 0.35s ease;
 }
-.teams-achieving-right ul .slick-dots li:first-child button {
+.teams-achieving-right .team-slider .slick-dots .team-slide:first-child button {
   border-radius: 999px 0 0 999px;
 }
-.teams-achieving-right ul .slick-dots li:last-child button {
+.teams-achieving-right .team-slider .slick-dots .team-slide:last-child button {
   border-radius: 0 999px 999px 0;
 }
-.teams-achieving-right ul .slick-dots li.slick-active button {
+.teams-achieving-right
+  .team-slider
+  .slick-dots
+  .team-slide.slick-active
+  button {
   background: var(--white-color);
   border-radius: 999px;
 }
@@ -1511,9 +1643,6 @@ footer a:hover {
   transform: matrix(0, -1, -1, 0, 0, 0);
   right: 100px;
   bottom: -109px;
-}
-.the-solution-wrap {
-  padding: 56px 0 0;
 }
 .the-solution-wrap .content {
   padding-bottom: 24px;
@@ -1529,7 +1658,10 @@ footer a:hover {
   padding: 44px 0;
 }
 .the-solution {
-  padding: 0 72px;
+  padding: 56px 72px;
+  border-width: 0 1px 1px 1px;
+  border-style: solid;
+  border-color: rgba(43, 67, 115, 1);
 }
 .solution-divider {
   position: absolute;
@@ -1562,10 +1694,10 @@ footer a:hover {
   object-fit: cover;
 }
 .solution-bg-left {
-  left: -40px;
+  left: -10px;
 }
 .solution-bg-right {
-  right: -40px;
+  right: -10px;
 }
 .solution-cards {
   position: relative;
