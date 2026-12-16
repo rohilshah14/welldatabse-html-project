@@ -39,8 +39,7 @@ The Woodlands, TX 77380</a>
                 </div>
                 <p class="copyright">Copyright 2026  <a href="#">WellDatabase</a>. All rights reserved.</p>
             </div>
-        </div>
-      
+        </div> 
     </footer>
 </div>
 

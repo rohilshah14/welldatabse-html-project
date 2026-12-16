@@ -26,6 +26,7 @@ jQuery(document).ready(function ($) {
 
     if (!$logos.hasClass("slick-initialized")) {
       $logos.slick({
+        accessibility: false,
         slidesToShow: 6,
         slidesToScroll: 1,
         infinite: true,
