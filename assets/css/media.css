@@ -41,6 +41,9 @@
   .what-change {
     margin: 0;
   }
+  .pricing-grid {
+    margin: 0 15px;
+  }
 }
 @media (max-width: 1280px) {
   .what-change ul {
@@ -159,8 +162,15 @@
   .why-pricing-wrap {
     padding: 50px 0;
   }
+  .pricing-grid {
+    gap: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 @media (max-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .lite-img {
     bottom: -20px;
   }
@@ -456,6 +466,13 @@
   .h2 {
     font-size: 28px;
   }
+  .pricing-features {
+    padding: 0 20px;
+    margin: 20px 0;
+  }
+  .pricing-note-box {
+    padding: 12px;
+  }
 }
 @media (max-width: 767px) {
   .what-change br {
@@ -635,6 +652,13 @@
   }
   .lite-plan-wrap {
     padding: 35px 0;
+  }
+  .pricing-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .pricing-features {
+    padding: 0 16px;
+    margin: 16px 0;
   }
 }
 @media (max-width: 475px) {
