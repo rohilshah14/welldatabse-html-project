@@ -74,7 +74,7 @@
         <div class="container">
             <div class="the-problem" data-aos="fade-up">
                 <div class="content">
-                    <h2 class="h2">The Problem</h2>
+                    <h2 class="h3">The Problem</h2>
                     <p>Oil & gas teams shouldn't have to spend their day finding, cleaning, reconciling,
 and rebuilding data before they can actually use it.</p>
                 </div>
@@ -138,7 +138,7 @@ same analysis every time the data changes.</p>
         <div class="container">
             <div class="the-stakes" data-aos="fade-up">
                 <div class="content">
-                    <h2 class="h2">The Stakes</h2>
+                    <h2 class="h3">The Stakes</h2>
                 </div>
                 <div class="the-stakes-list">
                     <img src="./assets/images/Generative_Object.png" alt="Generative Object Stacke Icon" width="144" height="157" class="obj-img">
@@ -191,7 +191,7 @@ it happens!</p>
           
           <div class="the-solution">
              <div class="content">
-            <h2 class="h2">The Solution</h2>
+            <h2 class="h3">The Solution</h2>
            </div>
               <div class="solution-stage">
                 <div class="solution-bg-mockup solution-bg-left" aria-hidden="true">
@@ -278,7 +278,7 @@ it happens!</p>
         <div class="container">
             <div class="who-we-help">
 <div class="who-we-help-header">
-                <h2 class="h2">WHO WE HELP</h2>
+                <h2 class="h3">WHO WE HELP</h2>
                 <a href="#" class="btn btn-arrow">Ask us how<svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#0654F2"/>
                 </svg></a>
@@ -343,7 +343,7 @@ it happens!</p>
                     <img src="./assets/images/Back.png" alt="Decorative wave pattern in the website background" width="1370" height="784" >
                 </div>
               <div class="content">
-                  <h2 class="h2">DATA YOU CAN TRUST</h2>
+                  <h2 class="h3">DATA YOU CAN TRUST</h2>
                 <p>Work from one consistent dataset across jurisdictions, normalized at scale and ready to analyze without preprocessing. Bring private operational data alongside public records, with source documents connected back to each well.</p>
               </div>
                  <ul>
@@ -370,7 +370,7 @@ it happens!</p>
         <div class="container">
             <div class="key-feature" data-aos="fade-up">
                 <div class="content">
-                    <h2 class="h2">Key Feature</h2>
+                    <h2 class="h3">Key Feature</h2>
                     <p>Everything inside WellDatabase is built around three connected solutions that help oil & gas teams find data, connect workflows, and scale operations.</p>
                 </div>
 
@@ -480,7 +480,7 @@ it happens!</p>
                 </div>
                 <div class="workflow-area">
  <div class="content">
-                    <h2 class="h2">The workflows powering
+                    <h2 class="h3">The workflows powering
 modern oil & gas teams</h2>
 <p>Most platforms solve one step of the workflow. WellDatabase connects them all through one operational ecosystem built on trusted public and private data.</p>
                 </div>
@@ -523,7 +523,7 @@ modern oil & gas teams</h2>
         <div class="container">
             <div class="teams-achieving" data-aos="fade-up">
                 <div class="teams-achieving-left">
-                    <h2 class="h2">What teams <br>are achieving <br>with <br>welldatabase</h2>
+                    <h2 class="h3">What teams <br>are achieving <br>with <br>welldatabase</h2>
                 </div>
                 <div class="teams-achieving-right">
                     <div class="teams-slider">
@@ -577,7 +577,7 @@ modern oil & gas teams</h2>
         <div class="container">
             <div class="latest-from" data-aos="fade-up">
                 <div class="content">
-                    <h2 class="h2">Latest From welldatabase</h2>
+                    <h2 class="h3">Latest From welldatabase</h2>
                 </div>
                 <ul>
                     <li>
@@ -646,7 +646,6 @@ Building a Team</h3>
     <!-- Latest From Section -->
     <!-- What Expect Section -->
      <section class="what-expect-wrap" data-aos="fade-up">
-     
         <div class="container">
             <div class="what-expect">
                 <div class="expect-bg-img data-trust-img">
@@ -654,7 +653,7 @@ Building a Team</h3>
                 </div>
                  
                 <div class="content">
-                    <h2 class="h2">What you can expect from us.</h2>
+                    <h2 class="h3">What you can expect from us.</h2>
                 </div>
                 <div class="expect-list">
                 <ul>
@@ -759,7 +758,7 @@ upfront</p>
                         <span class="clip-img clip-br"></span>
                     </div>
                 <div class="content">
-                    <h2 class="h2">Put better data<br>
+                    <h2 class="h3">Put better data<br>
                         behind every decision.</h2>
                         <p>Trusted data, connected workflows, and analysis buil t for the way
                         oil & gas teams actually work.</p>
