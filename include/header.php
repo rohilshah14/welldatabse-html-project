@@ -36,7 +36,7 @@
                                 <a href="#">Media</a>
                             </li>
                             <li class="has-submenu">
-                                <a href="#">
+                                <a href="about.php">
                                     About Us
                                     <span class="menu-arrow" aria-hidden="true"></span>
                                 </a>
