@@ -218,10 +218,8 @@ jQuery(function ($) {
   });
 });
 
-if (typeof AOS !== "undefined") {
-  AOS.init({
-    duration: 800,
-    once: true,
-    offset: 50,
-  });
-}
+AOS.init({
+  duration: 800,
+  once: true,
+  offset: 50,
+});

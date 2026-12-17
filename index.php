@@ -646,7 +646,6 @@ Building a Team</h3>
     <!-- Latest From Section -->
     <!-- What Expect Section -->
      <section class="what-expect-wrap" data-aos="fade-up">
-     
         <div class="container">
             <div class="what-expect">
                 <div class="expect-bg-img data-trust-img">

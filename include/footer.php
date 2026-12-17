@@ -1,4 +1,4 @@
-﻿<div class="footer-wrap">
+<div class="footer-wrap">
     <footer>
         <div class="container">
             <div class="footer-image">

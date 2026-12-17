@@ -976,6 +976,12 @@ footer a:hover {
   max-width: 515px;
   padding: 56px 20px 26px 20px;
 }
+.put-better-wrap.put-pricing-better .put-better .content {
+  max-width: 680px;
+}
+.put-better-wrap.put-pricing-better .put-better .content p {
+  max-width: 515px;
+}
 .put-better-wrap .put-better .content h2 {
   color: var(--white-color);
 }
@@ -2240,9 +2246,9 @@ body.no-scroll {
 .pricing-card-frame:hover .pricing-card-icon svg path {
   fill: var(--orange-color);
 }
-.pricing-card-frame:hover .pricing-card-header {
+/* .pricing-card-frame:hover .pricing-card-header {
   background: linear-gradient(136.52deg, #f25f29 9.78%, #f7a282 56.19%);
-}
+} */
 .pricing-card-frame--enterprise {
   align-self: start;
 }
