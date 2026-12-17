@@ -44,6 +44,22 @@
   .pricing-grid {
     margin: 0 15px;
   }
+  .team-grid {
+    padding: 0;
+  }
+  .independent-area {
+    padding: 0 15px;
+  }
+  .our-story-slider {
+    padding: 0;
+  }
+  .our-story-card {
+    margin: 0 15px;
+  }
+  .our-story-copy {
+    gap: 10px;
+    padding-right: 0;
+  }
 }
 @media (max-width: 1280px) {
   .what-change ul {
@@ -166,8 +182,38 @@
     gap: 12px;
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+  .team-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .team-card-body {
+    padding: 15px;
+  }
+  .independent {
+    padding: 70px 0;
+  }
+  .independent-area {
+    gap: 20px;
+  }
+  .independent-content p.independent-lead {
+    font-size: 18px;
+  }
+  .our-story-area {
+    gap: 28px;
+  }
 }
 @media (max-width: 1024px) {
+  .story-pill {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 30px;
+  }
+  .our-story,
+  .who-we-are-wrap {
+    padding: 50px 0;
+  }
+  .meet-team-wrap {
+    padding: 50px 0;
+  }
   .pricing-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -200,6 +246,9 @@
   }
 }
 @media (max-width: 991px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .the-stakes-wrap {
     padding: 60px 0 80px;
   }
@@ -473,8 +522,67 @@
   .pricing-note-box {
     padding: 12px;
   }
+  .independent {
+    padding: 64px 0;
+  }
+  .independent-content,
+  .independent-media {
+    width: 100%;
+  }
+  .independent-area {
+    flex-direction: column;
+  }
+  .our-story-area {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .our-story-media,
+  .our-story-copy {
+    width: 100%;
+  }
+  .our-story-timeline {
+    margin-bottom: 30px;
+  }
+  .story-step {
+    width: 120px;
+  }
+  .our-story-timeline::before {
+    display: none;
+  }
+  .our-story-year {
+    font-size: 34px;
+  }
+  .who-logo-pill {
+    padding: 14px 20px;
+  }
+  .who-we-are-top {
+    margin: 0 auto 30px;
+  }
+  .who-card {
+    padding: 18px;
+  }
 }
 @media (max-width: 767px) {
+  .our-story-year {
+    font-size: 30px;
+  }
+  .our-story,
+  .who-we-are-wrap {
+    padding: 44px 0;
+  }
+  .content .h3,
+  h2.h3 {
+    font-size: 18px;
+  }
+  .independent-content br {
+    display: none;
+  }
+  .independent {
+    padding: 50px 0;
+  }
+  .meet-team-wrap {
+    padding: 44px 0;
+  }
   .what-change br {
     display: none;
   }
@@ -659,6 +767,23 @@
   .pricing-features {
     padding: 0 16px;
     margin: 16px 0;
+  }
+  .team-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .our-story-subtitle {
+    font-size: 18px;
+  }
+  .who-we-are-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .who-we-are-grid::before {
+    rotate: 90deg;
+    top: 0;
+  }
+  .who-we-are-top {
+    max-width: 100%;
+    margin: 0 auto 24px;
   }
 }
 @media (max-width: 475px) {
