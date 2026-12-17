@@ -50,6 +50,16 @@
   .independent-area {
     padding: 0 15px;
   }
+  .our-story-slider {
+    padding: 0;
+  }
+  .our-story-card {
+    margin: 0 15px;
+  }
+  .our-story-copy {
+    gap: 10px;
+    padding-right: 0;
+  }
 }
 @media (max-width: 1280px) {
   .what-change ul {
@@ -186,6 +196,9 @@
   }
   .independent-content p.independent-lead {
     font-size: 18px;
+  }
+  .our-story-area {
+    gap: 28px;
   }
 }
 @media (max-width: 1024px) {
@@ -513,8 +526,25 @@
   .independent-area {
     flex-direction: column;
   }
+  .our-story-area {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .our-story-media,
+  .our-story-copy {
+    width: 100%;
+  }
+  .our-story-timeline {
+    margin-bottom: 30px;
+  }
+  .our-story-year {
+    font-size: 34px;
+  }
 }
 @media (max-width: 767px) {
+  .our-story-year {
+    font-size: 30px;
+  }
   .our-story {
     padding: 44px 0;
   }

@@ -27,10 +27,151 @@
         <section class="our-story-wrap">
             <div class="container">
                 <div class="our-story" data-aos="fade-up">
+                    <div class="our-story-img">
+                        <img src="./assets/images/section-bg.svg" alt="" width="1320" height="784">
+                    </div>
                     <div class="content">
                         <h2 class="h3">Our Story</h2>
                     </div>
+                       <div class="our-story-slider" data-aos="fade-up">
+                    <div class="our-story-timeline" role="tablist" aria-label="Our Story Timeline">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2009" role="tab" aria-selected="false">
+                            <span class="story-pill">2009</span>
+                            <span class="story-dot"></span>
+                        </button>
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2009-2010" role="tab" aria-selected="false">
+                            <span class="story-pill">2009 - 2010</span>
+                            <span class="story-dot"></span>
+                        </button>
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2011" role="tab" aria-selected="false">
+                            <span class="story-pill">2011</span>
+                            <span class="story-dot"></span>
+                        </button>
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2012" role="tab" aria-selected="false">
+                            <span class="story-pill">2012</span>
+                            <span class="story-dot"></span>
+                        </button>
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2015" role="tab" aria-selected="false">
+                            <span class="story-pill">2015</span>
+                            <span class="story-dot"></span>
+                        </button>
+                        <button type="button" class="story-step active" data-bs-toggle="tab" data-bs-target="#story-2017-2018" role="tab" aria-selected="true">
+                            <span class="story-pill">2017 - 2018</span>
+                            <span class="story-dot"></span>
+                        </button>
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2020" role="tab" aria-selected="false">
+                            <span class="story-pill">2020</span>
+                            <span class="story-dot"></span>
+                        </button>
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2022" role="tab" aria-selected="false">
+                            <span class="story-pill">2022</span>
+                            <span class="story-dot"></span>
+                        </button>
+                    </div>
+
+                    <div class="our-story-card">
+                        <div class="tab-content">
+                            <div class="tab-pane fade" id="story-2009" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2009 milestone">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2009</div>
+                                        <h3 class="our-story-subtitle">The Beginning</h3>
+                                        <p>Started with a simple idea: public oil and gas data should be fast, clean, and accessible without enterprise bloat.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="story-2009-2010" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2009 - 2010 milestone">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2009 - 2010</div>
+                                        <h3 class="our-story-subtitle">First Data Pipelines</h3>
+                                        <p>Built early ingestion pipelines to normalize messy state regulatory filings into a unified, searchable dataset.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="story-2011" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2011 milestone">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2011</div>
+                                        <h3 class="our-story-subtitle">Early Platform Launch</h3>
+                                        <p>Launched the first web-based interface for engineers and analysts to query wells and production history in seconds.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="story-2012" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2012 milestone">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2012</div>
+                                        <h3 class="our-story-subtitle">Expanding Coverage</h3>
+                                        <p>Expanded coverage across major U.S. basins and introduced interactive mapping and export workflows.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="story-2015" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2015 milestone">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2015</div>
+                                        <h3 class="our-story-subtitle">Built for Speed</h3>
+                                        <p>Re-architected the core database engine to handle millions of well records and decline curve analytics in real time.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade show active" id="story-2017-2018" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2017 - 2018 The Warehouse">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2017 - 2018</div>
+                                        <h3 class="our-story-subtitle">The Warehouse</h3>
+                                        <p>Part office, part warehouse, three thousand square feet, about a tenth of what the shiny buildings wanted. We racked and cabled an entire data centre on the warehouse floor before moving it — twice, once with no downtime at all. At the time we were doing seven hundred thousand a year, which does not buy you four thirty-thousand-dollar servers. It does buy you the parts to build them for five.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="story-2020" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2020 milestone">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2020</div>
+                                        <h3 class="our-story-subtitle">Cloud &amp; API Scale</h3>
+                                        <p>Scaled API access, Excel add-ins, and automated data rooms for teams working remotely across the industry.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="story-2022" role="tabpanel">
+                                <div class="our-story-area">
+                                    <div class="our-story-media">
+                                        <img src="./assets/images/bitmap.png" alt="2022 milestone">
+                                    </div>
+                                    <div class="our-story-copy">
+                                        <div class="our-story-year">2022</div>
+                                        <h3 class="our-story-subtitle">Next-Gen Analytics</h3>
+                                        <p>Introduced advanced economics, inventory analysis, and modern self-serve plans built for teams of every size.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+                </div>
+             
         <div class="independent-wrap" data-aos="fade-up">
              <div class="independent">
  <div class="independent-area">
@@ -254,5 +395,23 @@ WITH US?</h2>
          <!-- Put Better Section -->
     </main>
     <?php include("include/footer.php"); ?>
+    <script>
+        (function () {
+            var steps = Array.prototype.slice.call(document.querySelectorAll('.our-story-timeline .story-step'));
+            if (!steps.length) return;
+
+            function go(delta) {
+                var idx = steps.findIndex(function (el) { return el.classList.contains('active'); });
+                if (idx === -1) idx = 0;
+                var nextIdx = (idx + delta + steps.length) % steps.length;
+                steps[nextIdx].click();
+            }
+
+            var prevBtn = document.querySelector('.story-prev-btn');
+            var nextBtn = document.querySelector('.story-next-btn');
+            if (prevBtn) prevBtn.addEventListener('click', function () { go(-1); });
+            if (nextBtn) nextBtn.addEventListener('click', function () { go(1); });
+        })();
+    </script>
 </body>
 </html>
