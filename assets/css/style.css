@@ -2773,7 +2773,7 @@ body.no-scroll {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 11px;
+  bottom: 20px;
   height: 1px;
   background: rgba(255, 255, 255, 0.22);
   z-index: 0;
@@ -2915,5 +2915,135 @@ body.no-scroll {
   border-radius: 999px;
 }
 .our-story-timeline::-webkit-scrollbar-thumb:hover {
-  background: #ff7340;
+  background: var(--orange-color);
+}
+.who-we-are-wrap {
+  padding: 56px 0;
+}
+.who-we-are-top {
+  max-width: 845px;
+  margin: 0 auto 36px;
+}
+.who-pill-frame {
+  padding: 10px;
+  background: rgba(162, 184, 206, 0.4);
+  border-radius: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.who-logo-pill {
+  padding: 16px 26px;
+  background: var(--white-color);
+  border: 1px solid #d9e2f2;
+  border-radius: 14px;
+  box-shadow: 0px 4px 6.5px 0px rgba(0, 0, 0, 0.14);
+}
+.who-line-sm {
+  width: 1px;
+  height: 28px;
+  background: #cbd5e1;
+  margin: 0 auto 12px;
+}
+.who-we-are-top .content {
+  padding: 0;
+  max-width: 100%;
+}
+.who-we-are-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.who-we-are-grid::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -20px;
+  bottom: 0;
+  width: 1px;
+  background: #abbada;
+  transform: translateX(-50%);
+}
+.who-card {
+  position: relative;
+  border-radius: 10px;
+  padding: 22px;
+  text-align: center;
+  color: var(--white-color);
+  background: linear-gradient(0deg, #f25f29 -34.37%, #0654f2 100%);
+  backdrop-filter: blur(26.7px);
+  overflow: hidden;
+}
+.who-card-rip {
+  position: absolute;
+  top: -2px;
+  width: 90px;
+  height: auto;
+  pointer-events: none;
+  opacity: 0.9;
+}
+.who-card-rip--left {
+  left: 0;
+}
+.who-card-rip--right {
+  right: 0;
+  transform: scaleX(-1);
+}
+.who-card-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--white-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  box-shadow: 0px 4px 6.5px 0px rgba(0, 0, 0, 0.14);
+  position: relative;
+  z-index: 1;
+}
+.who-card h3 {
+  color: var(--white-color);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 2%;
+  margin: 0 0 12px;
+  position: relative;
+  z-index: 1;
+}
+.who-card p + p {
+  padding: 0;
+}
+.who-card p {
+  color: var(--white-color);
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: 2%;
+  margin: 0 0 14px;
+  position: relative;
+  z-index: 1;
+}
+.who-card.who-card-mission .clip-img {
+  top: -105px;
+  width: 63px;
+  height: 272px;
+  left: 100px;
+  z-index: -1;
+  transform: matrix(0, 1, 1, 0, 0, 0);
+}
+.who-card.who-card-vision .clip-img {
+  right: 0;
+  rotate: 90deg;
+  top: 0;
+  width: 250px;
+  height: 250px;
+  z-index: -1;
+}
+.who-card p:last-child {
+  margin-bottom: 0;
 }

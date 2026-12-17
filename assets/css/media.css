@@ -207,7 +207,8 @@
     font-size: 14px;
     border-radius: 30px;
   }
-  .our-story {
+  .our-story,
+  .who-we-are-wrap {
     padding: 50px 0;
   }
   .meet-team-wrap {
@@ -551,12 +552,22 @@
   .our-story-year {
     font-size: 34px;
   }
+  .who-logo-pill {
+    padding: 14px 20px;
+  }
+  .who-we-are-top {
+    margin: 0 auto 30px;
+  }
+  .who-card {
+    padding: 18px;
+  }
 }
 @media (max-width: 767px) {
   .our-story-year {
     font-size: 30px;
   }
-  .our-story {
+  .our-story,
+  .who-we-are-wrap {
     padding: 44px 0;
   }
   .content .h3,
@@ -762,6 +773,17 @@
   }
   .our-story-subtitle {
     font-size: 18px;
+  }
+  .who-we-are-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .who-we-are-grid::before {
+    rotate: 90deg;
+    top: 0;
+  }
+  .who-we-are-top {
+    max-width: 100%;
+    margin: 0 auto 24px;
   }
 }
 @media (max-width: 475px) {

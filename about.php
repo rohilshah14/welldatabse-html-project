@@ -24,6 +24,46 @@
 </section>
     <!-- banner Section -->
        <!-- Story Independent Section -->
+        <!-- Who We Are Section -->
+        <section class="who-we-are-wrap bg-img-wrap" data-aos="fade-up">
+            <div class="container">
+                <div class="who-we-are-top text-center">
+                    <div class="who-pill-frame">
+  <div class="who-logo-pill">
+                        <img src="./assets/images/blue-logo.png" alt="" width="227" height="36">
+                    </div>
+                    </div>
+                  
+                    <div class="who-line-sm" aria-hidden="true"></div>
+                  <div class="content">
+                      <h2 class="h3">WHO WE ARE</h2>
+                    <p>Our platform brings together trusted public datasets, advanced analytics tools, and economic modeling in one place, giving engineers, analysts, and decision makers the clarity they need to evaluate assets, understand performance, and move faster.</p>
+                  </div>
+                </div>
+
+                <div class="who-we-are-grid">
+                    <div class="who-card who-card-mission">
+                        <span class="clip-img"></span>
+                        <div class="who-card-icon" aria-hidden="true">
+                            <img src="./assets/images/mission.svg" alt="Mission Icon" width="18" height="18">
+                        </div>
+                        <h3>Mission</h3>
+                        <p>Our mission is to be the central hub for oil and gas data. Built on a foundation of public data, we transform scattered, inconsistent information into a clean, reliable platform where professionals can access, analyze, and work with data in one place.</p>
+                        <p>We exist to help the industry spend less time preparing data and more time generating insight, making decisions, and moving forward with confidence.</p>
+                    </div>
+                    <div class="who-card who-card-vision">
+                         <span class="clip-img"></span>
+                          <div class="who-card-icon" aria-hidden="true">
+                            <img src="./assets/images/mission.svg" alt="Mission Icon" width="18" height="18">
+                        </div>
+                        <h3>Vision</h3>
+                        <p>Our vision is to become the default platform that the oil and gas industry relies on to access, understand, and interact with data.</p>
+                        <p>We see a future where engineers, analysts, operators, investors, and service companies all work from a shared, trusted data foundation. A platform where data, tools, and insight come together in one ecosystem, making better decisions faster.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Who We Are Section -->
         <section class="our-story-wrap">
             <div class="container">
                 <div class="our-story" data-aos="fade-up">
@@ -35,35 +75,35 @@
                     </div>
                        <div class="our-story-slider" data-aos="fade-up">
                     <div class="our-story-timeline" role="tablist" aria-label="Our Story Timeline">
-                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2009" role="tab" aria-selected="false">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2009" role="tab" aria-controls="story-2009" aria-selected="false">
                             <span class="story-pill">2009</span>
                             <span class="story-dot"></span>
                         </button>
-                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2009-2010" role="tab" aria-selected="false">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2009-2010" role="tab" aria-controls="story-2009-2010" aria-selected="false">
                             <span class="story-pill">2009 - 2010</span>
                             <span class="story-dot"></span>
                         </button>
-                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2011" role="tab" aria-selected="false">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2011" role="tab" aria-controls="story-2011" aria-selected="false">
                             <span class="story-pill">2011</span>
                             <span class="story-dot"></span>
                         </button>
-                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2012" role="tab" aria-selected="false">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2012" role="tab" aria-controls="story-2012" aria-selected="false">
                             <span class="story-pill">2012</span>
                             <span class="story-dot"></span>
                         </button>
-                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2015" role="tab" aria-selected="false">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2015" role="tab" aria-controls="story-2015" aria-selected="false">
                             <span class="story-pill">2015</span>
                             <span class="story-dot"></span>
                         </button>
-                        <button type="button" class="story-step active" data-bs-toggle="tab" data-bs-target="#story-2017-2018" role="tab" aria-selected="true">
+                        <button type="button" class="story-step active" data-bs-toggle="tab" data-bs-target="#story-2017-2018" role="tab" aria-controls="story-2017-2018" aria-selected="true">
                             <span class="story-pill">2017 - 2018</span>
                             <span class="story-dot"></span>
                         </button>
-                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2020" role="tab" aria-selected="false">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2020" role="tab" aria-controls="story-2020" aria-selected="false">
                             <span class="story-pill">2020</span>
                             <span class="story-dot"></span>
                         </button>
-                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2022" role="tab" aria-selected="false">
+                        <button type="button" class="story-step" data-bs-toggle="tab" data-bs-target="#story-2022" role="tab" aria-controls="story-2022" aria-selected="false">
                             <span class="story-pill">2022</span>
                             <span class="story-dot"></span>
                         </button>
