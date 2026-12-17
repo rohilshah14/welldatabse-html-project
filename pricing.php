@@ -6,6 +6,21 @@
 <body>
     <?php include("include/header.php"); ?>
     <main>
+        <!-- Our Plan Section -->
+         <section class="our-plan-wrap">
+            <div class="container">
+                <div class="our-plan">
+                        <div class="content">
+                    <div class="quote">
+                        Our Plans
+                    </div>
+                    <h1 class="h2">Flexible plans built for every stage of the workflow</h2>
+<p>Whether you're exploring public oil & gas data, building operational workflows, or connecting advanced analytics and AI-assisted tools, WellDatabase offers scalable plans designed to fit the way your team works.</p>
+                </div>
+                </div>
+            </div>
+         </section>
+        <!-- Our Plan Section -->
         <!-- Lite Plan Section -->
         <div class="lite-plan-wrap" data-aos="fade-up">
             <div class="container">
@@ -51,7 +66,7 @@ is a conversation.</h2>
             </div>
               <div class="what-change" data-aos="fade-up">
                 <div class="content">
-                    <h2 class="h2">What changes at enterprise scale?</h2>
+                    <h2 class="h3">What changes at enterprise scale?</h2>
                 </div>
                 <ul>
                     <li>
@@ -92,7 +107,7 @@ usage</h3>
                         <img src="./assets/images/section-bg.svg" alt="" width="1370" height="784"> 
                     </div>
                      <div class="content">
-                    <h2 class="h2">Fequently Asked Questions</h2>
+                    <h2 class="h3">Fequently Asked Questions</h2>
                 </div>
                 <div class="faq-grid">
                     <div class="faq-col">

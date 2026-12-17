@@ -452,6 +452,10 @@
   .what-change ul li {
     padding: 15px;
   }
+  h2,
+  .h2 {
+    font-size: 28px;
+  }
 }
 @media (max-width: 767px) {
   .what-change br {
@@ -555,7 +559,7 @@
   }
   h2,
   .h2 {
-    font-size: 18px;
+    font-size: 25px;
   }
   .the-problem-wrap ul li .problem-card {
     gap: 10px;

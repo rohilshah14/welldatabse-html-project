@@ -226,7 +226,7 @@ h1 {
 }
 .h2,
 h2 {
-  font-size: 22px;
+  font-size: 32px;
   line-height: 1.05;
   font-family: var(--secondary-font-family);
   font-weight: 700;
@@ -242,6 +242,10 @@ h3 {
   font-weight: 700;
   color: var(--primary-color);
   letter-spacing: -1%;
+}
+.content .h3,
+h2.h3 {
+  font-family: var(--secondary-font-family);
 }
 .h4,
 h4 {
@@ -860,7 +864,7 @@ footer a:hover {
   height: 100%;
   object-fit: contain;
 }
-.what-expect-wrap .h2 {
+.what-expect-wrap .h3 {
   color: var(--white-color);
 }
 .what-expect-wrap .expect-list {
@@ -1174,6 +1178,7 @@ footer a:hover {
   gap: 44px;
   align-items: center;
 }
+
 .workflow-img {
   position: absolute;
   top: 0;
@@ -1205,7 +1210,7 @@ footer a:hover {
   justify-content: space-between;
   text-align: left;
 }
-.workflow-power .content .h2 {
+.workflow-power .content .h3 {
   color: var(--white-color);
   max-width: 300px;
   font-weight: 600;
@@ -1311,7 +1316,7 @@ footer a:hover {
   justify-content: space-between;
   margin-bottom: 44px;
 }
-.who-we-help-header .h2 {
+.who-we-help-header .h3 {
   color: var(--white-color);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -1378,15 +1383,8 @@ footer a:hover {
   height: 100%;
   object-fit: cover;
 }
-.data-trust-header .h2 {
+.data-trust .h3 {
   color: var(--white-color);
-  margin: 0 0 16px;
-}
-.data-trust-header p {
-  color: rgba(255, 255, 255, 0.78);
-  font-size: 14px;
-  line-height: 1.6;
-  margin: 0;
 }
 .data-trust ul {
   display: grid;
@@ -1462,7 +1460,7 @@ footer a:hover {
 .teams-achieving-left {
   flex: 0 0 33.5%;
 }
-.teams-achieving-left .h2 {
+.teams-achieving-left h2.h3 {
   color: var(--white-color);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -1652,7 +1650,7 @@ body.no-scroll {
 .the-solution-wrap .content {
   padding-bottom: 24px;
 }
-.the-solution-wrap .h2 {
+.the-solution-wrap .h3 {
   color: var(--white-color);
 }
 .solution-stage {
@@ -1877,7 +1875,7 @@ body.no-scroll {
 .faq .faq-bg img {
   width: 100%;
 }
-.faq-wrap .h2 {
+.faq-wrap .h3 {
   color: var(--white-color);
   padding: 0 15px;
 }
@@ -2089,7 +2087,16 @@ body.no-scroll {
 .why-pricing-wrap .content p {
   color: var(--white-color);
 }
-.why-pricing-wrap .content .quote {
+.our-plan .content p {
+  color: var(--white-color);
+}
+.our-plan .content {
+  max-width: 800px;
+}
+.our-plan .content h1 {
+  color: var(--white-color);
+}
+.content .quote {
   font-weight: 500;
   font-size: 13px;
   line-height: 130%;
@@ -2100,7 +2107,7 @@ body.no-scroll {
   background: rgba(205, 221, 254, 0.34);
   position: relative;
 }
-.why-pricing-wrap .content .quote::before {
+.content .quote::before {
   content: "";
   position: absolute;
   left: 10px;
