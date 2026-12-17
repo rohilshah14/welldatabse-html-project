@@ -23,6 +23,31 @@
         </div>
 </section>
     <!-- banner Section -->
+       <!-- Independent Section -->
+        <section class="independent-wrap" data-aos="fade-up">
+            <div class="container">
+                <div class="independent">
+ <div class="independent-area">
+                    <div class="independent-content">
+                        <h2 class="h3 independent-title">INDEPENDENT, AND STAYING THAT WAY.</h2>
+                        <p class="independent-lead">WellDatabase is privately owned. No outside investors,<br> no board, no plan to sell.</p>
+                        <p>In this industry that's worth saying out loud. The tools people built their working lives around have been bought, repriced, and in some cases retired out from under them, and the people using them had no say in any of it.</p>
+                        <p>We answer to the people who use the platform. Our prices are published, nobody gets locked into a multi-year term, and the person who picks up the phone knows the data.</p>
+                        <p>We intend to be doing this in ten years, at a price nobody has to justify.</p>
+                    </div>
+                    <div class="independent-media">
+                        <div class="independent-media-frame">
+                            <div class="independent-media-box">
+                                <img src="./assets/images/banner-video.png" alt="" width="516"height="348" >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+               
+            </div>
+        </section>
+        <!-- Independent Section -->
         <!-- Meet The Team Section -->
         <section class="meet-team-wrap bg-img-wrap" data-aos="fade-up">
             <div class="container">
@@ -185,6 +210,7 @@
             </div>
         </section>
         <!-- Meet The Team Section -->
+      
         <!-- Put Better Section -->
     <section class="put-better-wrap" data-aos="fade-up">
         <div class="container">

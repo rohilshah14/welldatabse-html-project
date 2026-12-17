@@ -47,6 +47,9 @@
   .team-grid {
     padding: 0;
   }
+  .independent-area {
+    padding: 0 15px;
+  }
 }
 @media (max-width: 1280px) {
   .what-change ul {
@@ -175,8 +178,20 @@
   .team-card-body {
     padding: 15px;
   }
+  .independent {
+    padding: 70px 0;
+  }
+  .independent-area {
+    gap: 20px;
+  }
+  .independent-content p.independent-lead {
+    font-size: 18px;
+  }
 }
 @media (max-width: 1024px) {
+  .meet-team-wrap {
+    padding: 50px 0;
+  }
   .pricing-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -485,8 +500,30 @@
   .pricing-note-box {
     padding: 12px;
   }
+  .independent {
+    padding: 64px 0;
+  }
+  .independent-content,
+  .independent-media {
+    width: 100%;
+  }
+  .independent-area {
+    flex-direction: column;
+  }
 }
 @media (max-width: 767px) {
+  .content .h3, h2.h3 {
+    font-size: 18px;
+  }
+  .independent-content br {
+    display: none;
+  }
+  .independent {
+    padding: 50px 0;
+  }
+  .meet-team-wrap {
+    padding: 44px 0;
+  }
   .what-change br {
     display: none;
   }
