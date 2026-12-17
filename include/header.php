@@ -1,4 +1,4 @@
-﻿<div class="header-wrap">
+<div class="header-wrap">
     <header>
         <div class="container container-lg">
             <div class="header-content">

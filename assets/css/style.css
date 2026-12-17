@@ -2896,3 +2896,24 @@ body.no-scroll {
   flex-direction: column;
   gap: 14px;
 }
+
+.our-story-timeline {
+  scrollbar-width: thin;
+  scrollbar-color: #f25f29 rgba(255, 255, 255, 0.12);
+  padding-bottom: 12px;
+}
+.our-story-timeline::-webkit-scrollbar {
+  display: block;
+  height: 6px;
+}
+.our-story-timeline::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+}
+.our-story-timeline::-webkit-scrollbar-thumb {
+  background: #f25f29;
+  border-radius: 999px;
+}
+.our-story-timeline::-webkit-scrollbar-thumb:hover {
+  background: #ff7340;
+}

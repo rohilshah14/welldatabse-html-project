@@ -202,6 +202,11 @@
   }
 }
 @media (max-width: 1024px) {
+  .story-pill {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 30px;
+  }
   .our-story {
     padding: 50px 0;
   }
@@ -537,6 +542,12 @@
   .our-story-timeline {
     margin-bottom: 30px;
   }
+  .story-step {
+    width: 120px;
+  }
+  .our-story-timeline::before {
+    display: none;
+  }
   .our-story-year {
     font-size: 34px;
   }
@@ -748,6 +759,9 @@
   }
   .team-grid {
     grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .our-story-subtitle {
+    font-size: 18px;
   }
 }
 @media (max-width: 475px) {
