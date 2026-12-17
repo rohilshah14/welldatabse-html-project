@@ -2730,3 +2730,24 @@ body.no-scroll {
 .independent-content {
   width: 56.3%;
 }
+.our-story-wrap {
+  background:
+    linear-gradient(
+      12.6deg,
+      rgba(242, 95, 41, 0.61) 0.84%,
+      rgba(6, 84, 242, 0) 28.72%
+    ),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));
+}
+.our-story .h3 {
+  color: var(--white-color);
+}
+.our-story {
+  padding: 56px 0;
+  border: 1px solid #2b4373;
+  background: linear-gradient(
+    12.6deg,
+    rgba(242, 95, 41, 0.61) 0.84%,
+    rgba(6, 84, 242, 0) 28.72%
+  );
+}

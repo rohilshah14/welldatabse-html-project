@@ -189,6 +189,9 @@
   }
 }
 @media (max-width: 1024px) {
+  .our-story {
+    padding: 50px 0;
+  }
   .meet-team-wrap {
     padding: 50px 0;
   }
@@ -512,7 +515,11 @@
   }
 }
 @media (max-width: 767px) {
-  .content .h3, h2.h3 {
+  .our-story {
+    padding: 44px 0;
+  }
+  .content .h3,
+  h2.h3 {
     font-size: 18px;
   }
   .independent-content br {
