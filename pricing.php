@@ -21,17 +21,25 @@
                                 <p>Whether you're exploring public oil & gas data, building operational workflows, or connecting advanced analytics and AI-assisted tools, WellDatabase offers scalable plans designed to fit the way your team works.</p>
                     </div>
                     <div class="pricing-toggle-wrap">
-                        <div class="pricing-toggle" role="tablist" aria-label="Billing frequency">
-                            <button type="button" class="pricing-toggle-btn active" data-billing="annual" role="tab" aria-selected="true">Annual</button>
-                            <button type="button" class="pricing-toggle-btn" data-billing="monthly" role="tab" aria-selected="false">Monthly</button>
-                        </div>
+                        <ul class="nav pricing-toggle" id="pricingTab" role="tablist" aria-label="Billing frequency">
+                            <li class="nav-item" role="presentation">
+                                <button type="button" class="pricing-toggle-btn active" id="annual-tab" data-bs-toggle="tab" data-bs-target="#annual-plans" role="tab" aria-controls="annual-plans" aria-selected="true">Annual</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button type="button" class="pricing-toggle-btn" id="monthly-tab" data-bs-toggle="tab" data-bs-target="#monthly-plans" role="tab" aria-controls="monthly-plans" aria-selected="false">Monthly</button>
+                            </li>
+                        </ul>
                     </div>
+                    <div class="tab-content" id="pricingTabContent">
+                        <div class="tab-pane fade show active" id="annual-plans" role="tabpanel" aria-labelledby="annual-tab">
                     <div class="pricing-grid">
                         <div class="pricing-card-frame">
                             <div class="pricing-card">
                                 <div class="pricing-card-header">
                                     <span class="pricing-card-icon" aria-hidden="true">
-                                    <img src="./assets/images/Essential.svg" alt="Essential Icon" width="16" height="16" >
+                                 <svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.0273816 3.28615C0.0183926 3.19099 0.0183926 3.09517 0.0273816 3C0.0273816 0.941538 4.17113 0 8.01368 0C11.8562 0 16 0.923077 16 3C16.0012 3.19024 15.9639 3.37872 15.8904 3.55385C15.6201 4.00856 15.2574 4.40005 14.8263 4.70239C14.3951 5.00474 13.9054 5.21105 13.3896 5.30769C11.6317 5.80441 9.81118 6.03766 7.98629 6C6.16141 6.03766 4.34094 5.80441 2.583 5.30769C2.07204 5.20743 1.5877 4.99943 1.16153 4.69725C0.735355 4.39506 0.376904 4.00547 0.109526 3.55385C0.0738672 3.46743 0.0463634 3.3778 0.0273816 3.28615ZM13.3987 6.72C11.6318 7.18362 9.81161 7.40713 7.98629 7.38462C6.16097 7.40713 4.34082 7.18362 2.57387 6.72C1.9424 6.54451 1.33064 6.30322 0.74843 6C0.494588 5.86031 0.250612 5.70301 0.0182544 5.52923V9C0.0182544 11.0585 4.162 12 8.00455 12C11.8471 12 15.9908 11.0769 15.9908 9V5.52923C15.7585 5.70301 15.5145 5.86031 15.2607 6C14.6668 6.30561 14.0427 6.54695 13.3987 6.72ZM0 11.5292V15C0 17.0585 4.14375 18 7.98629 18C11.8288 18 15.9726 17.0769 15.9726 15V11.5292C14.2202 12.8585 11.0348 13.3754 7.98629 13.3754C4.93781 13.3754 1.75242 12.8585 0 11.5292Z" fill="#0654F2"/>
+</svg>
                                     </span>
                                     <h2 class="h3">Essential</h2>
                                     <span class="clip-img"></span>
@@ -71,7 +79,9 @@
                             <div class="pricing-card">
                                 <div class="pricing-card-header">
                                     <span class="pricing-card-icon" aria-hidden="true">
-                                    <img src="./assets/images/Essential.svg" alt="Essential Icon" width="16" height="16" >
+                                 <svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.0273816 3.28615C0.0183926 3.19099 0.0183926 3.09517 0.0273816 3C0.0273816 0.941538 4.17113 0 8.01368 0C11.8562 0 16 0.923077 16 3C16.0012 3.19024 15.9639 3.37872 15.8904 3.55385C15.6201 4.00856 15.2574 4.40005 14.8263 4.70239C14.3951 5.00474 13.9054 5.21105 13.3896 5.30769C11.6317 5.80441 9.81118 6.03766 7.98629 6C6.16141 6.03766 4.34094 5.80441 2.583 5.30769C2.07204 5.20743 1.5877 4.99943 1.16153 4.69725C0.735355 4.39506 0.376904 4.00547 0.109526 3.55385C0.0738672 3.46743 0.0463634 3.3778 0.0273816 3.28615ZM13.3987 6.72C11.6318 7.18362 9.81161 7.40713 7.98629 7.38462C6.16097 7.40713 4.34082 7.18362 2.57387 6.72C1.9424 6.54451 1.33064 6.30322 0.74843 6C0.494588 5.86031 0.250612 5.70301 0.0182544 5.52923V9C0.0182544 11.0585 4.162 12 8.00455 12C11.8471 12 15.9908 11.0769 15.9908 9V5.52923C15.7585 5.70301 15.5145 5.86031 15.2607 6C14.6668 6.30561 14.0427 6.54695 13.3987 6.72ZM0 11.5292V15C0 17.0585 4.14375 18 7.98629 18C11.8288 18 15.9726 17.0769 15.9726 15V11.5292C14.2202 12.8585 11.0348 13.3754 7.98629 13.3754C4.93781 13.3754 1.75242 12.8585 0 11.5292Z" fill="#0654F2"/>
+</svg>
                                     </span>
                                     <h2 class="h3">Plus</h2>
                                 <span class="clip-img"></span>
@@ -111,7 +121,9 @@
                             <div class="pricing-card">
                                 <div class="pricing-card-header">
                                     <span class="pricing-card-icon" aria-hidden="true">
-                                <img src="./assets/images/Essential.svg" alt="Essential Icon" width="16" height="16" >
+                             <svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.0273816 3.28615C0.0183926 3.19099 0.0183926 3.09517 0.0273816 3C0.0273816 0.941538 4.17113 0 8.01368 0C11.8562 0 16 0.923077 16 3C16.0012 3.19024 15.9639 3.37872 15.8904 3.55385C15.6201 4.00856 15.2574 4.40005 14.8263 4.70239C14.3951 5.00474 13.9054 5.21105 13.3896 5.30769C11.6317 5.80441 9.81118 6.03766 7.98629 6C6.16141 6.03766 4.34094 5.80441 2.583 5.30769C2.07204 5.20743 1.5877 4.99943 1.16153 4.69725C0.735355 4.39506 0.376904 4.00547 0.109526 3.55385C0.0738672 3.46743 0.0463634 3.3778 0.0273816 3.28615ZM13.3987 6.72C11.6318 7.18362 9.81161 7.40713 7.98629 7.38462C6.16097 7.40713 4.34082 7.18362 2.57387 6.72C1.9424 6.54451 1.33064 6.30322 0.74843 6C0.494588 5.86031 0.250612 5.70301 0.0182544 5.52923V9C0.0182544 11.0585 4.162 12 8.00455 12C11.8471 12 15.9908 11.0769 15.9908 9V5.52923C15.7585 5.70301 15.5145 5.86031 15.2607 6C14.6668 6.30561 14.0427 6.54695 13.3987 6.72ZM0 11.5292V15C0 17.0585 4.14375 18 7.98629 18C11.8288 18 15.9726 17.0769 15.9726 15V11.5292C14.2202 12.8585 11.0348 13.3754 7.98629 13.3754C4.93781 13.3754 1.75242 12.8585 0 11.5292Z" fill="#0654F2"/>
+</svg>
                                     </span>
                                     <h2 class="h3">Pro</h2>
                                 <span class="clip-img"></span>
@@ -151,7 +163,9 @@
                             <div class="pricing-card">
                                 <div class="pricing-card-header">
                                     <span class="pricing-card-icon" aria-hidden="true">
-                                    <img src="./assets/images/Essential.svg" alt="Essential Icon" width="16" height="16" >
+                                 <svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.0273816 3.28615C0.0183926 3.19099 0.0183926 3.09517 0.0273816 3C0.0273816 0.941538 4.17113 0 8.01368 0C11.8562 0 16 0.923077 16 3C16.0012 3.19024 15.9639 3.37872 15.8904 3.55385C15.6201 4.00856 15.2574 4.40005 14.8263 4.70239C14.3951 5.00474 13.9054 5.21105 13.3896 5.30769C11.6317 5.80441 9.81118 6.03766 7.98629 6C6.16141 6.03766 4.34094 5.80441 2.583 5.30769C2.07204 5.20743 1.5877 4.99943 1.16153 4.69725C0.735355 4.39506 0.376904 4.00547 0.109526 3.55385C0.0738672 3.46743 0.0463634 3.3778 0.0273816 3.28615ZM13.3987 6.72C11.6318 7.18362 9.81161 7.40713 7.98629 7.38462C6.16097 7.40713 4.34082 7.18362 2.57387 6.72C1.9424 6.54451 1.33064 6.30322 0.74843 6C0.494588 5.86031 0.250612 5.70301 0.0182544 5.52923V9C0.0182544 11.0585 4.162 12 8.00455 12C11.8471 12 15.9908 11.0769 15.9908 9V5.52923C15.7585 5.70301 15.5145 5.86031 15.2607 6C14.6668 6.30561 14.0427 6.54695 13.3987 6.72ZM0 11.5292V15C0 17.0585 4.14375 18 7.98629 18C11.8288 18 15.9726 17.0769 15.9726 15V11.5292C14.2202 12.8585 11.0348 13.3754 7.98629 13.3754C4.93781 13.3754 1.75242 12.8585 0 11.5292Z" fill="#0654F2"/>
+</svg>
                                     </span>
                                     <h2 class="h3">Enterprise</h2>
                                 <span class="clip-img"></span>
@@ -176,6 +190,154 @@
                                 </div>
                                 </div>
                             </div>
+                        </div>
+                    </div>
+                        </div>
+                        <div class="tab-pane fade" id="monthly-plans" role="tabpanel" aria-labelledby="monthly-tab">
+                    <div class="pricing-grid">
+                        <div class="pricing-card-frame">
+                            <div class="pricing-card">
+                                <div class="pricing-card-header">
+                                    <span class="pricing-card-icon" aria-hidden="true">
+                                        <img src="./assets/images/Essential.svg" alt="Essential Icon" width="16" height="16">
+                                    </span>
+                                    <h2 class="h3">Essential</h2>
+                                    <span class="clip-img"></span>
+                                </div>
+                                <div class="pricing-card-body">
+                                    <div class="pricing-price-box">
+                                        <div class="pricing-price-row">
+                                            <span class="pricing-amount">$300</span>
+                                            <span class="pricing-period">User /<br>month</span>
+                                        </div>
+                                        <div class="pricing-billing-row">
+                                            <span class="pricing-billed-text">Billed monthly</span>
+                                        </div>
+                                        <div class="pricing-alt-text">Or $250/user/month, billed annually</div>
+                                        <a href="#" class="btn btn-fill pricing-cta">Get Started
+                                            <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"/>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <ul class="pricing-features">
+                                        <li>All Lite features</li>
+                                        <li>Production analytics</li>
+                                        <li>Decline curve analysis</li>
+                                        <li>Data exports</li>
+                                        <li>5 projects</li>
+                                        <li>Advanced map layers</li>
+                                    </ul>
+                                    <div class="pricing-note-box">
+                                        For one analyst who needs the whole dataset and the standard analytics.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pricing-card-frame">
+                            <div class="pricing-card">
+                                <div class="pricing-card-header">
+                                    <span class="pricing-card-icon" aria-hidden="true">
+                                        <img src="./assets/images/Essential.svg" alt="Plus Icon" width="16" height="16">
+                                    </span>
+                                    <h2 class="h3">Plus</h2>
+                                    <span class="clip-img"></span>
+                                </div>
+                                <div class="pricing-card-body">
+                                    <div class="pricing-price-box">
+                                        <div class="pricing-price-row">
+                                            <span class="pricing-amount">$600</span>
+                                            <span class="pricing-period">User /<br>month</span>
+                                        </div>
+                                        <div class="pricing-billing-row">
+                                            <span class="pricing-billed-text">Billed monthly</span>
+                                        </div>
+                                        <div class="pricing-alt-text">Or $500/user/month, billed annually</div>
+                                        <a href="#" class="btn btn-fill pricing-cta">Get Started
+                                            <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"/>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <ul class="pricing-features">
+                                        <li>All Essential features</li>
+                                        <li>Unlimited logs</li>
+                                        <li>Embed analytics</li>
+                                        <li>Advanced reports</li>
+                                        <li>100 projects</li>
+                                        <li>Excel add-in</li>
+                                    </ul>
+                                    <div class="pricing-note-box">
+                                        For someone who lives in this daily and needs unlimited exports and their own layers.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pricing-card-frame">
+                            <div class="pricing-card">
+                                <div class="pricing-card-header">
+                                    <span class="pricing-card-icon" aria-hidden="true">
+                                        <img src="./assets/images/Essential.svg" alt="Pro Icon" width="16" height="16">
+                                    </span>
+                                    <h2 class="h3">Pro</h2>
+                                    <span class="clip-img"></span>
+                                </div>
+                                <div class="pricing-card-body">
+                                    <div class="pricing-price-box">
+                                        <div class="pricing-price-row">
+                                            <span class="pricing-amount">$1,200</span>
+                                            <span class="pricing-period">User /<br>month</span>
+                                        </div>
+                                        <div class="pricing-billing-row">
+                                            <span class="pricing-billed-text">Billed monthly</span>
+                                        </div>
+                                        <div class="pricing-alt-text">Or $1,000/user/month, billed annually</div>
+                                        <a href="#" class="btn btn-fill pricing-cta">Get Started
+                                            <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"/>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <ul class="pricing-features">
+                                        <li>All Plus features</li>
+                                        <li>API data access</li>
+                                        <li>Well file explorer</li>
+                                        <li>Customized user data</li>
+                                        <li>Unlimited projects</li>
+                                        <li>Economics tool</li>
+                                    </ul>
+                                    <div class="pricing-note-box">
+                                        For a team lead running the analysis others depend on
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pricing-card-frame pricing-card-frame--enterprise">
+                            <div class="pricing-card">
+                                <div class="pricing-card-header">
+                                    <span class="pricing-card-icon" aria-hidden="true">
+                                        <img src="./assets/images/Essential.svg" alt="Enterprise Icon" width="16" height="16">
+                                    </span>
+                                    <h2 class="h3">Enterprise</h2>
+                                    <span class="clip-img"></span>
+                                </div>
+                                <div class="pricing-card-body">
+                                    <div class="pricing-enterprise-top">
+                                        <div class="pricing-enterprise-copy">
+                                            <h3>For an organization, not an account.</h3>
+                                            <p>Custom pricing based on your needs</p>
+                                        </div>
+                                        <img src="./assets/images/approving-wellie.png" alt="WellDatabase mascot" class="pricing-enterprise-mascot" width="64" height="72">
+                                    </div>
+                                    <a href="#" class="btn btn-fill pricing-cta">Contact Us
+                                        <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4.99999 4.47946C5.00046 4.56441 4.98471 4.64861 4.95362 4.72724C4.92253 4.80588 4.87673 4.8774 4.81883 4.93771L1.07076 8.81019C0.953128 8.93172 0.793588 9 0.627235 9C0.460882 9 0.301342 8.93172 0.183713 8.81019C0.0660836 8.68866 0 8.52382 0 8.35195C0 8.18007 0.0660836 8.01524 0.183713 7.8937L3.49451 4.47946L0.18996 1.06523C0.087621 0.941758 0.0341443 0.782938 0.040217 0.620502C0.0462896 0.458068 0.111464 0.303982 0.222716 0.189037C0.333968 0.0740929 0.483103 0.00675583 0.64032 0.000481606C0.797537 -0.00579262 0.951255 0.0494576 1.07076 0.155193L4.81883 4.02768C4.93424 4.14789 4.9993 4.31015 4.99999 4.47946Z" fill="#fff"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                         </div>
                     </div>
                     <div class="cta">
@@ -413,5 +575,6 @@ usage</h3>
         <!-- FAQ Section -->
     </main>
     <?php include("include/footer.php"); ?>
+  
 </body>
 </html>

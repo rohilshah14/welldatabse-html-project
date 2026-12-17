@@ -2237,9 +2237,12 @@ body.no-scroll {
 .pricing-card-frame:hover {
   background: rgba(255, 255, 255, 0.37);
 }
-/* .pricing-card-frame:hover .pricing-card-header {
+.pricing-card-frame:hover .pricing-card-icon svg path {
+  fill: var(--orange-color);
+}
+.pricing-card-frame:hover .pricing-card-header {
   background: linear-gradient(136.52deg, #f25f29 9.78%, #f7a282 56.19%);
-} */
+}
 .pricing-card-frame--enterprise {
   align-self: start;
 }
@@ -2274,6 +2277,7 @@ body.no-scroll {
     rgba(6, 84, 242, 0.86);
 }
 .pricing-card-header:before {
+  z-index: -1;
   content: "";
   position: absolute;
   top: 0px;
