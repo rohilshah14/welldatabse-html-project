@@ -44,6 +44,9 @@
   .pricing-grid {
     margin: 0 15px;
   }
+  .team-grid {
+    padding: 0;
+  }
 }
 @media (max-width: 1280px) {
   .what-change ul {
@@ -166,6 +169,12 @@
     gap: 12px;
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+  .team-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .team-card-body {
+    padding: 15px;
+  }
 }
 @media (max-width: 1024px) {
   .pricing-grid {
@@ -200,6 +209,9 @@
   }
 }
 @media (max-width: 991px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .the-stakes-wrap {
     padding: 60px 0 80px;
   }
@@ -659,6 +671,9 @@
   .pricing-features {
     padding: 0 16px;
     margin: 16px 0;
+  }
+  .team-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
   }
 }
 @media (max-width: 475px) {
