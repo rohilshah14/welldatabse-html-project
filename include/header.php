@@ -22,9 +22,8 @@
                                 </a>
 
                                 <ul class="sub-menu">
-                                    <li><a href="#">Web Development</a></li>
-                                    <li><a href="#">App Development</a></li>
-                                    <li><a href="#">Digital Marketing</a></li>
+                                    <li><a href="solution.php">Connect & Export</a></li>
+                                    <li><a href="#">Enterprise Platform</a></li>
                                 </ul>
                             </li>
 
@@ -42,8 +41,6 @@
                                 </a>
 
                                 <ul class="sub-menu">
-                                    <li><a href="#">Our Story</a></li>
-                                    <li><a href="#">Our Team</a></li>
                                     <li><a href="#">Careers</a></li>
                                 </ul>
                             </li>
