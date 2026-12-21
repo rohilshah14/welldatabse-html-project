@@ -137,6 +137,9 @@
   .latest-from-wrap ul li {
     width: 40%;
   }
+  .latest-from-wrap.sol-latest-form ul {
+    flex-wrap: wrap;
+  }
   .container.container-lg {
     padding: 0 20px;
   }
