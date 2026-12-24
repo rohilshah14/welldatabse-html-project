@@ -13,10 +13,20 @@
                 <div class="banner-img">
                     <img src="./assets/images/banner-inner-wrap.png" alt="Oil and gas well site landscape" width="1440" height="730" >
                 </div>
+                
                 <div class="banner-content">
-                    <h1 class="h1 text-center">Connect WellDatabase
+                    <div class="left">
+ <h1 class="h2">Connect WellDatabase
 to Your Existing Workflow</h1>
                     <p>Safely use private operational data alongside trusted public data, without pipelines, duplication, or lock-in.</p>
+                    </div>
+                    <div class="right">
+                        <img src="./assets/images/floating-elements.png" width="295" height="354" alt="floating element" >
+                        <div class="banner-inner-bg">
+                    <img src="./assets/images/banner-inner.png" alt="WellDatabase Banner Inside" width="680" height="500" >
+                </div>
+                    </div>
+                   
                 </div>
                 <div class="clip-img clip-left"></div>
                 <div class="clip-img clip-right"></div>
