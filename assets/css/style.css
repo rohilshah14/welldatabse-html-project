@@ -1,4 +1,4 @@
-﻿@charset "UTF-8";
+@charset "UTF-8";
 
 :root {
   --font-family: "Articulat CF", serif;
@@ -12,6 +12,26 @@
   --dark-color: #080b21;
   --border-color: #d0d0d0;
   --border-blue: #2b4373;
+  --light-blue-300: #abbada;
+  --slate-300: #cbd5e1;
+  --border-light-blue: #d9e2f2;
+  --green-accent: #54dc4a;
+  --bg-ice: #e6eff3;
+  --border-light-gray: #e6e6e6;
+  --gray-100: #f5f5f5;
+  --gray-200: #dfdfdf;
+  --gray-300: #e8e8e8;
+  --gray-500: #898989;
+  --gray-600: #6e6e6e;
+  --border-dashed: #d3d3d3;
+  --green-dark: #108f06;
+  --green-border: #89e06c;
+  --green-bg: #dff8dd;
+  --green-text: #1e7817;
+  --blue-light: #6b9cff;
+  --dark-navy-200: #141c2f;
+  --gradient-indigo: #3d52a0;
+  --gradient-terracotta: #b86b52;
   --light-gray-color: #848484;
   --orange-color: #f25f29;
   --orange-hover: #e85a24;
@@ -1692,8 +1712,8 @@ body.no-scroll {
   background: linear-gradient(
     180deg,
     var(--blue-accent) 0%,
-    #3d52a0 35%,
-    #b86b52 72%,
+    var(--gradient-indigo) 35%,
+    var(--gradient-terracotta) 72%,
     var(--orange-hover) 100%
   );
 }
@@ -1859,7 +1879,7 @@ body.no-scroll {
   transition: var(--transition);
   border-width: 1px 0px 1px 1px;
   border-style: solid;
-  border-color: #d0d0d0;
+  border-color: var(--border-color);
 }
 .faq-header {
   width: 100%;
@@ -1936,8 +1956,8 @@ body.no-scroll {
   padding-bottom: 22px;
 }
 .faq-answer {
-  background: #f5f5f5;
-  border: 1px solid #dfdfdf;
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
   border-radius: 8px;
   padding: 18px;
 }
@@ -2013,8 +2033,8 @@ body.no-scroll {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  background: #e6eff3;
-  border: 1px solid #e6e6e6;
+  background: var(--bg-ice);
+  border: 1px solid var(--border-light-gray);
   border-radius: 14px;
   padding: 16px 14px;
 }
@@ -2060,7 +2080,7 @@ body.no-scroll {
   gap: 24px;
   align-items: center;
   background: var(--liner-gradient);
-  border: 1px solid #2b4373;
+  border: 1px solid var(--border-blue);
 }
 .our-story-img img {
   width: 100%;
@@ -2093,7 +2113,7 @@ body.no-scroll {
   top: 0;
   bottom: 0;
   margin: auto;
-  background: var(--Accent-Green, #54dc4a);
+  background: var(--green-accent);
   width: 7px;
   height: 7px;
   border-radius: 100%;
@@ -2295,12 +2315,12 @@ body.no-scroll {
   bottom: 0;
 }
 .pricing-price-box {
-  background: #e6eff3;
+  background: var(--bg-ice);
   position: relative;
   overflow: hidden;
   border-radius: 16px;
   padding: 14px;
-  border: 1px solid #e6e6e6;
+  border: 1px solid var(--border-light-gray);
 }
 .pricing-price-row {
   display: flex;
@@ -2319,7 +2339,7 @@ body.no-scroll {
   line-height: 1.14;
   letter-spacing: 0;
   font-weight: 600;
-  color: #898989;
+  color: var(--gray-500);
 }
 .pricing-billing-row {
   display: flex;
@@ -2339,9 +2359,9 @@ body.no-scroll {
   font-size: 12px;
   font-weight: 700;
   line-height: 1.2;
-  color: #108f06;
+  color: var(--green-dark);
   background: var(--white-color);
-  border: 1px solid #89e06c;
+  border: 1px solid var(--green-border);
   border-radius: 7px;
   padding: 6px 8px 4px 8px;
 }
@@ -2349,7 +2369,7 @@ body.no-scroll {
   font-size: 12px;
   line-height: 1.2;
   font-weight: 500;
-  color: #6e6e6e;
+  color: var(--gray-600);
   font-style: italic;
   margin-bottom: 14px;
 }
@@ -2371,12 +2391,12 @@ body.no-scroll {
 .pricing-features li {
   position: relative;
   padding: 12px 0 12px 28px;
-  border-bottom: 1px dashed #d3d3d3;
+  border-bottom: 1px dashed var(--border-dashed);
   font-size: 15px;
   line-height: 1.3;
   letter-spacing: 1%;
   font-weight: 600;
-  color: #111e26;
+  color: var(--black-300);
 }
 .pricing-features li::before {
   content: "";
@@ -2388,21 +2408,21 @@ body.no-scroll {
   width: 16px;
   height: 16px;
   border-radius: 20px;
-  background: #6b9cff;
+  background: var(--blue-light);
   background-image: url("data:image/svg+xml,%3Csvg width='10' height='8' viewBox='0 0 10 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 4L3.5 6.5L9 1' stroke='%23ffffff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: center;
 }
 .pricing-note-box {
   margin-top: auto;
-  background: #dff8dd;
-  border: 1px solid #54dc4a;
+  background: var(--green-bg);
+  border: 1px solid var(--green-accent);
   border-radius: 16px;
   padding: 18px 14px;
   font-size: 13px;
   line-height: 1.3;
   font-weight: 600;
-  color: #1e7817;
+  color: var(--green-text);
 }
 .pricing-enterprise-top {
   display: flex;
@@ -2458,7 +2478,7 @@ body.no-scroll {
   margin-bottom: 40px;
 }
 .meet-team-head .h3 {
-  color: #0654f2;
+  color: var(--primary-color);
   font-weight: 700;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -2471,7 +2491,7 @@ body.no-scroll {
   gap: 16px;
 }
 .team-card {
-  background: #0654f2;
+  background: var(--primary-color);
   border-radius: 16px;
   padding: 10px;
   position: relative;
@@ -2560,9 +2580,9 @@ body.no-scroll {
   padding: 54px 24px 54px 24px;
   background: linear-gradient(
     21.66deg,
-    #f25f29 1.8%,
-    #0654f2 43.56%,
-    #f25f29 98.2%
+    var(--orange-color) 1.8%,
+    var(--primary-color) 43.56%,
+    var(--orange-color) 98.2%
   );
   justify-content: space-between;
 }
@@ -2655,7 +2675,7 @@ body.no-scroll {
 .independent-media-frame {
   padding: 8px;
   border-radius: 18px;
-  background: #e8e8e8;
+  background: var(--gray-300);
   min-height: 348px;
 }
 .independent-media-box {
@@ -2687,7 +2707,7 @@ body.no-scroll {
 }
 .our-story {
   padding: 56px 0;
-  border: 1px solid #2b4373;
+  border: 1px solid var(--border-blue);
   background: var(--liner-gradient);
 }
 .our-story-slider {
@@ -2701,7 +2721,7 @@ body.no-scroll {
   margin-bottom: 38px;
   overflow-x: auto;
   scrollbar-width: thin;
-  scrollbar-color: #f25f29 rgba(255, 255, 255, 0.12);
+  scrollbar-color: var(--orange-color) rgba(255, 255, 255, 0.12);
   padding-bottom: 12px;
 }
 .our-story-timeline::before {
@@ -2753,7 +2773,7 @@ body.no-scroll {
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: #141c2f;
+  background: var(--dark-navy-200);
   border: 0.4px solid var(--white-color);
   position: relative;
   transition:
@@ -2816,7 +2836,7 @@ body.no-scroll {
   font-size: 20px;
   font-weight: 600;
   line-height: 1.2;
-  color: #54dc4a;
+  color: var(--green-accent);
 }
 .our-story-copy p {
   font-size: 15px;
@@ -2841,7 +2861,7 @@ body.no-scroll {
   border-radius: 999px;
 }
 .our-story-timeline::-webkit-scrollbar-thumb {
-  background: #f25f29;
+  background: var(--orange-color);
   border-radius: 999px;
 }
 .our-story-timeline::-webkit-scrollbar-thumb:hover {
@@ -2865,14 +2885,14 @@ body.no-scroll {
 .who-logo-pill {
   padding: 16px 26px;
   background: var(--white-color);
-  border: 1px solid #d9e2f2;
+  border: 1px solid var(--border-light-blue);
   border-radius: 14px;
   box-shadow: 0px 4px 6.5px 0px rgba(0, 0, 0, 0.14);
 }
 .who-line-sm {
   width: 1px;
   height: 28px;
-  background: #cbd5e1;
+  background: var(--slate-300);
   margin: 0 auto 12px;
 }
 .who-we-are-top .content {
@@ -2894,7 +2914,7 @@ body.no-scroll {
   top: -20px;
   bottom: 0;
   width: 1px;
-  background: #abbada;
+  background: var(--light-blue-300);
   transform: translateX(-50%);
 }
 .who-card {
@@ -2903,7 +2923,7 @@ body.no-scroll {
   padding: 22px;
   text-align: center;
   color: var(--white-color);
-  background: linear-gradient(0deg, #f25f29 -34.37%, #0654f2 100%);
+  background: linear-gradient(0deg, var(--orange-color) -34.37%, var(--primary-color) 100%);
   backdrop-filter: blur(26.7px);
   overflow: hidden;
 }
@@ -3159,7 +3179,7 @@ body.no-scroll {
 .integration-divider {
   width: 1px;
   align-self: stretch;
-  background: linear-gradient(180deg, #0654f2 0%, #f25f29 50%, #0654f2 100%);
+  background: linear-gradient(180deg, var(--primary-color) 0%, var(--orange-color) 50%, var(--primary-color) 100%);
 }
 .enterprise-feature-wrap {
   padding: 110px 0;
@@ -3228,7 +3248,7 @@ body.no-scroll {
   position: relative;
   border-radius: 14px;
   padding: 16px;
-  background: linear-gradient(90deg, #f25f29 0%, #0654f2 100%);
+  background: linear-gradient(90deg, var(--orange-color) 0%, var(--primary-color) 100%);
   overflow: hidden;
 }
 .feature-media-frame .clip-img {
