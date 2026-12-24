@@ -11,6 +11,7 @@
   --dark-blue-color: #0f1640;
   --dark-color: #080b21;
   --border-color: #d0d0d0;
+  --border-blue: #2b4373;
   --light-gray-color: #848484;
   --orange-color: #f25f29;
   --orange-hover: #e85a24;
@@ -887,7 +888,7 @@ footer a:hover {
   padding: 56px 0;
   border-width: 0px 1px 1px 1px;
   border-style: solid;
-  border-color: #2b4373;
+  border-color: var(--border-blue);
   position: relative;
   z-index: 1;
 }
@@ -1220,7 +1221,7 @@ footer a:hover {
 .workflow-power ul li:first-child::after,
 .workflow-power ul li:before {
   content: "";
-  border: 1px dashed rgba(255, 255, 255, 1);
+  border: 1px dashed var(--white-color);
   top: 24px;
   height: 1px;
   position: absolute;
@@ -1272,7 +1273,7 @@ footer a:hover {
   padding: 56px 72px;
   border-width: 0 1px 1px 1px;
   border-style: solid;
-  border-color: #2b4373;
+  border-color: var(--border-blue);
 }
 .who-we-help-header {
   display: flex;
@@ -1334,7 +1335,7 @@ footer a:hover {
   overflow: hidden;
   border-width: 0 1px 1px 1px;
   border-style: solid;
-  border-color: #2b4373;
+  border-color: var(--border-blue);
 }
 .data-trust-img {
   position: absolute;
@@ -1621,7 +1622,7 @@ body.no-scroll {
   padding: 56px 72px;
   border-width: 0 1px 1px 1px;
   border-style: solid;
-  border-color: #2b4373;
+  border-color: var(--border-blue);
 }
 .solution-divider {
   position: absolute;
@@ -1818,7 +1819,7 @@ body.no-scroll {
   padding: 104px 0 56px;
   border-width: 0 1px 1px 1px;
   border-style: solid;
-  border-color: #2b4373;
+  border-color: var(--border-blue);
 }
 .faq-bg {
   position: absolute;
@@ -2614,7 +2615,7 @@ body.no-scroll {
   padding: 86px 0;
   border-width: 0px 1px 1px 1px;
   border-style: solid;
-  border-color: #2b4373;
+  border-color: var(--border-blue);
   overflow: hidden;
 }
 .independent-area {
