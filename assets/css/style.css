@@ -66,9 +66,6 @@ a {
   text-decoration: none;
   color: var(--secondary-color);
   display: inline-block;
-  -webkit-transition: var(--transition);
-  -moz-transition: var(--transition);
-  -o-transition: var(--transition);
   transition: var(--transition);
 }
 svg {
@@ -86,9 +83,7 @@ a:focus-visible {
   color: var(--border-color);
 }
 input[type="submit"] {
-  -webkit-appearance: none;
   appearance: none;
-  -webkit-border-radius: 0;
   border-radius: 0;
 }
 input,
@@ -210,7 +205,7 @@ p {
   letter-spacing: 1%;
   background-color: var(--white-color);
   color: var(--dark-blue-color);
-  font-weight: var(--font-family);
+  font-family: var(--font-family);
   font-weight: 500;
   transition: var(--transition);
   display: flex;
@@ -892,7 +887,7 @@ footer a:hover {
   padding: 56px 0;
   border-width: 0px 1px 1px 1px;
   border-style: solid;
-  border-color: rgba(43, 67, 115, 1);
+  border-color: #2b4373;
   position: relative;
   z-index: 1;
 }
@@ -1277,7 +1272,7 @@ footer a:hover {
   padding: 56px 72px;
   border-width: 0 1px 1px 1px;
   border-style: solid;
-  border-color: rgba(43, 67, 115, 1);
+  border-color: #2b4373;
 }
 .who-we-help-header {
   display: flex;
@@ -1339,7 +1334,7 @@ footer a:hover {
   overflow: hidden;
   border-width: 0 1px 1px 1px;
   border-style: solid;
-  border-color: rgba(43, 67, 115, 1);
+  border-color: #2b4373;
 }
 .data-trust-img {
   position: absolute;
@@ -1626,7 +1621,7 @@ body.no-scroll {
   padding: 56px 72px;
   border-width: 0 1px 1px 1px;
   border-style: solid;
-  border-color: rgba(43, 67, 115, 1);
+  border-color: #2b4373;
 }
 .solution-divider {
   position: absolute;

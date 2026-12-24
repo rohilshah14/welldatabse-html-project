@@ -649,14 +649,14 @@
   .enterprise-feature-wrap {
     padding: 70px 0;
   }
-      .enterprise-feature ul {
-        gap: 30px;
-    }
+  .enterprise-feature ul {
+    gap: 30px;
+  }
 }
 @media (max-width: 767px) {
-      .enterprise-feature ul {
-        gap: 20px;
-    }
+  .enterprise-feature ul {
+    gap: 20px;
+  }
   .enterprise-feature-wrap {
     padding: 50px 0;
   }
@@ -676,9 +676,6 @@
   .banner-wrap.banner-inner-wrap .banner .left {
     padding-left: 5px;
   }
-  .integration-partner-card {
-    min-height: auto;
-  }
   .integration-partners-grid {
     max-width: 100%;
     width: 100%;
@@ -690,7 +687,7 @@
     height: 1px;
   }
   .ways-connect-card p {
-    min-height: auto;
+    min-height: 0;
   }
   .our-story-year {
     font-size: 30px;
