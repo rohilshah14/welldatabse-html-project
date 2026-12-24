@@ -7,7 +7,7 @@
     <?php include("include/header.php"); ?>
     <main>
           <!-- Banner Inner Section -->
-        <section class="banner-wrap banner-inner-wrap" data-aos="fade-up">
+        <section class="banner-wrap banner-inner-wrap banner-grid" data-aos="fade-up">
         <div class="container">
             <div class="banner">
                 <div class="banner-img">
@@ -34,12 +34,11 @@
 </section>
      <!-- Banner Inner Section -->
      <!-- Enterprise Feature Cards Section -->
- 
-<section class="enterprise-feature-wrap" data-aos="fade-up">
+<section class="enterprise-feature-wrap">
     <div class="container">
         <div class="enterprise-feature">
             <ul>
-                <li>
+                <li data-aos="fade-up">
                     <div class="enterprise-area">
                         <div class="enterprise-feature-content">
                             <span class="feature-eyebrow">Platform Overview</span>
@@ -52,7 +51,7 @@
                         <div class="enterprise-feature-media">
                             <div class="feature-media-frame">
                                 <div class="media-bg">
-                                    <div class="feature-media-placeholder" aria-label="Documents and file access preview"></div>
+                                    <div class="feature-media-placeholder" role="img" aria-label="Documents and file access preview"></div>
                                 </div>
                                 <span class="clip-img clip-tr"></span>
                                 <span class="clip-img clip-bl"></span>
@@ -60,8 +59,7 @@
                         </div>
                     </div>
                 </li>
-
-                <li>
+                <li data-aos="fade-up">
                     <div class="enterprise-area">
                         <div class="enterprise-feature-content">
                             <span class="feature-eyebrow">Documents &amp; File Access</span>
@@ -74,7 +72,29 @@
                         <div class="enterprise-feature-media">
                             <div class="feature-media-frame">
                                 <div class="media-bg">
-                                    <div class="feature-media-placeholder" aria-label="Documents and file access preview"></div>
+                                    <div class="feature-media-placeholder" role="img" aria-label="Documents and file access preview"></div>
+                                </div>
+                                <span class="clip-img clip-tr"></span>
+                                <span class="clip-img clip-bl"></span>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                     <li data-aos="fade-up">
+                    <div class="enterprise-area">
+                        <div class="enterprise-feature-content">
+                            <span class="feature-eyebrow">Platform Overview</span>
+                            <h2 class="h3">Designed for<br> enterprise collaboration.</h2>
+                            <p>
+                                WellDatabase brings together trusted data, documents, workflows, and collaboration into one operational platform so every team works from the same trusted source of information.
+                            </p>
+                        </div>
+
+                        <div class="enterprise-feature-media">
+                            <div class="feature-media-frame">
+                                <div class="media-bg">
+                                    <div class="feature-media-placeholder" role="img" aria-label="Documents and file access preview"></div>
                                 </div>
                                 <span class="clip-img clip-tr"></span>
                                 <span class="clip-img clip-bl"></span>

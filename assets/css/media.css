@@ -66,6 +66,10 @@
   .way-connect {
     padding: 0;
   }
+  .enterprise-feature ul {
+    padding: 0;
+    gap: 60px;
+  }
 }
 @media (max-width: 1280px) {
   .banner-inner-bg {
@@ -225,6 +229,16 @@
   .banner-wrap.banner-inner-wrap .banner .banner-content {
     margin-left: 40px;
     gap: 3px;
+  }
+  .enterprise-area {
+    padding: 26px;
+    gap: 20px;
+  }
+  .enterprise-feature ul {
+    gap: 40px;
+  }
+  .enterprise-feature-wrap {
+    padding: 90px 0;
   }
 }
 @media (max-width: 1080px) {
@@ -621,8 +635,40 @@
   .banner-wrap.banner-inner-wrap .banner .banner-content {
     gap: 20px;
   }
+  .enterprise-area {
+    flex-direction: column;
+  }
+  .enterprise-feature-content,
+  .enterprise-feature-media {
+    width: 100%;
+    max-width: 100%;
+  }
+  .enterprise-feature ul li:nth-child(even) .enterprise-area {
+    flex-direction: column;
+  }
+  .enterprise-feature-wrap {
+    padding: 70px 0;
+  }
+      .enterprise-feature ul {
+        gap: 30px;
+    }
 }
 @media (max-width: 767px) {
+      .enterprise-feature ul {
+        gap: 20px;
+    }
+  .enterprise-feature-wrap {
+    padding: 50px 0;
+  }
+  .feature-media-frame {
+    padding: 8px;
+  }
+  .enterprise-area {
+    padding: 20px;
+  }
+  .enterprise-feature-content p {
+    padding: 0;
+  }
   .banner-wrap.banner-inner-wrap .banner .right {
     flex-wrap: wrap;
     justify-content: center;

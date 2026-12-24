@@ -436,6 +436,9 @@ svg {
 .banner-wrap.banner-inner-wrap .banner {
   padding: 84px 0 288px;
 }
+.banner-wrap.banner-inner-wrap .clip-img.clip-right {
+  z-index: -1;
+}
 .banner-wrap.banner-inner-wrap .banner .banner-content {
   margin-left: 72px;
   text-align: left;
@@ -3162,11 +3165,15 @@ body.no-scroll {
   align-self: stretch;
   background: linear-gradient(180deg, #0654f2 0%, #f25f29 50%, #0654f2 100%);
 }
-
 .enterprise-feature-wrap {
-  padding: 60px 0;
+  padding: 110px 0;
 }
-
+.banner-wrap.banner-inner-wrap.banner-grid:after {
+  display: none;
+}
+.banner-grid .banner-img {
+  border-radius: 18px;
+}
 .enterprise-feature ul {
   display: flex;
   flex-direction: column;
@@ -3226,25 +3233,27 @@ body.no-scroll {
   border-radius: 14px;
   padding: 16px;
   background: linear-gradient(90deg, #f25f29 0%, #0654f2 100%);
-  position: relative;
   overflow: hidden;
 }
 .feature-media-frame .clip-img {
   position: absolute;
+  z-index: 1;
 }
 .feature-media-frame .clip-img.clip-bl {
   transform: rotate(-90deg);
   left: 138px;
-  top: 51%;
+  top: 220px;
 }
 .media-bg {
+  position: relative;
+  z-index: 2;
   background: rgba(255, 255, 255, 0.2);
   padding: 10px;
   border-radius: 10px;
 }
 .feature-media-frame .clip-img.clip-tr {
   rotate: 90deg;
-  top: -33%;
+  top: -140px;
   right: 100px;
 }
 .feature-media-placeholder {
