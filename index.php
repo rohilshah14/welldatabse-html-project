@@ -29,9 +29,10 @@
                     </div>
                 </div>
                 <div class="banner-video">
-                    <video width="980" height="534" autoplay muted loop playsinline style="max-width: 100%; height: auto;">
+                    <!-- <video width="980" height="534" autoplay muted loop playsinline style="max-width: 100%; height: auto;">
                         <source src="./assets/images/welldatabase-video.mp4" type="video/mp4">
-                    </video>
+                    </video> -->
+                    <img src="./assets/images/banner-video.png" alt="WellDatabase Well Data Research" width="960" height="524" />
                 </div>
                 <div class="clip-img clip-left"></div>
                 <div class="clip-img clip-right"></div>
