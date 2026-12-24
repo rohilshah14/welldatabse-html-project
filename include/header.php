@@ -16,14 +16,16 @@
                     <nav class="header-menu">
                         <ul>
                             <li class="has-submenu">
-                                <a href="solution.php">
+                                <a href="#">
                                     Solutions
                                     <span class="menu-arrow" aria-hidden="true"></span>
                                 </a>
 
                                 <ul class="sub-menu">
-                                    <li><a href="solution.php">Connect & Export</a></li>
-                                    <li><a href="#">Enterprise Platform</a></li>
+                                    <li><a href="connect-export.php">Connect & Export</a></li>
+                                    <li><a href="enterprise-platform.php">Enterprise Platform</a></li>
+                                    <li><a href="security-trust.php">Security Trust</a></li>
+                                    <li><a href="find-data.php">Find & Analyze Data</a></li>
                                 </ul>
                             </li>
 

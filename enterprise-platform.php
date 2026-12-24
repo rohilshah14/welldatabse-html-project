@@ -5,18 +5,27 @@
 </head>
 <body>
     <?php include("include/header.php"); ?>
-   <main>
-    <!-- Banner Inner Section -->
-        <section class="banner-wrap banner-inner-wrap" data-aos="fade-up">
+    <main>
+          <!-- Banner Inner Section -->
+        <section class="banner-wrap banner-inner-wrap banner-grid" data-aos="fade-up">
         <div class="container">
             <div class="banner">
                 <div class="banner-img">
                     <img src="./assets/images/banner-inner-wrap.png" alt="Oil and gas well site landscape" width="1440" height="730" >
                 </div>
+                
                 <div class="banner-content">
-                    <h1 class="h1 text-center">Connect WellDatabase
-to Your Existing Workflow</h1>
-                    <p>Safely use private operational data alongside trusted public data, without pipelines, duplication, or lock-in.</p>
+                    <div class="left">
+ <h1 class="h2">One connected platform for enterprise oil & gas operations.</h1>
+                    <p>Bring trusted data, documents, workflows, and collaboration together in one secure platform built to scale across your organization.</p>
+                    </div>
+                    <div class="right">
+                    
+                        <div class="banner-inner-bg">
+                    <img src="./assets/images/banner-inner.png" alt="WellDatabase Banner Inside" width="680" height="500" >
+                </div>
+                    </div>
+                   
                 </div>
                 <div class="clip-img clip-left"></div>
                 <div class="clip-img clip-right"></div>
@@ -24,153 +33,81 @@ to Your Existing Workflow</h1>
         </div>
 </section>
      <!-- Banner Inner Section -->
-      <!-- Ways to Connect Section -->
-    <section class="ways-connect-wrap bg-img-wrap" data-aos="fade-up">
-        <div class="container">
-            <div class="way-connect">
-                <div class="content">
- <h2 class="h2">ways to connect</h2>
-                <p>Connect WellDatabase with the software and workflows your team already relies on. From APIs and exports to cloud platforms and enterprise integrations, your data moves where it needs to without unnecessary complexity.</p>
-                </div>
-                <div class="row g-4 ways-connect-grid">
-                <div class="col-xl-4 col-md-6">
-                    <div class="ways-connect-card">
-                        <div class="clip-img" aria-hidden="true"></div>
-                        <div class="ways-card-top">
-                            <div class="ways-card-icon">
-                                <img src="./assets/images/API.svg" width="17" height="18" alt="" />
-                            </div>
-                            <h3 class="h3">API</h3>
+     <!-- Enterprise Feature Cards Section -->
+<section class="enterprise-feature-wrap">
+    <div class="container">
+        <div class="enterprise-feature">
+            <ul>
+                <li data-aos="fade-up">
+                    <div class="enterprise-area">
+                        <div class="enterprise-feature-content">
+                            <span class="feature-eyebrow">Platform Overview</span>
+                            <h2 class="h3">Designed for<br> enterprise collaboration.</h2>
+                            <p>
+                                WellDatabase brings together trusted data, documents, workflows, and collaboration into one operational platform so every team works from the same trusted source of information.
+                            </p>
                         </div>
-                        <p>Connect WellDatabase directly to your internal applications, dashboards, and operational systems using secure, developer-friendly APIs. Automate data exchange, reduce manual processes, and integrate trusted oil &amp; gas data into your existing workflows.</p>
-                        <div class="ways-card-bottom">
-                            <div class="ways-card-divider"></div>
-                        <ul>
-                            <li>
-                                REST API
-                            </li>
-                            <li>
-                                Authentication
-                            </li>
-                            <li>
-                                Developer Resources
-                            </li>
-                            <li>
-                                Custom Integrations
-                            </li>
-                        </ul>
+
+                        <div class="enterprise-feature-media">
+                            <div class="feature-media-frame">
+                                <div class="media-bg">
+                                    <div class="feature-media-placeholder" role="img" aria-label="Documents and file access preview"></div>
+                                </div>
+                                <span class="clip-img clip-tr"></span>
+                                <span class="clip-img clip-bl"></span>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-xl-4 col-md-6">
-                    <div class="ways-connect-card">
-                        <div class="clip-img" aria-hidden="true"></div>
-                        <div class="ways-card-top">
-                            <div class="ways-card-icon">
-                                  <img src="./assets/images/API.svg" width="17" height="18" alt="" />
-                            </div>
-                            <h3 class="h3">Exports</h3>
+                </li>
+                <li data-aos="fade-up">
+                    <div class="enterprise-area">
+                        <div class="enterprise-feature-content">
+                            <span class="feature-eyebrow">Documents &amp; File Access</span>
+                            <h2 class="h3">Keep Documents connected to your operational data.</h2>
+                            <p>
+                                Store engineering documents, reports, permits, and supporting files alongside the operational records they relate to, making information easier to find and manage.
+                            </p>
                         </div>
-                        <p class="ways-card-desc">Export trusted WellDatabase data into the tools your team already uses for reporting, modeling, analysis, and collaboration. Generate standard exports or create custom reports that fit your operational workflows.</p>
-                        <div class="ways-card-bottom">
-                            <div class="ways-card-divider"></div>
-                        <ul class="ways-card-features">
-                            <li>
-                                CSV
-                            </li>
-                            <li>
-                                Excel
-                            </li>
-                            <li>
-                                Custom Reports
-                            </li>
-                            <li>
-                                Bulk Exports
-                            </li>
-                        </ul>
+
+                        <div class="enterprise-feature-media">
+                            <div class="feature-media-frame">
+                                <div class="media-bg">
+                                    <div class="feature-media-placeholder" role="img" aria-label="Documents and file access preview"></div>
+                                </div>
+                                <span class="clip-img clip-tr"></span>
+                                <span class="clip-img clip-bl"></span>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-xl-4 col-md-6">
-                    <div class="ways-connect-card">
-                        <div class="clip-img" aria-hidden="true"></div>
-                        <div class="ways-card-top">
-                            <div class="ways-card-icon">
-                                  <img src="./assets/images/API.svg" width="17" height="18" alt="" />
-                            </div>
-                            <h3 class="h3">Enterprise Connectivity</h3>
+                </li>
+
+                     <li data-aos="fade-up">
+                    <div class="enterprise-area">
+                        <div class="enterprise-feature-content">
+                            <span class="feature-eyebrow">Platform Overview</span>
+                            <h2 class="h3">Designed for<br> enterprise collaboration.</h2>
+                            <p>
+                                WellDatabase brings together trusted data, documents, workflows, and collaboration into one operational platform so every team works from the same trusted source of information.
+                            </p>
                         </div>
-                        <p class="ways-card-desc">Integrate WellDatabase with your organization's technology stack to securely synchronize trusted operational data across cloud platforms, warehouses, and enterprise applications while maintaining governance and control.</p>
-                       <div class="ways-card-bottom">
-                         <div class="ways-card-divider"></div>
-                        <ul class="ways-card-features">
-                            <li>
-                                Cloud Platforms
-                            </li>
-                            <li>
-                                Data Warehouse
-                            </li>
-                            <li>
-                                Enterprise Integrations
-                            </li>
-                            <li>
-                                Data Synchronization
-                            </li>
-                        </ul>
-                       </div>
+
+                        <div class="enterprise-feature-media">
+                            <div class="feature-media-frame">
+                                <div class="media-bg">
+                                    <div class="feature-media-placeholder" role="img" aria-label="Documents and file access preview"></div>
+                                </div>
+                                <span class="clip-img clip-tr"></span>
+                                <span class="clip-img clip-bl"></span>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
-            </div>
-           
+                </li>
+            </ul>
         </div>
-    </section>
-    <!-- Ways to Connect Section -->
-    <!-- Integration Partners Section -->
-    <section class="integration-partners-wrap" data-aos="fade-up">
-        <div class="container">
-            <div class="integration-partners">
-                <div class="integration-img faq-bg">
-                    <img src="./assets/images/section-bg.svg" width="1326" height="784" alt="" > 
-                </div>
-                <div class="content">
-<h2 class="h3">Intefration Partners</h2>
-                <p>
-                    Move WellDatabase data into established economics and operational workflows, including direct export options for PHDWin and Aries
-                </p>
-                </div>
-                 <div class="integration-partners-grid">
-                <div class="integration-partner-card">
-                    <div class="partner-img">
- <img src="./assets/images/phdwin.svg" alt="phpwin svg" width="242" height="42" />
-                    </div>
-                   
-                    <p class="partner-desc">Export production data directly into PHDWin</p>
-                </div>
-
-                <div class="integration-divider" aria-hidden="true"></div>
-
-                <div class="integration-partner-card">
-                    <div class="partner-img">
- <img src="./assets/images/arie.svg" alt="Arie Logo Icon" width="100" height="42" />
-                    </div>
-                    <p class="partner-desc">Continue reserve evaluation using WellDatabase exports</p>
-                </div>
-            </div>
-
-          <a href="#" class="btn btn-arrow">
-                    Explore Integration partners
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </a>
-            </div>
-
-           
-        </div>
-    </section>
-    <!-- Integration Partners Section -->
-        <!-- Latest From Section -->
+    </div>
+</section>
+     <!-- Enterprise Feature Cards Section -->
+                <!-- Latest From Section -->
     <section class="latest-from-wrap bg-img-wrap sol-latest-form" >
         <div class="container">
             <div class="latest-from" data-aos="fade-up">
@@ -261,7 +198,7 @@ Building a Team</h3>
         </div>
 </section>
     <!-- Latest From Section -->
-        <!-- Put Better Section -->
+       <!-- Put Better Section -->
     <section class="put-better-wrap" data-aos="fade-up">
         <div class="container">
             <div class="put-better">
@@ -298,7 +235,7 @@ Building a Team</h3>
         </div>
 </section>
          <!-- Put Better Section -->
-   </main>
+    </main>
     <?php include("include/footer.php"); ?>
 </body>
 </html>

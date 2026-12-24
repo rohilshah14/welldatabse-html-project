@@ -29,7 +29,9 @@
                     </div>
                 </div>
                 <div class="banner-video">
-                    <img src="./assets/images/banner-video.png" width="980" height="534" alt="WellDatabase platform dashboard preview" >
+                    <video width="980" height="534" autoplay muted loop playsinline style="max-width: 100%; height: auto;">
+                        <source src="./assets/images/welldatabase-video.mp4" type="video/mp4">
+                    </video>
                 </div>
                 <div class="clip-img clip-left"></div>
                 <div class="clip-img clip-right"></div>
