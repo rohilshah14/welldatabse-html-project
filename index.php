@@ -45,28 +45,28 @@
         <div class="container">
             <div class="logos" data-aos="fade-up">
                 <div class="logo-img">
-                    <img src="./assets/images/SLB.svg" alt="SLB" width="80" height="48" >
+                    <img src="/assets/images/SLB.svg" alt="SLB" width="80" height="48" >
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/BakerHughes-logo.svg" alt="Baker Hughes" width="149" height="24" >
+                    <img src="/assets/images/BakerHughes-logo.svg" alt="Baker Hughes" width="149" height="24" >
                 </div>
                 <div class="logo-img">
-                    <img src="./assets/images/ChordEnergy-logo.svg" alt="Chord Energy" width="150" height="40" >
+                    <img src="/assets/images/ChordEnergy-logo.svg" alt="Chord Energy" width="150" height="40" >
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/PurpleLandMngt-logo.svg" alt="Purple Land Management" width="74" height="54" >
+                    <img src="/assets/images/PurpleLandMngt-logo.svg" alt="Purple Land Management" width="74" height="54" >
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/Datagration-logo.svg" alt="Datagration" width="134" height="28">
+                    <img src="/assets/images/Datagration-logo.svg" alt="Datagration" width="134" height="28">
                 </div>
                   <div class="logo-img">
-                    <img src="./assets/images/MeritAdvisors-logo.svg" alt="Merit Advisors" width="114" height="34" >
+                    <img src="/assets/images/MeritAdvisors-logo.svg" alt="Merit Advisors" width="114" height="34" >
                 </div>
                  <div class="logo-img">
-                    <img src="./assets/images/Energia-logo.svg" alt="Energia" width="151" height="14" >
+                    <img src="/assets/images/Energia-logo.svg" alt="Energia" width="151" height="14" >
                 </div>
                  <div class="logo-img">
-                    <img src="./assets/images/M1neral-logof.svg" alt="M1neral" width="102" height="22" >
+                    <img src="/assets/images/M1neral-logof.svg" alt="M1neral" width="102" height="22" >
                 </div>
             </div>
         </div>
