@@ -1,3 +1,4 @@
+
 name: Deploy to InfinityFree
 
 on:
@@ -11,22 +12,30 @@ jobs:
   deploy:
     name: Upload Website to InfinityFree
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
-      - name: Checkout repository
+      - name: Checkout latest code
         uses: actions/checkout@v4
 
-      - name: Deploy files using FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      - name: Deploy website using FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+
           protocol: ftp
           port: 21
+          security: loose
+          timeout: 180000
+
+          local-dir: ./
           server-dir: htdocs/
+
           exclude: |
             **/.git*
             **/.git*/**
             **/.github/**
             **/README.md
+            **/.ftp-deploy-sync-state.json
